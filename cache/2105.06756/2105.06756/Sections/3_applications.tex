@@ -1,0 +1,104 @@
+\newpage
+\section{Current Applications}
+\label{sec:applications}
+Due to the inherent ability of LSTMs to handle temporal data, variants of  LSTMs architectures can be used in various types of applications, in many different domains. This section focus on applications within the time-series domain and the natural language processing (NLP) domain.
+
+\subsection{LSTMs used in forecasting solar power production}
+Being able to forecast future power generation for a power plant can, among other things, help to minimize operational costs, and more efficiently plan for maintenance and improvements \cite{zuzuki_et_al}. As the power generation for solar power plants is highly dependent on the current weather situation, the resulting prediction is influenced by the performance of the weather prediction, as well as the performance of the power-generation prediction. Gensler et al. \citeyear{gensler_et_al} focused only on the last part, where they used the weather forecasts as a given input and utilized LSTMs to predict power generation.
+
+%\begin{wrapfigure}{r}{0.35\textwidth} %this figure will be at the right
+%    \centering
+%    \includegraphics[width=0.35\textwidth]{Images/autoencoders.png}
+%    \caption{Auto-Encoder architecture \citep{zabalza_et_al}.} 
+%    \label{fig:autoencoders}
+%\end{wrapfigure}
+
+
+\begin{wrapfigure}{r}{0.4\textwidth} %this figure will be at the right
+    \centering
+    \includegraphics[width = 0.4\textwidth]{Images/power_LSTM1.png}
+    \caption{Choose n at the point where RMSE starts to rise \citep{gensler_et_al}.}
+    \label{fig:nRMSE}
+\end{wrapfigure}
+
+\subsubsection{How LSTM was implemented}
+
+The authors implemented both an Auto-Encoder LSTM and a traditional LSTM network. We will in this section, however, only focus on the latter one. The network consisted of four LSTM layers stacked on top of each other and an output layer with Rectified Linear Unit (ReLU) as an activation function for the predictions \citep{gensler_et_al}. The dataset was aggregated on 990 days of weather data in 3-hour resolutions from 21 different power plants. The LSTM network was trained on $n = 2$ previous time-steps to predict a new value, see figure \ref{fig:nRMSE} for an explanation of why $n = 2$ was chosen. This means that the memory cells of the LSTMs were trained by trying to predict $y_t$ based on the two past values, $\{y_{t-1}, y_{t-2}\}$, then predicting $y_{t+1}$ based on $\{y_{t-1}, y_{t-2}\}$ and so on. However, as the model's performance was based on its ability to predict 24h and 48h into the future, a recursive strategy was implemented to turn one-step predictions into a multi-step prediction. A physical forecasting model, P-PVFM, was also implemented as a reference model. The results are summarized in table \ref{tab:results_power}. We see from the Root Mean Squared Error (RMSE) and Mean Average Error (MAE) that the LSTM model prove superior to the reference model. Furthermore, whereas the reference model overestimates the power generation (positive bias), the LSTM model underestimates the power output (negative bias), although to a lower extent \citep{gensler_et_al}. 
+
+
+\begin{table}[h]
+\centering
+\begin{tabular}{l|l|ll}
+          & P-PVFM & LSTM          &  \\ \cline{1-4}
+Avg. RMSE & 0.1086 & 0.0724    &  \\ \cline{1-4}
+Avg. MAE  & 0.0560 & 0.0368    &  \\ \cline{1-4}
+Avg. BIAS & 0.0399 & -0.0073  & 
+\end{tabular}
+\caption{Test-results for power generation forecasting. Values closer to 0 the better.  \citep{gensler_et_al}.}
+\label{tab:results_power}
+\centering
+\end{table}
+
+
+
+\subsubsection{Why LSTMs works well in this scenario}
+Physical models often require specific knowledge of the power plant and are more based on parameters such as solar curves, wind turbine dimensions etc. Whereas physical models can be highly accurate and offer a high degree of interpretability, they are often too dependent upon the precision of measurements. Hence, as statistical- or machine learning models do not try to explain the underlying process directly, but instead try to find a function describing the relationship between weather data (input) and power generation (output), they are more flexible and less affected by measurements errors \citep{gensler_et_al}. Furthermore, as the dataset included dates and contained a large number of features, both numerical and categorical (snowfall, rain etc.), the LSTM work even better as they can benefit from cross-series training, i.e. learn dependencies across different time-series, and thus learn not just the trend, but also seasonal patterns and level. This is also emphasized by \cite{barker_et_al}, who highlights why global, unstructured models, e.g. LSTMs, can be better than structured models, e.g. ARIMA, at capturing elements of trend, levels, and seasonality on more complex data.
+
+
+\subsection{LSTMs used in Natural Language Processing}
+LSTMs can be used in a variety of NLP applications, such as language modelling, where a probability distribution over words are learned. This is because the architecture of LSTMs is well suited for sequence modelling; in the same way as predicting $y_t$ based on a time series sequence $Y = {y_{t-N}, \dots, y_{t-1}}$, one can use the previous words in a sentence $W = \{w_{t-N},\dots, w_{t-1}\}$ to predict $w_t$.
+
+\subsubsection{How LSTM was implemented}
+One example of LSTMs used in NLP is with ELMo (Embeddings from Language Models) from 2018 \citep{peters_et_al}. The full details are beyond the scope of this paper. Nevertheless, the model uses bidirectional LSTMs to produce context-sensitive embeddings. Whereas language models is a probability distribution over words, an embedding is a floating-point vector-representation of words. The higher the vectors’ dimensions in the embedding, the more fine-grained relationships between words can be captured. Two key advantages of embeddings are that one can use cosine-similarity to find related words (synonyms) and use vector operations on words \citep{word2vec}. The results are shown in Table \ref{tab:results_elmo}, where SQuAD and NER are benchmarks for question answering and named entity recognition (classifying a word in a sequence to an entity), respectively. Note that newer models have surpassed the human benchmark on the SQuAD dataset \citep{squad}, and F1 is a metric which uses the harmonic weighting between precision and recall.
+
+%Nevertheless, the model consists of two main parts. The first section converts textual inputs to embeddings, where an embedding is a floating-point vector representation of words (source). The second part consists of two, separate forward and backwards 2-layered LSTMs (bidirectional LSTM). In contrast to the forward-LSTM in ELMo, who looks at the preceding words $\{w_1, \dots, w_{k-1}\}$ in a sequence to find the probability of $w_k$, a backward-LSTM looks at the succeeding words $\{w_{k+1}, \dots, w_{N}\}$ to predict $w_k$. After training, the hidden-states $h_1$ and $h_2$ of these two separate models are then used in combination with a given input word $x_k$ to create a concatenated and scaled output vector, used to predict the next word $x_{k+1}$  
+
+
+
+
+%This data was originally unsupervised, but made supervised through shifting (made supervised through shifting the sequence  where two layers of LSTM cells were stacked on top of each other to create context-sensitive embeddings \citep{peters2018deep}. An embedding is a floating-point vector-representation of words (source). The network was bidirectional, meaning that each layer actually had two LSTM cells; given a sequence W, one cell parsed the sequence in normal order, whereas the other cell parsed the sequence in reverse. At each layer, the hidden states of the LSTM-cells were then concatenated to form context-sensitive embeddings. 
+
+%The LSTM cells were bidirectional, meaning that a given sentence of words $W = \{w_1, \dots, w_n\}$ would be fed to two different LSTM cells, one in reverse-direction. 
+
+
+\begin{table}[h]
+\centering
+\begin{tabular}{l|l|l|ll}
+          & Previous methods & Humans   & ELMo        &  \\ \cline{1-4}
+SQuAD 1.1 (F1) & 84.4 & 91.2  & \textbf{87.4}  &  \\ \cline{1-4}
+NER (F1) & 91.9 & 96.9 & \textbf{92.2} & 
+\end{tabular}
+\caption{The results of previous methods, human performance and ELMo on two different NLP benchmarks. 100 is a perfect score.}
+\label{tab:results_elmo}
+\centering
+\end{table}
+
+\subsubsection{Why LSTMs works well in this scenario}
+
+One of the reasons LSTMs worked well in this scenario is their ability to be bidirectional. ELMo used two separate forward and backwards 2-layered LSTMs (bidirectional LSTM). In contrast to the forward-LSTM in ELMo, who looks at the preceding words $\{w_1, \dots, w_{k-1}\}$ in a sequence to find the probability of $w_k$, a backward-LSTM looks at the succeeding words $\{w_{k+1}, \dots, w_{N}\}$ to predict $w_k$ \citep{peters_et_al}. One advantage of this is that it enabled ELMo to learn context-sensitive embeddings \citep{peters_et_al}, meaning that a word such as "bank" will have a different vector representation if it is used in the context of a "river bank", versus in the context of "Bank of America". This is one of the reasons why ELMo could learn more patterns and relationships in the language it is trained on and thus increased its performance. 
+
+%The architecture of LSTMs is, in general, well suited for sequence modelling. In the same way as predicting $y_t$ based on a time series sequence $Y = {y_{t-N}, \dots, y_{t-1}}$, one can use the previous words in a sentence $W = \{w_{t-N},\dots, w_{t-1}\}$ to predict $w_t$. Whereas standard feed-forward networks have a limited context-length, affecting the performance of the resulting language model, LSTMs can, in theory, take into account all preceding words in a sequence when trying to predict the next word. Hence, due to LSTMs ability to deal with the vanishing gradient problem (see section 2), LSTM architectures has yielded great results on many NLP tasks.
+
+
+% Gammelt:
+%The architecture of LSTMs is, in general, well suited for sequence modelling. In the same way as predicting $y_t$ based on a time series sequence $Y = {y_{t-N}, \dots, y_{t-1}}$, one can use the previous words in a sentence $W = \{w_{t-N},\dots, w_{t-1}\}$ to predict $w_t$. Whereas standard feed-forward networks have a limited context-length, affecting the performance of the resulting language model, LSTMs can, in theory, take into account all preceding words in a sequence when trying to predict the next word. Hence, due to LSTMs ability to deal with the vanishing gradient problem (see section 2), LSTM architectures has yielded great results on many NLP tasks.
+
+%One example of LSTMs used in NLP is with ELMo (Embeddings from Language Models) from 2018, here two layers of LSTM cells are stacked on top of each other to create context-sensitive embeddings \citep{peters2018deep}. In contrast to language model that use a probability distribution over words, an embedding is a floating-point vector-representation of words (source). The higher the vectors’ dimensions in the embedding, the more fine-grained relationships between words can be captured. Two key advantages of embeddings are that one can use cosine-similarity to find related words (synonyms) and use vector operations on words (source). The results are shown in Table \ref{tab:results_elmo}, where SQuAD and NER are benchmarks for question answering and named entity recognition (classifying a word in a sequence to an entity), respectively. Note that newer models have surpassed the human benchmark on the SQuAD dataset (source), and F1 is a metric which uses the harmonic weighting between precision and recall.
+
+
+%\begin{table}[h]
+%\centering
+%\begin{tabular}{l|l|l|ll}
+%          & Previous methods & Humans   & ELMo        &  \\ \cline{1-4}
+%SQuAD 1.1 (F1) & 84.4 & 91.2  & \textbf{87.4}  &  \\ \cline{1-4}
+%NER (F1) & 91.9 & 96.9 & \textbf{92.2} & 
+%\end{tabular}
+%\caption{The results of previous methods, human performance and ELMo on two different NLP %benchmarks. 100 is a perfect score.}
+%\label{tab:results_elmo}
+%\centering
+%\end{table}
+
+
+\newpage 
+
+

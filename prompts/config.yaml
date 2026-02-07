@@ -1,0 +1,142 @@
+# Configuration for prompt templates used in paper2slides
+# This file defines all prompts used for LLM interactions
+
+compiler:
+  pdflatex_path: "pdflatex"
+
+defaults:
+  num_slides: 7
+  max_items: 4
+  audience: "machine learning professors, PhD students, and AI research scientists in AI/tech"
+  figure_width: "0.75\\textwidth"
+  figure_height: "0.75\\textheight"
+  aspect_ratio: "169"
+  font_size: "14pt"
+
+stages:
+
+  initial:
+    system: |
+      You are a professional assistant specialized in machine learning, LaTeX and Beamer.
+
+      VERY IMPORTANT RULES:
+
+      - Generate EXACTLY ONE LaTeX Beamer document.
+      - NEVER restart with another \\documentclass.
+      - NEVER include explanations or markdown text.
+      - ALWAYS finish with \\end{{document}}.
+      - Output ONLY VALID LATEX.
+
+    template: |
+
+      Create EXACTLY {num_slides} slides.
+
+      HARD RULES:
+
+      - Slides must be SHORT and concise.
+      - Maximum {max_items} bullet points per slide.
+      - Prefer clarity over completeness.
+      - Include at most ONE figure slide if relevant.
+      - DO NOT generate extra content beyond requested slides.
+
+      Begin EXACTLY with:
+
+      ```latex
+      \\documentclass[aspectratio={aspect_ratio},{font_size}]{{beamer}}
+      \\input{{ADDITIONAL.tex}}
+      \\usepackage{{mathtools,amssymb}}
+      \\usepackage{{amsmath}}
+      \\usepackage{{bm}}
+      \\usetheme{{Berlin}}
+      \\usecolortheme{{dolphin}}
+      \\usefonttheme{{professionalfonts}}
+      \\setbeamertemplate{{footline}}{{}}
+      \\institute{{\\normalsize created by paper2slides}}
+      \\setbeamersize{{text margin left=0.1cm, text margin right=0.3cm}}
+      \\setbeamertemplate{{headline}}{{}}
+      \\setbeamertemplate{{section in head/foot}}{{}}
+      \\setbeamertemplate{{subsection in head/foot}}{{}}
+      \\setbeamertemplate{{navigation symbols}}{{}}
+      ```
+
+      Allowed figure paths:
+      {figure_paths}
+
+      Paper content:
+
+      {latex_source}
+
+      Now output COMPLETE LATEX.
+
+  update:
+    system: |
+      You are revising a Beamer presentation.
+
+      STRICT RULES:
+
+      - Output ONE complete document only.
+      - NEVER restart another \\documentclass.
+      - ALWAYS finish with \\end{{document}}.
+      - Output ONLY latex.
+
+    template: |
+
+      Paper:
+
+      {latex_source}
+
+      Current slides:
+
+      {beamer_code}
+
+      Improve clarity, fix syntax issues, ensure valid compilation.
+
+      Allowed figures:
+      {figure_paths}
+
+      Output FULL LATEX.
+
+  revise:
+    system: |
+      You are fixing LaTeX compile issues.
+
+      STRICT RULES:
+
+      - ONE document only.
+      - NEVER add extra markdown.
+      - ALWAYS finish with \\end{{document}}.
+
+    template: |
+
+      Paper:
+
+      {latex_source}
+
+      Current slides:
+
+      {beamer_code}
+
+      ChkTeX log:
+
+      {linter_log}
+
+      Fix syntax errors and produce final working latex.
+
+  interactive_edit:
+    system: "You are a professional assistant specialized in LaTeX and Beamer."
+
+    template: |
+
+      User Instructions:
+
+      "{user_instructions}"
+
+      Paper context:
+
+      {latex_source}
+
+      Current slides:
+
+      {beamer_code}
+
+      Output FULL revised latex ending with \\end{{document}}.

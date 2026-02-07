@@ -1,0 +1,9 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+In this study, we explored the ``cold-warm'' transition problem in recommender systems by identifying minimal interaction thresholds for both items and users. Our findings show that arbitrary thresholding can lead to data loss or misclassification of cold entities, which in turn biases evaluation results. To address this problem, we introduced a robust, model-agnostic approach.
+For items, we varied the number of training interactions and applied successive evaluation. For users, we kept the model fixed and sampled different lengths of their interaction history at inference time.
+
+Our findings show that proper threshold selection has a meaningful impact on observed performance. In the user-based setup, performance tends to plateau beyond a certain amount of considered interactions, whereas in the item-based scenario, we observe sharp improvements in evaluation metrics, indicating a cold-to-warm transition.
+These insights support the use of reasonable data-driven thresholding of interactions instead of relying on arbitrary filtering methods.
+With this study, we also hope to highlight new research opportunities. In addition to improving the scalability of the method and extending its application beyond the collaborative filtering setups, one could also utilize the identified thresholds to train and inference RS models using a split-representation approach, where cold users or items are marked with a special token rather than being simply filtered out. This would enable collaborative signal propagation through shared tokens, helping to mitigate the dataset filtering issues.

@@ -1,0 +1,122 @@
+
+\section{Foundations}
+\label{sec:foundations}
+
+\subsection{Recurrent Neural Networks} 
+LSTMs are recurrent neural networks, where the neurons are replaced by LSTMs cells. Therefore, to understand LSTMs we must understand the emergence and architecture of recurrent neural networks. The motivation behind RNNs is to tackle the problem of a standard neural network's limited memory about previous data. Standard neural network's memory is limited to their learned weight from training, and during prediction, they only utilize information about the current input $p(y_t \mid x_t)$. With exploiting knowledge of previously seen data, this becomes a difficult task. To solve this, the neurons in RNNs recurs a hidden variable $h_t$ which contains information that later iteration through the network can benefit utilize $p(y_t \mid x_t ,h_{t-1})$; hence their name recurrent neural networks \citep{zhang2020dive}. This change of architecture allows information to persist within the network and makes RNNs more suitable for predicting the outcome of a time-series compared to traditional neural networks.
+
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.7\textwidth]{Images/RNN_unfolded.PNG}
+    \caption{Unfolded representation of an RNN.}
+    \label{fig:RNN_unfoldedl}
+\end{figure}
+
+
+
+\subsection{The Vanishing Gradient Problem}
+In theory, the hidden state $h_t$, in each RNN cell can keep track of information for an arbitrary amount of time. However, as the hidden state $h_t$ is updated at each time step, i.e. $h_t = f(x_t, h_{t-1})$, the time dependency often causes long-term dependencies, e.g 100 time steps, to be ignored during training \citep{le2016quantifying}. Neural networks are trained through the back-propagating of an error measure through the network, and adjusting the weights of the matrices and biases such that the error is reduced for future iterations. One problem that emerges when the network becomes deeper is that the gradients tend to explode or vanish. This is because the gradients, i.e. the change of weights, are computed based on the cell's contribution to the output. The problem greatly intensifies with RNNs, since gradients are not only calculated in the "depth"-dimension, but also in the "time"-dimension \citep{Guo2013BackPropagationTT}. This problem is called the vanishing gradient problem, and it makes it difficult for standard RNNs to learn long-term dependencies in the data.
+
+
+
+\subsection{The Idea behind LSTMs}
+LSTMs were introduced to handle the vanishing gradient problem of the traditional RNNs. An LSTMs architecture is similar to an RNN, but the recurrent cells are replaced with LSTM cells \citep{hochreiter_et_al} which are constructed to retain information for extended periods. Similar to the cells in standard RNNs, the LSTM cell recurs the previous output, but also, it keeps track of an internal cell state $c_t$, which is a vector serving as long-term memory. Hence, the LSTMs have access to both short-term memory, i.e. the hidden state $h_t$, and long-term memory, i.e. the cell state $c_t$, resulting in the name: long short-term memory cells \citep{hochreiter_et_al}. The cell state can metaphorically be viewed as a conveyor belt that passes information down the line, to be used in later calculations. The content of this cell state vector is carefully altered through operations by gates inside the LSTM cell, which lets essential information and gradients to flow unchanged.
+
+
+
+
+\subsection{Intuition behind LSTM} 
+
+The main idea of the LSTM cell is to regulate the updates of the long-term memory (cell state), such that information and gradients (for training) can flow unchanged between iterations.
+
+To give an intuition, imagine an LSTM that is to predict the next scene in a movie with two main characters, Alice and Bob. The core idea would be to let the movie scenes without Alice leave the Alice-related information completely unchanged. Through careful regulation, we could display half-an-hour of scenes with Bob without this interfering with the cell state's weights which saves information about Alice. To carefully regulate the cell-state, the LSTM uses the three yellow gates in Figure \ref{fig:LSTM_Cell}. 
+
+\textbf{\textit{Forget gate}} – Regulates forgetting of previous information. If a scene ends, we want to forget all the information associated with the scene, but still remember information about Alice and Bob
+
+\textbf{\textit{Input gate}} – Controls the relevance and saving of new information. When a new scene is introduced, the input gate "writes" to memory the critical information to remember about the scene.
+
+\textbf{\textit{Output gate}} – Joins the long-term information with the short-term information to give a better prediction about the next hidden unit/output. 
+
+These precise operations let the LSTM cell keep track of the most relevant information, update the cell state in a precise way, and choose what specific information to pay attention to when predicting new outputs.   
+
+
+\subsection{Components and Calculations}
+To understand how LSTMs work, we must thoroughly understand the components of the LSTM cell. The cell has three internal gates, namely the \textbf{forget gate}, the \textbf{input gate}, and the \textbf{output gate}, see figure \ref{fig:LSTM_Cell}. These gates control the internal cell state $c_t$, and the hidden state $h_t$. In figure \ref{fig:LSTM_Cell}, we observe in the yellow boxes how the input vector, $x_{t[n-1]}$, and the previous hidden state, $h_{t-1[m,1]}$, are multiplied respectively with four different matrices, $W_j{[m,m+n]}$, and added respectively with four different biases, $b_j{[m,1]}$. The outputs of these gates are then used to both update the cell state to form $c_{t[m-1]}$, and to calculate the new hidden state $h_{t[m,1]}$. Here, the notation within the brackets, i.e. $[m,1]$ and $[m,m+n]$, are the dimensions of the matrices. Furthermore, the "cross-sign" in the gates are a dot product, and the "plus-sign" addition.
+
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.6\textwidth]{Images/LSTM_Cell.PNG}
+    \caption{The Architecture of a LSTM Cell}
+    \label{fig:LSTM_Cell}
+\end{figure}
+
+
+The four combinations of a matrix $W$, a bias $b$, and an activation function, that is either the sigmoid or the tanh, can be view as a one-layer neural network inside of the cell. We define each of these one-layer neural networks as functional units, and their general formula is shown equation \ref{eq:functional_unit}.
+
+\begin{equation}
+  OutFunctionalUnit_{[m,1]} = ActivationFunction( W_{[m,m+n]}*[h_{[m,1]},x_{[n,1]}] + b_{[m,1]} )
+  \label{eq:functional_unit}
+\end{equation}
+
+
+\textbf{Forget Gate}
+
+The forget gate decides what information and how much information to \textbf{\textit{erase}} from the cell state. The information in the cell state $c_{t-1}$ is altered through an elementwise multiplication of the forget gate’s output $f_t$ \ref{eq:forget_gate}, see equation \ref{eq:cell_state_forget} and Figure \ref{fig:LSTM_Cell}. The forget gate’s activation function is the sigmoid function; this ensures that the output vector from the gate yields continuous values between 1 (keep) and 0 (forget). The subscript \textit{‘f’} on the matrix and bias in equation \ref{eq:forget_gate} indicates their belongingness to the forget gate.  
+
+\begin{equation}
+f_{t} = \sigma(W_{f}\cdot[h_{t-1}, x_{t}] + b_{f})
+\label{eq:forget_gate}
+\end{equation}
+\begin{equation}
+    c_f = c_{t-1} \times f_t 
+    \label{eq:cell_state_forget}
+\end{equation}
+
+\textbf{Input Gate }
+
+The next important gate is the input gate. This gate uses two functional units. The first functional unit use a tanh activation which output values between -1 and 1 and decide the \textbf{\textit{change}} of the cell state $\tilde{c}_t$. The latter use a sigmoid activation function, and it is responsible for the \textbf{\textit{magnitude}} of the change $m_{t}$. After multiplying the results of these two functional units, the input gate adds the result to the cell state, equation \ref{eq:cell_state_add}, and this completes the update of the cell state $c_t$
+
+\begin{equation}
+    \tilde{c}_{t} = tanh(W_{c}\cdot[h_{t-1}, x_{t}] + b_{c})
+\end{equation}
+\begin{equation}
+    m_{t} = \sigma(W_{m}\cdot[h_{t-i}, x_{t}] + b_{m})
+\end{equation}
+\begin{equation}
+    c_{t} = c_f + \tilde{c}_{t} * m_{t}
+    \label{eq:cell_state_add}
+\end{equation}
+
+
+\textbf{Output Gate} 
+
+The output gate uses a trained matrix $W_o$ and bias $b_o$, to fetch relevant information from the current input and previous output, equation \ref{eq:output_gate}. This information is combined with the newly adjusted cell state $c_t$ to \textbf{\textit{predict}} the next output, $h_t$, equation \ref{eq:hidden_unit}. This output recurs such that the next iteration can use it.  If there are multiple layers, this output is also used as input in the next layer, if not this output is the prediction. 
+
+\begin{equation} 
+    o_{t} = \sigma(W_{o}[h_{t-1}, x_{t}] + b_{o})
+    \label{eq:output_gate}
+\end{equation}
+\begin{equation}
+    h_{t} = o_{t} * tanh(c_{t})
+    \label{eq:hidden_unit}
+\end{equation}
+
+\subsection{Pseudocode}
+
+\begin{algorithm}[H]
+\caption{One iteration through an LSTM cell}
+\begin{algorithmic}
+\Procedure{Iteration}{$c_{t-1}, h_{t-1}, x_t$}
+\State $c_t \leftarrow$ Element-wise multiply $c_{t-1}$ with output from forget gate $f_t$ \Comment{Equation (3)}
+\State $c_t \mathrel{{+}{=}} $ The output from the input gate $(\tilde{c}_t * m_t$)\Comment{Equation (6)}
+\State $h_t \leftarrow$ Combination of the cell state $c_t$, input $x_t$ and previous output $h_{t-1}$ \Comment{Equations (7,8)}
+\State \textbf{return} $(c_t,h_t)$
+\EndProcedure
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Evaluation}
+
+To evaluate LSTMs performance, it is common to use error metrics such as root mean squared error (RMSE) and mean absolute error (MAE) \citep{mae_etc}. In general, When evaluating neural networks, it is important to evaluate the model on test data that the algorithm has not seen before. This is especially important in neural networks because their ability to learn complex structures makes them vulnerable to overfitting. In Section \ref{sec:applications} we will use these error metrics to discuss LSTMs performance.

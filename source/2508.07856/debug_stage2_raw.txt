@@ -1,0 +1,162 @@
+```latex
+\documentclass[aspectratio=169,14pt]{beamer}
+\usepackage{mathtools,amssymb}
+\usepackage{amsmath}
+\usepackage{bm}
+\usepackage{graphicx} % Added for \includegraphics
+\usepackage{caption} % Added for \captionof, though will try to avoid it for Beamer style
+
+\usetheme{Berlin}
+\usecolortheme{dolphin}
+\usefonttheme{professionalfonts}
+\setbeamertemplate{footline}{}
+\institute{\normalsize AIRI, Skoltech, HSE University} % Updated institute
+\setbeamersize{text margin left=0.1cm, text margin right=0.3cm}
+\setbeamertemplate{headline}{}
+\setbeamertemplate{section in head/foot}{}
+\setbeamertemplate{subsection in head/foot}{}
+\setbeamertemplate{navigation symbols}{}
+
+\title{Recommendation Is a Dish Better Served Warm}
+\author{Danil Gusak, Nikita Sukhorukov, Evgeny Frolov}
+
+\begin{document}
+
+\begin{frame}
+    \titlepage
+\end{frame}
+
+\begin{frame}{Introduction: The Cold-Start Problem}
+    \begin{itemize}
+        \item Recommender systems (RS) face challenges with "long-tail" items due to sparse interaction data.
+        \item Filtering cold users/items based on interaction thresholds is a common practice.
+        \item However, these thresholds are often chosen arbitrarily and vary widely across studies.
+        \item Analysis of RecSys'22-24 papers:
+        \begin{itemize}
+            \item 0\% justified the chosen threshold value.
+            \item Only 9\% provided justification for applying filtering.
+        \end{itemize}
+        \item Arbitrary filtering can lead to unnecessary data removal or misclassification of cold instances, biasing evaluations.
+    \end{itemize}
+    \centering
+    \includegraphics[width=0.7\textwidth]{pictures/paper_stats.pdf}
+    \vspace{-0.5em}
+    \tiny{Trends in threshold and filtering justification (RecSys'22-24).}
+\end{frame}
+
+\begin{frame}{Our Approach: Identifying Cold-Warm Thresholds}
+    \begin{itemize}
+        \item Goal: Systematically determine data-driven interaction thresholds for "cold" entities.
+        \item Propose model-agnostic techniques to identify two distinct "cold-warm" thresholds:
+        \begin{itemize}
+            \item \textbf{Item-based threshold}: Minimum number of interactions for an item to be effectively incorporated into the model.
+            \item \textbf{User-based threshold}: Minimum length of interaction history needed to produce sensible and accurate recommendations for a user.
+        \end{itemize}
+        \item These thresholds differentiate between cold-start and standard recommendation scenarios.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Item-Based Threshold Method}
+    \begin{itemize}
+        \item \textbf{Focus}: How the number of training interactions for an item affects its likelihood of being recommended.
+        \item \textbf{Methodology}:
+        \begin{itemize}
+            \item For each target item $i$, vary the number of its training interactions ($N$) from $1$ to its full history.
+            \item Randomly select $N$ interactions for item $i$ to construct a modified training set.
+            \item \textbf{Retrain} the recommendation model for each $N$.
+            \item Measure \emph{modified HitRate}$^{*}$ (HR$^{*}$@K) and \emph{modified Normalized Discounted Cumulative Gain}$^{*}$ (NDCG$^{*}$@K) for item $i$ in the test set.
+        \end{itemize}
+        \item \textbf{Threshold Identification}: A sharp increase in performance (``performance shift'') indicates the cold-to-warm transition, identified using a sliding window approach to find the steepest positive slope.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{User-Based Threshold Method}
+    \begin{itemize}
+        \item \textbf{Focus}: How the length of a user's interaction history influences recommendation quality during inference.
+        \item \textbf{Methodology}:
+        \begin{itemize}
+            \item \textbf{Fix} a single trained recommendation model.
+            \item For each test user $u$, vary the length of their input interaction history ($N$) from $1$ to their full history.
+            \item Uniformly sample $N$ interactions from the user's history.
+            \item For sequential models, sort sampled interactions by timestamp to preserve sequence.
+            \item Compute \emph{standard} HR@10 and NDCG@10 against the next holdout interaction.
+        \end{itemize}
+        \item \textbf{Threshold Identification}: The point where recommendation quality saturates (``quality saturation''), indicating that further interactions provide only minor performance gains.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Experimental Setup}
+    \begin{itemize}
+        \item \textbf{Datasets}: MovieLens-1M, BeerAdvocate, Behance, Amazon Beauty (diverse domains and densities).
+        \item \textbf{Evaluation Setup}:
+        \begin{itemize}
+            \item Global Timepoint (GT) splitting: $0.9$-quantile of all interactions for train/validation.
+            \item Item-Based: Successive evaluation scheme (incrementally expand user history, measure against next holdout).
+            \item User-Based: First interaction after GT as ground truth.
+        \end{itemize}
+        \item \textbf{Metrics}:
+        \begin{itemize}
+            \item Item-Based: Modified HR*@K, NDCG*@K (K=1, 5, 10, 50, 100).
+            \item User-Based: Standard HR@10, NDCG@10.
+        \end{itemize}
+        \item \textbf{Models}: EASE$^{\text{R}}$, PureSVD, ItemKNN, SASRec-CE.
+    \end{itemize}
+    \centering
+    \includegraphics[width=0.9\textwidth]{pictures/setups.pdf}
+    \vspace{-0.5em}
+    \tiny{Data splitting setups for Item-Based and User-Based settings.}
+\end{frame}
+
+\begin{frame}{Results: Item-Based Thresholds}
+    \begin{itemize}
+        \item Thresholds range from \textbf{6 to 15 interactions per item} across datasets and models.
+        \item A sharp increase in HR* and NDCG* indicates the cold-to-warm transition.
+        \item As K increases, metric curves become smoother, making the transition point less distinct.
+        \item \textbf{Example}: ML-1M with SASRec-CE shows a clear performance shift around 9 interactions.
+    \end{itemize}
+    \centering
+    \includegraphics[width=0.9\textwidth]{pictures/plot_sasrec_ml_items.pdf}
+    \vspace{-0.5em}
+    \tiny{Dynamics of modified metrics (95\% CI) for different @K for ML-1M and SASRec-CE in the Item-Based setup.}
+    \vspace{0.5em}
+    \tiny{Numerical thresholds are summarized in Table 1 of the paper.}
+\end{frame}
+
+\begin{frame}{Results: User-Based Thresholds}
+    \begin{itemize}
+        \item Thresholds range from \textbf{4 to 12 interactions per user} across datasets and models.
+        \item Performance tends to plateau beyond the identified threshold, indicating quality saturation.
+        \item Excessively long histories can dilute informative signals, leading to performance stagnation.
+        \item \textbf{SASRec-CE} consistently requires more interactions than classical non-sequential models.
+        \item Significant variability in thresholds across datasets highlights the need for data-driven selection.
+    \end{itemize}
+    \centering
+    \includegraphics[width=0.9\textwidth]{pictures/cold_users.png}
+    \vspace{-0.5em}
+    \tiny{Dynamics of standard metrics (95\% CI) with respect to number of interactions $N$ in user's history in the User-Based setup.}
+    \vspace{0.5em}
+    \tiny{Numerical thresholds are summarized in Table 1 of the paper.}
+\end{frame}
+
+\begin{frame}{Conclusion \& Future Work}
+    \begin{itemize}
+        \item Arbitrary thresholding in RS can lead to data loss or misclassification, biasing evaluation results.
+        \item Our model-agnostic approach identifies distinct "cold-warm" interaction thresholds for items and users.
+        \item \textbf{Key Findings}:
+        \begin{itemize}
+            \item Item-based: Sharp improvements in metrics indicate cold-to-warm transition.
+            \item User-based: Performance plateaus beyond a certain interaction count.
+            \item Sequential models (SASRec-CE) often require longer histories.
+        \end{itemize}
+        \item \textbf{Implication}: Data-driven thresholding is crucial for consistent evaluation and optimal RS performance.
+        \item \textbf{Future Work}:
+        \begin{itemize}
+            \item Improve scalability of the method.
+            \item Extend application beyond collaborative filtering setups.
+            \item Utilize identified thresholds for split-representation models, where cold entities are marked with special tokens instead of being filtered out.
+        \end{itemize}
+    \end{itemize}
+\end{frame}
+
+\end{document}
+```

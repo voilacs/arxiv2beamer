@@ -1,0 +1,79 @@
+\subsection{Results}
+\label{sec:results}
+
+
+Since interaction counts vary across both users and items (Table~\ref{tab:datasetStats}), some of them may have fewer interactions than a given $N$. Consequently, the number of users and items available for evaluation drops as $N$ increases, leading to wider confidence intervals at higher $N$ values. Our experiments also showed that the results remain consistent regardless of whether the \emph{filter seen} \cite{filter_seen} step is applied.
+
+
+\paragraph{Item-Based}
+
+\begin{table}[b]
+\setlength{\abovecaptionskip}{6pt}
+% \setlength{\belowcaptionskip}{-1pt}
+% \footnotesize
+\caption{Estimated "cold-warm" regime thresholds for users and items on different datasets} \label{tab:results}
+\resizebox{1\columnwidth}{!}{%
+\begin{tabular}{llcccc}
+\toprule
+\textbf{Setup}                       & \textbf{Model}             & \textbf{ML-1M} & \textbf{BeerAdvocate} & \textbf{Behance} & \textbf{Amazon Beauty} \\ \midrule
+\multirow{4}{*}{Item-Based} & SASRec-CE         &   9\footnotesize{$\pm$1.1}   &      10\footnotesize{$\pm$1.5}     &   15\footnotesize{$\pm$1.7}    &     10\footnotesize{$\pm$2.1}      \\
+                            & ItemKNN           &   9\footnotesize{$\pm$1.8}   &      6\footnotesize{$\pm$1.2}      &   12\footnotesize{$\pm$1.3}    &     6\footnotesize{$\pm$1.1}        \\
+                            & PureSVD           &   9\footnotesize{$\pm$1.4}   &      6\footnotesize{$\pm$1.2}      &   6\footnotesize{$\pm$1.0}     &     6\footnotesize{$\pm$0.9}       \\
+                            & EASE$^{\text{R}}$ &   10\footnotesize{$\pm$1.0}   &      8\footnotesize{$\pm$1.1}     &   6\footnotesize{$\pm$1.1}     &     8\footnotesize{$\pm$1.1}       \\ \midrule
+\multirow{4}{*}{User-Based} & SASRec-CE         &   6\footnotesize{$\pm$0.8}   &     10\footnotesize{$\pm$2.1}       &   10\footnotesize{$\pm$1.9}    &     12\footnotesize{$\pm$1.8}         \\
+                            & ItemKNN           &   4\footnotesize{$\pm$1.4}   &     8\footnotesize{$\pm$1.3}        &   10\footnotesize{$\pm$2.3}    &     4\footnotesize{$\pm$1.2}         \\
+                            & PureSVD           &   4\footnotesize{$\pm$1.3}   &     8\footnotesize{$\pm$1.2}        &   6\footnotesize{$\pm$1.4}     &     4\footnotesize{$\pm$1.1}         \\
+                            & EASE$^{\text{R}}$ &   5\footnotesize{$\pm$1.1}   &     8\footnotesize{$\pm$1.6}        &   10\footnotesize{$\pm$1.7}    &     4\footnotesize{$\pm$1.1}         \\ \bottomrule
+\end{tabular}%
+}
+\end{table}
+
+
+By the experimental design, we remove some interactions of the investigated items. It is worth noting that such a setup disrupts users' natural sequence, which may introduce bias by breaking native transitions or creating new, unintended ones. However, our experiments show that removing a small number of interactions does not substantially affect the results (Section~\ref{sec:metr_items}).
+
+
+
+\begin{figure}[t]
+    \centering
+\setlength{\abovecaptionskip}{3pt} 
+    \setlength{\belowcaptionskip}{0pt} 
+\includegraphics[width=1\columnwidth]{pictures/plot_sasrec_ml_items.pdf}
+    \caption{Dynamics of metrics (95\% CI) for different @K for ML-1M dataset and SASRec-CE in the \emph{Item-Based} setup.}
+\label{fig:ml1_sasrec_items}
+\end{figure}
+
+
+To determine numerical thresholds that distinguish cold items from warm ones, we analyze how modified metrics (HR$^*$ and NDCG$^*$) vary with the frequency of investigated item interactions in the training data. A sharp increase in performance (Figure~\ref{fig:ml1_sasrec_items}, vertical red lines) indicates the cold-to-warm transition, reflecting the point at which \textit{an item accumulates sufficient interaction data to be effectively incorporated into the model’s learned representation}.
+To identify the transition point, which we refer to as ``performance shift'' from cold to warm, we apply a popular sliding window approach~\cite{sliding_window1, sliding_window2}. 
+% For each window applied along N,
+% Within each window, 
+For each window applied along $N$, we compute the slope of the best-fit line by solving a least squares regression problem. The interaction count corresponding to the window with the steepest positive slope marks the threshold, indicating the point where metrics begin to improve rapidly with increased item frequency. 
+
+The resulting threshold values, summarized in Table~\ref{tab:results}, are stable across models for ML-1M; however, for other datasets, thresholds vary notably, ranging from 6 to 15 interactions per item.
+The metrics dynamics for ML-1M and the SASRec-CE model are illustrated in Figure~\ref{fig:ml1_sasrec_items}. As K increases, the recommendation lists are more likely to include the investigated items, leading to smoother metric curves with reduced variance. However, this results in a smoother ``performance shift'', making the transition point less distinct.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% \subsubsection{Cold Users}
+\paragraph{User-Based}
+
+
+In this setup, the identified thresholds mark the point of quality saturation (Figure~\ref{fig:cold_users}).
+We applied the same method used in the Item-based analysis, identifying the threshold point through slopes of local linear regressions. At this point, the likelihood of capturing all essential items increases significantly, and further interactions provide only minor performance gains. However, excessively long interaction histories (large $N$) \textit{can dilute the most informative signals} \cite{cremonesi2012profiling, lathia2010temporaldiversity}, leading to performance stagnation. This suggests that beyond a certain amount of interactions, adding new data introduces noise rather than useful information. 
+
+
+
+Table \ref{tab:results} outlines the thresholds for the User-based setup. For classical collaborative filtering models (EASE$^{\text{R}}$, PureSVD, and ItemKNN), thresholds are similar within a dataset, suggesting that, despite differing underlying mechanisms, these models require comparable interaction data volumes to perform effectively.
+Notably, the sequential SASRec-CE model consistently requires more interactions than classical non-sequential models before exhibiting a behavior shift. This suggests that SASRec-CE needs longer user histories to capture consumption patterns optimally. Furthermore, given substantial variability in thresholds across datasets, researchers should \textit{carefully select appropriate values} to ensure consistent evaluation and optimal performance. When thresholds vary between models, adopting the maximum threshold ensures a fair and consistent evaluation setup across all models.
+
+\begin{figure}[t]
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{0pt} 
+    \centering
+    \includegraphics[width=0.99\columnwidth]{pictures/cold_users.png}
+    \caption{Dynamics of metrics (95\% CI) with respect to number of interactions $N$ in user's history in the \emph{User-Based} setup.}
+    \label{fig:cold_users}
+\end{figure}
+
+
+
+

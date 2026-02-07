@@ -1,0 +1,115 @@
+\newpage
+
+\section{Alternative methods}
+\label{sec:improvements}
+%Forslag til intro: \newline
+As described in the applications section, LSTM-architectures can be used in various types of forecasting applications. It is, however, important to emphasize that the type of data available and the type of problem heavily influence the right choice of method. This section covers two alternatives, statistical methods that have been widely used in the past 50+ years: ARIMA models and exponential smoothing models. After giving the foundations of these methods, we compare different strengths and weaknesses of the more statistical methods to LSTMs.
+
+\subsection{ARIMA and its components}
+ARIMA is an acronym for Autoregressive Integrated Moving Average and is a general class of linear forecasting models %with great results on both seasonal and non-seasonal data. 
+In fact, more known methods such as linear regression, random-walk and exponential smoothing are all special cases of ARIMA models \cite{Hyndman}. ARIMA models can work on both seasonal and non-seasonal data. However, we will in this section only focus on non-seasonal ARIMA models and non-seasonal data, which consist of three components: Autoregressive models (AR), Integrated (I), and Moving Average models (MA) \cite{Hyndman}.
+
+%The Autroregressive component (AR) attemps to predict .... 
+Firstly, Autoregressive models (AR) attempt to predict a future variable, $y_t$, by creating a linear combination of past values of the variable the model aims to predict $y_{t+1}$.
+
+\begin{equation}
+    y_{t} = c + \phi_1y_{t-1} + \phi_2y_{t-2} + \dots + \phi_py_{t-p} + \epsilon_t
+    \label{AutoRegressive}
+\end{equation}
+
+Here, $\epsilon_t$ is an error term, e.g. white noise, $\phi_j$ is the variables to be fitted, $j \in (1,p)$, and $c$ is the average of the period change (long-term drift). If $c$ is positive, $y_{t}$ will tend to drift upwards, whereas if $c$ is negative, $y_{t}$ will tend to drift downwards \citep{Hyndman}.
+
+
+
+The Integrated component (I) is a component that tries to reduce the seasonality and trend in a time series. A stationary time series means that the time series has a constant mean and exhibits neither trend nor seasonality \citep{Nau}. This implies that the statistical properties are constant over time, i.e. a constant autocorrelation, meaning that the correlations between all two adjacent data points in the time series are constant. Through differencing a given number of times, a non-stationary time series can often be made stationary. Hence, $y'$ represents the observed variable differenced $d$ number of times, i.e. $(y'_t = y_t-y_{t-1})^d$.
+
+
+The last component, the Moving Average (MA) model, use a linear combination of the past $q$ forecast errors to predict $y_t$.
+
+\begin{equation}
+    y_t = c + \epsilon_t + \theta_1\epsilon_{t-1} + \dots + \theta_q\epsilon_{t-q}
+    \label{MovingAverage}
+\end{equation}
+
+Here, $\epsilon_t$ is an error term, and c is the average of the long-term drift. $\theta_t$ can be estimated through maximum likelihood estimation \cite{Hyndman}. 
+
+Hence, now that we have outlined the three components making up ARIMA, we can for a given time-series difference a given number of times to make it stationary, and combine equation \eqref{AutoRegressive} and equation \eqref{MovingAverage}, to form $ARIMA(p,d,q)$, where $p$ represents the order of the autoregressive component, $d$ represents the degree of differencing, and $q$ is the order of the moving average component. That is,
+
+\begin{equation}
+    y'_t = c + \phi_1y'_{t-1} + \dots + \phi_py'_{t-p} + \theta_1\epsilon_{t-1} + \dots + \theta_q\epsilon_{t-q} + \epsilon_t
+\end{equation}
+
+
+
+\subsection{Exponential Smoothing}
+Many Exponential Smoothing (ES) models are special cases of ARIMA models, and made up of an exponentially decaying autocorrelation forecast \citep{Hyndman}. Furthermore, there are also parameters for adjusting with respect to both trend and seasonality. These adjustments will be made either linearly or multiplicatively, depending on the type of trend and seasonality observed in the time series. This subsection will describe the components which make up the linear ES-model, in addition, to describe how these parameters can be used to make both a linear and a non-linear ES-model.
+
+\subsubsection{Simple Exponential Smoothing}
+The simplest form for an exponential smoothing algorithm is a weighted average of the past observations, where the weights have a decreasing magnitude as we move away in time from the event we try to predict. We use the parameter $\alpha$ to denote this decay and $h$ as a step length. As a result, $\hat{y}_{t+1|t}$ is predicted in the following manner \citep{Hyndman}:
+
+\begin{equation}
+\begin{split}
+    & \textrm{Forecast Equation: } \hat{y}_{t+h|t} = l_{t} \\
+    & \textrm{Smoothing Equation: } l_{t} = \alpha y_{t} + (1-\alpha)l_{t-1}
+\end{split}
+\end{equation}
+
+A higher value of $\alpha$ will result in more weight on the most recent observations.
+
+\subsubsection{Modeling trends with Exponential Smoothing}
+Time series often include trends. In order to model this in the ES algorithm, a method known as Holt's linear method is used \citep{Hyndman}. There are here two components, which makes up the forecasted value, a level equation and a trend equation.
+
+
+\begin{equation}\label{eq:11}
+\begin{split}
+    & \textrm{Forecast Equation: } \hat{y}_{t+h} = l_{t} + hb_{t}\\
+    & \textrm{Level Equation: } l_{t} = \alpha y + (1-\alpha)(l_{t-1} + b_{t-1}) \\
+    & \textrm{Trend Equation: } b_{t} = \beta(l_{t} - l_{t-1}) + (1-\beta)b_{t-1}
+\end{split}
+\end{equation}
+
+ Now, the level equation is based on a weighted average between the last trend parameter, $b_{t-1}$,  and the last observed value of $y_{t}$. The $\beta$ will be a smoothing parameter for the trend and will have a value in the range $[0, 1]$. Depending on how much one desire to weight the new level differences as a trend or used the past calculation of the trend.
+ 
+ The equations above now show a forecasting expanding to infinity for large values of h. Therefore, it is relevant to find methods for limiting the growth of $\hat{y}$, when h takes a significant value. This is known as damping. Mathematically, we can swap $h$ for $(\phi + \phi^{2} + ... + \phi^{h})$, and multiply $b_{t}$ with $\phi$ in the trend equation. $\phi$ will be in the range $<0,1>$.
+ 
+\subsubsection{Modeling Seasonality with Exponential Smoothing}
+For modelling seasonality with ES-models, a third smoothing parameter is required, in addition to a value to indicate the cyclical fluctuations in the seasonality. The smoothing parameter is $\gamma$, and the cycles have a duration of \textit{m} with respect to the duration of a time unit. The forecast is written \citep{Hyndman}:
+
+\begin{equation}\label{eq:12}
+\begin{split}
+    & \textrm{Forecast Equation: } \hat{y}_{t+h} = l_{t} + hb_{t} + s_{t+h-m(k+1)}\\
+    & \textrm{Level Equation: } l_{t} = \alpha (y_{t}-s_{t-1}) + (1-\alpha)(l_{t-1}+b_{t-1}) \\
+    & \textrm{Seasonal Equation: } s_{t} = \gamma (y_{t} - l_{t-1} - b_{t-1}) + (1-\gamma)s_{t-m}
+\end{split}
+\end{equation}
+
+The parameter $k$ is the integer part of $(h-1)/m$, hence, indicating the number of whole cycle lengths we forecast in the future.
+
+\subsection{Discussion and Comparison of LSTM with Statistical Methods}
+
+% Sjekk https://books.google.no/books?id=HehietGYgDAC&printsec=frontcover&dq=time+series+forecasting+book&hl=en&sa=X&ved=2ahUKEwior-3Z66_sAhUSmYsKHa-SCNgQ6AEwAHoECAEQAg#v=onepage&q&f=false og HYBRIDE MODELLER
+\begin{comment}
+-- To discussion, from slide:--
+
+1. Statistical models work best with large intervals, data is clean and small and there are clear trends and seasonalities
+2. Physical or econometric models work best when physical processes or theory is well known and can be formalized in equations. 
+3. Machine learning models work well when intervals are small, data is large and messy and there are a lot of explanatory features
+4. For best results, consider a hybrid model, e.g. statistical or physical model combined with a machine learning model. 
+5. If you have many related time series, consider a global machine learning model. 
+
+--------
+\end{comment}
+When reading papers comparing the statistical approaches to forecasting with those of deep learning, it is obvious that the results are somewhat diverging. Papers are describing that advanced machine learning models are capable of extracting highly complex relationships in the data, and utilize these to have superior forecasting compared to ARIMA and ES \citep{Siami-Namini_et_al}. On the other hand, some papers have found that the machine learning models fit the training data and perform poorly in testing, due to over-fitting \citep{Makridakis_et_al}.
+
+First of all, the article \citep{Makridakis_et_al} concludes that an LSTM approach for forecasting single and multiple steps of a time series, based on univariate data, is a problem best solved using an ES or ARIMA model. They have found that the LSTM is capable of learning the relationships of the training data, but lacks the capability to predict new values. In other words, the LSTM will over-fit the training data. They credit the ARIMA model for restricting complexity, and therefore reducing the generalization error in the testing phase. Furthermore, the article \citep{Makridakis_et_al} discusses how machine learning algorithms need more insight into the objective of the time series to make accurate predictions.
+
+Despite what has been described in the paragraph above, some papers strongly argue that machine learning models, such as the LSTM, are superior to statistical approaches \citep{Siami-Namini_et_al}. The research they have conducted strongly indicate that the LSTM outperforms the ARIMA model. Furthermore, they have made the study based on some of the most complex graphs available -  stock market graphs. Hence, this strongly advocates for the superiority of the LSTM. The core of their argumentation for the superiority of the LSTM is the gradient descent optimization algorithm. 
+
+Combining the studies we have discussed so far, it is evident that there are diverging answers to whether some of the statistical approaches to time series forecasting are better or worse than an LSTM approach. It is hard to arrive at a precise conclusion. Therefore, we will discuss some of the issues we have seen in the papers, and give some guidance for choosing a time series forecasting model.
+
+When constructing models as complex as both the ARIMA, ES and LSTM, the hyperparameters are paramount to ensure a model which can capture and communicate the relationships in the fluctuations of the time series data. Since some of the algorithms had standardized hyperparameters in their construction, it is possible to argue for the fact that they were not able to forecast at their best.
+
+When reading the research papers, it is evident that it is not a standardized data set which has been used, but many different ones. Hence, the quantitative assessment of the different models' time series forecasting abilities is not that comparable across the research papers. 
+
+Therefore, we can conclude that there are options to the LSTM models for time series forecasting. These models can be made linear and are in many cases great at doing time series forecasting. As a result, one should not completely disregard the more statistical processes of time series analysis, but use these as a reference and tool, since they are a lot less computationally demanding. Furthermore, we believe that as the world progresses and technology with it, we will discover a lot more complex and precise models for time series analysis, as stated in \citep{Makridakis_et_al}. This is evident in the democratization process of computer power and the availability of open-source code.
+

@@ -1,0 +1,129 @@
+```latex
+\documentclass[aspectratio=169,14pt]{beamer}
+
+% --- Relevant packages and commands from paper preamble ---
+\usepackage{amsmath,amsfonts,bm}
+\usepackage{mathtools,amssymb}
+
+% Custom commands from paper
+\newcommand{\sph}{s_{\textup{capped}}}
+\newcommand{\sor}{s_{\textup{orig}}}
+\newcommand{\method}{CapBencher}
+
+% Declare Math Operators from paper
+\DeclareMathOperator*{\argmax}{arg\,max}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator{\sign}{sign}
+\DeclareMathOperator{\Tr}{Tr}
+% --- End of relevant preamble content ---
+
+\usetheme{Berlin}
+\usecolortheme{dolphin}
+\usefonttheme{professionalfonts}
+\setbeamertemplate{footline}{}
+\institute{\normalsize created by paper2slides}
+\setbeamersize{text margin left=0.5cm, text margin right=0.5cm} % Adjusted margins for better readability
+\setbeamertemplate{headline}{}
+\setbeamertemplate{section in head/foot}{}
+\setbeamertemplate{subsection in head/foot}{}
+\setbeamertemplate{navigation symbols}{}
+
+\usepackage{graphicx} % Required for figures
+\usepackage{subcaption} % Required for subfigures
+
+\title{How Can I Publish My LLM Benchmark \\ Without Giving the True Answers Away?}
+\author{Takashi Ishida\textsuperscript{1,2} \quad Thanawat Lodkaew\textsuperscript{2} \quad Ikko Yamane\textsuperscript{3}}
+\institute{\textsuperscript{1}RIKEN \quad \textsuperscript{2}The University of Tokyo \quad \textsuperscript{3}ENSAI/CREST}
+
+\begin{document}
+
+\begin{frame}
+    \titlepage
+\end{frame}
+
+\begin{frame}{The LLM Benchmark Dilemma}
+    \begin{itemize}
+        \item Creating modern LLM benchmarks is resource-intensive (e.g., FrontierMath, Humanity's Last Exam).
+        \item Publishing ground truths risks contaminating future LLMs.
+        \item Current mitigation: private benchmarks.
+        \begin{itemize}
+            \item Requires trust in a single organization.
+            \item Permits test-set overfitting through repeated queries.
+            \item Limits accessibility for researchers.
+        \end{itemize}
+        \item \textbf{Need:} Openly publish benchmarks without revealing true answers.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{\method{}: A Novel Approach}
+    \begin{itemize}
+        \item \textbf{Core Idea:} Inject randomness into answers.
+        \begin{itemize}
+            \item Create several logically correct options for each question.
+            \item Only one randomized answer is included as the 'solution' in the benchmark.
+        \end{itemize}
+        \item This "caps" the best possible accuracy, i.e., Bayes accuracy (e.g., 50\%).
+        \item \textbf{Contamination Detection:} If a model surpasses this capped Bayes accuracy, it's a strong signal of data contamination.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Theoretical Foundations}
+    \begin{itemize}
+        \item \textbf{Score Relationship:} Capped score ($\sph$) is an increasing affine transformation of the original score ($\sor$) for multiple-choice questions.
+        \item \textbf{Unbiased Estimator:} An unbiased estimator for the original accuracy can be derived from the capped score.
+        \item \textbf{Variance:} The capped estimator has a slightly higher variance, but the absolute increase is modest.
+        \item \textbf{Statistical Test:} A one-sided binomial test is proposed for principled contamination detection.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Experimental Setup}
+    \begin{itemize}
+        \item \textbf{Tasks:}
+        \begin{itemize}
+            \item Direct Answer (GSM8K)
+            \item Multiple-Choice (ARC-Challenge, GPQA, MMLU, HLE-MC, etc.)
+            \item Binary-Choice (BoolQ)
+            \item Open-Ended (HumanEval)
+        \end{itemize}
+        \item \textbf{Models:} Llama, Qwen, DeepSeek families (base \& instruct).
+        \item \textbf{Contamination:} Simulated via continuous pretraining on capped benchmark data.
+        \item \textbf{Evaluation:} LLM progress tracking, contamination detection, robustness, baseline comparison.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Results: Tracking Progress \& Detecting Contamination}
+    \begin{itemize}
+        \item \textbf{Tracking Progress:} Capped benchmarks effectively track LLM improvement (Kendall's $\tau=0.96$).
+        \item \textbf{Contamination Detection:} \method{} accurately detected contamination across all models and benchmarks.
+        \item \textbf{Model Size Impact:} Larger models detect contamination faster (fewer epochs).
+    \end{itemize}
+    \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.9\linewidth]{figures/plot_all-benchmarks_llama_qwen.pdf}
+        \caption{Performance of different models across benchmarks. Red dashed line is Bayes accuracy (50\%). $\star$ marks first detected contamination.}
+        \label{fig:results-all-benchmarks_llama_qwen}
+    \end{figure}
+\end{frame}
+
+\begin{frame}{Robustness and Comparison}
+    \begin{itemize}
+        \item \textbf{Bayes Accuracy Reduction:} Lower Bayes accuracy (e.g., 10\%) enables earlier detection but limits progress tracking.
+        \item \textbf{Deep Contamination:} Cross-lingual contamination detected for MMLU-ProX; harder for GSM8K with reasoning.
+        \item \textbf{Comparison to Baselines:} \method{} is more stable and robust than canary strings and Min-k\% methods.
+        \item \textbf{Private Evaluation:} Detected test-set overfitting in model merging, reducing need for multiple hidden test sets.
+        \item \textbf{Reverse Engineering:} \method{} shows resilience to reverse engineering attempts.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Conclusion}
+    \begin{itemize}
+        \item Proposed \method{}, a novel strategy for LLM benchmark creation by reducing Bayes accuracy.
+        \item Enables open publication of benchmarks without revealing ground-truth answers.
+        \item Provides an effective method for detecting data contamination through statistical testing.
+        \item Demonstrated theoretical guarantees and empirical effectiveness across various tasks, models, and contamination scenarios.
+        \item \method{} is robust to reverse engineering and offers advantages over existing detection methods.
+    \end{itemize}
+\end{frame}
+
+\end{document}
+```

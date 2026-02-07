@@ -1,0 +1,99 @@
+
+
+\section{Experiments}
+\label{sec:expers}
+
+\subsection{Experimental Settings}
+\label{sec:expsetup}
+
+In this section, we reveal details of the settings and discuss the results. The code for reproduction is available in the repository\footnote{\url{https://github.com/dalibra/recommendation-dish-better-served-warm}\label{github}}.
+
+
+% ----------------------------
+
+
+
+\subsubsection{Datasets}
+
+We conduct our experiments on four popular real-world datasets:
+MovieLens-1M \textbf{(ML-1M)} \cite{ml1}, 
+\textbf{BeerAdvocate} \cite{mcauley2012beer},
+\textbf{Behance} \cite{behance},
+and \textbf{Amazon Beauty} \cite{mcauley2015imagebased}.
+The datasets vary significantly in domains, density, and average number of interactions per user and item, allowing us to evaluate
+approaches under various conditions. The statistics of the datasets are summarized in Table \ref{tab:datasetStats}.
+
+
+
+
+% ----------------------------
+\subsubsection{Evaluation Setup}
+\label{sec:eval}
+
+Data splitting using the leave-one-out approach, selecting the last interaction of each user, is common in previous studies \cite{2024autoregressive, kang2018self}. 
+% recommendation from future data leakage
+However, it leads to data leakage, compromising the reliability of the results \cite{timetosplit2025, sun2023take, ji2023critical}.
+To address this issue in the NIP
+setting, we set a \emph{global timepoint} (GT) at the $0.9$-quantile of all interactions and take preceding interactions into the train and validation subsets, splitting them randomly by the users~\cite{timetosplit2025}. For validation, we treat each user’s last interaction as the ground truth while using all earlier interactions as the input sequence; this set is employed for hyperparameter tuning ($20$ random points from the hyperparameter grid) and early stopping. All users with interactions after the global timepoint (holdout interactions) are considered test users, and their earlier interactions are treated as input sequences~\cite{timetosplit2025}. Next, we explore the specific aspects of the evaluation that are directly tied to the Item-based and User-based setups.
+\paragraph{Item-Based}\label{sec:metr_items}
+
+In this setup, we remove interactions of the investigated item $i$ from both the test and validation to eliminate any specific effects related to this item. We also exclude the interactions of test users from the training, ensuring that the train data remains consistent across different items -- retaining these users would result in different interaction counts per test user depending on the item $i$, as the test filtering would vary with $i$. Overall, we carefully design the setup so that the training set remains mostly unchanged, allowing for a variation of up to $\lvert M_i \rvert - \text{max}(N)$ interactions, and is fully separated from the test and validation sets, minimizing any bias in the experiment (Figure \ref{fig:setups}b). Finally, \emph{recommendation stability}~\cite{olaleke2021dynamic} stays within a 1\% range for all $N$, 
+\textit{confirming that the sampling strategy is robust and preserves semantics of the datasets}.
+% confirming that observed performance shifts are due to differences in interaction counts rather than initialization randomness or sample‑ordering noise.
+
+We adopt \emph{successive evaluation} scheme \cite{timetosplit2025, sun2023take}, as shown in Figure~\ref{fig:setups}a. In this approach, a user's current interactions are incrementally expanded by adding holdout interactions one at a time. After each step, we generate a top-K recommendation list and compare it against the next holdout interaction. As a result, for $n$ holdout interactions, we obtain $n$ separate metric evaluations, cheaply enhancing robustness while effectively capturing changing user behavior~\cite{timetosplit2025, hidasi2023widespread}.
+
+Given the large size of item catalogs in recommender system datasets, retraining the model for every item and for each value of \(N\) would be computationally prohibitive -- the total number of retraining iterations for a single dataset would be up to $|\{N_j\}| \times | I | \times \text{(\# models)}$.
+Therefore, to construct sufficient confidence intervals (CI) without excessive computational overhead, we perform this procedure on a subset of $S$ uniformly sampled items from the training catalog ($S$ = 1000 in our experiments). Successive evaluation further improves the robustness of results.
+
+\paragraph{User-Based}\label{sec:metr_users}
+
+In the Item-based setting, successive evaluation is suitable since we focus solely on whether a certain item appears in recommendation lists. In contrast, in the User-based setup, we compute metrics against the ground truth, which introduces degradation effects as model predictions move further from the GT~\cite{sun2023take, ji2023critical}. To mitigate this, we retain only the first interaction of each test user after the GT as the ground truth and discard the rest (Figure~\ref{fig:setups}c).
+
+
+For User-based analysis, \textit{we fix a single trained model for inference} (Section \ref{sec:cold_users}), \textit{avoiding costly retrainings} required in the Item-based setup. This allows for cost-efficient use of the whole set of test users as investigated users for the analysis and final metric computation.
+
+\subsubsection{Metrics}
+\label{sec:metrics}
+
+\paragraph{Item-Based}\label{sec:meth_items}
+
+We study how often an investigated item appears in top-K recommendations, varying its history length $N$.
+Following Section \ref{sec:cold_items}, we extract the positional rank of the item from the recommendation lists provided to test users. Instead of computing the standard metrics against the ground truth item, we define \emph{modified HitRate}$^{*}$ (HR$^{*}$@K) and \emph{modified Normalized Discounted Cumulative Gain}$^{*}$ (NDCG$^{*}$@K), which specifically measure the presence frequency and ranking of the investigated item:
+
+\begin{equation}
+\text{HR*@K(i)} = \frac{1}{|U|}  \sum_{u \in U} \mathbb{I} [ i \in R^K_u ],
+\end{equation}
+
+\begin{equation}
+\text{NDCG*@K(i)} = \frac{1}{|U|} \sum_{u \in U} \frac{\mathbb{I}[i \in R_u^K]}{\log_2(\text{rank}_u(i) + 1)},
+\end{equation}
+where $I$ is the dataset item catalog, $U$ is the evaluation set of users, $R^K_u$ is the top-K recommendation list for user $u$, and $\text{rank}_u(i)$ is the rank of item $i$ in $R^K_u$.
+
+
+
+We compute these metrics at K = 1, 5, 10, 50, 100, and average the results over items with at least $N$ interactions in the training set ($I_N$):
+
+\begin{equation}
+\text{HR*@K} = \frac{1}{|I_N|}  \sum_{i \in I_N} \text{HR*@K(i)},
+\end{equation}
+\begin{equation}
+\text{NDCG*@K} = \frac{1}{|I_N|} \sum_{i \in I_N} \text{NDCG*@K(i)}.
+\end{equation}
+
+\paragraph{User-Based}\label{sec:meth_users}
+In this setup, we compute \textit{standard} top-K recommendation metrics.
+Following best practices \cite{ Dallmann_2021, 50163}, we use unsampled NDCG@10 and HR@10 to evaluate performance, and average results across all users with at least N interactions in the test set. 
+
+
+
+
+% ----------------------------
+\subsubsection{Models}
+\label{sec:implementation_details}
+% \cite{Klenitskiy_2023, Petrov_2023}. 
+% based on the adapted PyTorch implementation\footnote{\url{https://github.com/pmixer/SASRec.pytorch}} of the original SASRec architecture
+
+We conduct experiments with four established recommender system models: \textbf{EASE}$^{\text{\textbf{R}}}$ \cite{steck2019embarrassingly}, an effective linear model that captures item co-occurrence through a closed-form solution; \textbf{PureSVD} \cite{Cremonesi2010PerformanceOR}, which uses singular value decomposition to uncover latent preferences; \textbf{ItemKNN} \cite{itemknn}, a neighborhood-based approach that relies on item similarities computed from collaborative interactions; and sequential model \textbf{SASRec-CE} \cite{Klenitskiy_2023}, a variant of the original SASRec \cite{kang2018self} that employs full cross-entropy loss to enable state-of-the-art performance \cite{Klenitskiy_2023}.
+
+

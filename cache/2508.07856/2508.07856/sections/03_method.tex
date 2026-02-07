@@ -1,0 +1,68 @@
+\section{Methods}
+\label{sec:method}
+
+We investigate the cold-start thresholds for both items and users. Our goal is to determine how many interactions are required for standard collaborative and sequential recommendation models to begin producing meaningful results. We fix the training-validation-test splits and vary the number of interactions in the histories of the items or users under study. Detailed information on the experimental setup can be found in Section \ref{sec:eval}.
+In this paper, we focus on the established next-item prediction (NIP) task, recommending items to users. Although it is possible to study the reverse setting of predicting users for items, our focus is on the setup with the natural pattern of consumption.
+
+
+\begin{table}[t]
+
+\setlength{\abovecaptionskip}{3pt}
+% \setlength{\belowcaptionskip}{2pt} 
+% \footnotesize
+\caption{\textbf{{Statistics of the datasets}}} \label{tab:datasetStats}
+\resizebox{1\columnwidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\bottomrule
+\multirow{2}{*}{Dataset} &
+  \multirow{2}{*}{Users} &
+  \multirow{2}{*}{Items} &
+  \multirow{2}{*}{Interact.} &
+  \multirow{2}{*}{Density} &
+  \multirow{2}{*}{\begin{tabular}[c]{@{}r@{}}Avg. User\\ Interact.\end{tabular}} &
+  \multirow{2}{*}{\begin{tabular}[c]{@{}r@{}}Avg. Item\\ Interact.\end{tabular}} \\
+                                    &        &        &           &        &      &      \\ \toprule
+ML-1M \cite{ml1}                    & 6,040  & 3,706  & 1,000,209 & 4.47\% & 166  & 270  \\
+BeerAdvocate \cite{mcauley2012beer} & 7,606  & 22,307 & 1,409,494 & 0.83\% & 185  & 63.2 \\
+Behance \cite{behance}              & 8,097  & 32,434 & 546,284   & 0.21\% & 67.4 & 16.8 \\
+Beauty \cite{mcauley2015imagebased} & 26,116 & 17,037 & 230,481   & 0.05\% & 8.83 & 13.5 \\ \bottomrule
+\end{tabular}%
+}
+\end{table}
+
+% ----------------------------
+\subsection{Item-Based Threshold} \label{sec:cold_items}
+
+For an item-level analysis, we investigate how the number of training interactions for an item affects its likelihood of being recommended.
+For each item $i \in I$, where $I$ is the dataset item catalog, let $M_{(i)}$ be the set of its training interactions across all users. To evaluate how the number of interactions impacts recommendations, we consider a subsample of $M_{(i)}$ of size $N$ (with $1 \leq N \leq |M_{(i)}|$). For item $i$, we randomly select $N$ interactions from $M_{(i)}$ and construct a modified training set, $\tau_{N}$, removing the remaining $|M_{(i)}|- N$ interactions of the investigated item. We then retrain our recommendation model using $\tau_{N}$ and measure the ranking performance for item $i$ in the test set.
+\emph{By varying $N$ and retraining the model each time, we can track the dynamics of positional rank of item $i$ in the test recommendations}. Note that we sample $N$ random interactions for an item instead of using the latest $N$, because it could bias results by overrepresenting items with recent interactions, affected by shifting popularity and user preference drift \cite{sun2023take, ji2023critical}.
+We conduct the same procedure for multiple items from $I$, and average results for each $N$ to reveal overall trends.
+
+
+\begin{figure*}[h!t!]
+    \centering
+\setlength{\abovecaptionskip}{6pt} 
+    \setlength{\belowcaptionskip}{0pt} 
+\includegraphics[width=1.0\textwidth]{pictures/setups.pdf}
+    \caption{(a) Successive evaluation scheme. (b-c) Data splitting setups for \emph{Item-Based} setting (b) and  \emph{User-Based} setting (c).}
+\label{fig:setups}
+\end{figure*}
+
+
+
+
+% ----------------------------
+\subsection{User-Based Threshold} \label{sec:cold_users}
+
+
+For a user-level analysis, we \textit{fix the trained model and, during the inference phase, investigate how the number of interactions available for a test user influences the user's recommendation quality} in terms of standard RS metrics. Let $U_t$ denote the set of test users and, for each test user $u_t \in U_t$, let $L_{(u_t)}$ represent their complete interaction history. For a given number $N$ (with $1 \leq N \leq |L_{(u_t)}|$), we uniformly sample $N$ interactions from $L_{(u_t)}$ to create a truncated history, denoted by $L^N_{(u_t)}$, and remove the remaining interactions. Uniform sampling allows to preserve the original popularity distribution, since popular items are more likely to appear in users' histories and be sampled. The truncated history is then provided as input to a trained recommender model to predict the holdout interactions and compute metrics. By randomizing, we avoid bias toward either very old or very recent interactions and capture an average effect.
+Although the ordering of the sampled interactions is not critical for standard collaborative models, it is essential for sequential models (e.g., SASRec \cite{kang2018self}).
+To address this, we sort sampled interactions $L^N_{(u_t)}$ by timestamp, ensuring that the natural consumption sequence is preserved and that a sequential model captures at least the user's global intent.
+The procedure is repeated across all test users in $U_t$, and the resulting metrics are averaged for each value of $N$.
+
+
+
+
+
+
+

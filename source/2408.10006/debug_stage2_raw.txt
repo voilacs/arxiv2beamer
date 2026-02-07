@@ -1,0 +1,169 @@
+```latex
+\documentclass[aspectratio=169,14pt]{beamer}
+% \input{ADDITIONAL.tex} % Removed as ADDITIONAL.tex is not provided and would cause compilation errors.
+\usepackage{mathtools,amssymb}
+\usepackage{amsmath}
+\usepackage{bm}
+\usetheme{Berlin}
+\usecolortheme{dolphin}
+\usefonttheme{professionalfonts}
+\setbeamertemplate{footline}{}
+\institute{\normalsize created by paper2slides}
+\setbeamersize{text margin left=0.1cm, text margin right=0.3cm}
+\setbeamertemplate{headline}{}
+\setbeamertemplate{section in head/foot}{}
+\setbeamertemplate{subsection in head/foot}{}
+\setbeamertemplate{navigation symbols}{}
+
+\usepackage{graphicx} % Required for figures
+\usepackage{subcaption} % For subfigures if needed, though not strictly used in this revision.
+
+\title{Unlocking the Power of LSTM for Long Term Time Series Forecasting}
+\author{Yaxuan Kong\textsuperscript{\rm 1}\equalcontrib, Zepu Wang\textsuperscript{\rm 2 }\textsuperscript{\rm 5}\equalcontrib, Yuqi Nie\textsuperscript{\rm 3}, Tian Zhou\textsuperscript{\rm 4}, Stefan Zohren\textsuperscript{\rm 1}, Yuxuan Liang\textsuperscript{\rm 2}\thanks{Corresponding authors.}, Peng Sun\textsuperscript{\rm 5}$^\dagger$, Qingsong Wen\textsuperscript{\rm 6}}
+\institute{
+    \textsuperscript{\rm 1}University of Oxford \\
+    \textsuperscript{\rm 2}The Hong Kong University of Science and Technology (Guangzhou) \\
+    \textsuperscript{\rm 3}Princeton University \\
+    \textsuperscript{\rm 4}Alibaba Group \\
+    \textsuperscript{\rm 5}Duke Kunshan University \\
+    \textsuperscript{\rm 6}Squirrel AI
+}
+
+\begin{document}
+
+\begin{frame}[shrink=10]
+    \titlepage
+\end{frame}
+
+\begin{frame}[shrink=10]{Introduction \& Motivation}
+    \begin{itemize}
+        \item Traditional LSTMs were prominent in Time Series Forecasting (TSF).
+        \item \textbf{Limitations:} Struggle with long-term dependencies, fixed memory revision.
+        \item Recently, \textbf{sLSTM} (from xLSTM family) showed competitive performance in NLP by enhancing memory capacity and revision.
+        \item \textbf{Motivation:} Can we adapt sLSTM for TSF to overcome traditional LSTM limitations and unlock its power for long-term forecasting?
+    \end{itemize}
+\end{frame}
+
+\begin{frame}[shrink=10]{sLSTM: Key Enhancements}
+    \begin{itemize}
+        \item \textbf{Exponential Gating:} Forget and Input gates use $\exp(\cdot)$ instead of $\sigma(\cdot)$.
+        \begin{itemize}
+            \item Allows broader value range for dynamic memory revision.
+            \item Helps mitigate vanishing gradient problem.
+        \end{itemize}
+        \item \textbf{Normalizer State ($\mathbf{n}_t$):} Introduced to stabilize hidden state calculations.
+        \item \textbf{Memory Mixing:} Multi-head structure with block-diagonal recurrent matrices.
+        \begin{itemize}
+            \item Dynamically combines and integrates memories from different time steps.
+        \end{itemize}
+    \end{itemize}
+\end{frame}
+
+\begin{frame}[shrink=10]{Theoretical Memory Properties of sLSTM}
+    \begin{itemize}
+        \item sLSTM, like traditional LSTMs, can exhibit \textbf{short memory} under certain conditions.
+        \item \textbf{Case 1:} If forget gate output $||\mathbf{f}_t||_{\infty} < 1$, sLSTM is geometrically ergodic (short memory).
+        \item \textbf{Case 2:} If $||\mathbf{f}_t||_{\infty} > 1$, the cell state can grow exponentially, potentially leading to:
+        \begin{itemize}
+            \item Diminished ability to effectively integrate new information.
+            \item Computational overflow/precision issues.
+        \end{itemize}
+        \item \textbf{Practical Implication:} Stabilizing RNNs often implicitly bounds forget gate values, leading to short memory in practice.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}[shrink=10]{P-sLSTM Architecture: Overcoming Short Memory}
+    \begin{itemize}
+        \item \textbf{Problem:} sLSTM's theoretical short memory limits long-term dependency capture.
+        \item \textbf{Solution 1: Patching:} Divides time series into segments (patches).
+        \begin{itemize}
+            \item sLSTM processes shorter, local information within patches.
+            \item Linear layers combine patched information for global context.
+        \end{itemize}
+        \item \textbf{Solution 2: Channel Independence (CI):} Processes each channel independently.
+        \begin{itemize}
+            \item Avoids overfitting, improves computational efficiency.
+            \item First application in RNN-based TSF models.
+        \end{itemize}
+    \end{itemize}
+    \begin{figure}
+        \centering
+        \includegraphics[width=\linewidth,height=0.6\textheight,keepaspectratio]{img/01_PsLSTM_Overview_CMYK.pdf}
+        \caption{Overview of P-sLSTM Architecture.}
+    \end{figure}
+\end{frame}
+
+\begin{frame}[shrink=10]{Experimental Setup \& Main Results}
+    \begin{itemize}
+        \item \textbf{Datasets:} 5 popular multivariate datasets (Weather, Electricity, Solar, ETTm1, PEMS03).
+        \item \textbf{Baselines:} SOTA models including RNNs (sLSTM, LSTM), Transformers (iTransformer, FEDformer, Crossformer), MLPs (RLinear, DLinear), CNNs (TimesNet), and SSMs (Mamba).
+        \item \textbf{Metrics:} Mean Squared Error (MSE) and Mean Absolute Error (MAE).
+        \item \textbf{Key Finding:} P-sLSTM achieves state-of-the-art performance, securing 23 first-place and 10 second-place rankings out of 40 settings.
+        \begin{itemize}
+            \item Outperforms sLSTM in 90\% and LSTM in 95\% of settings.
+            \item Demonstrates significant enhancement over conventional LSTM methods.
+        \end{itemize}
+    \end{itemize}
+\end{frame}
+
+\begin{frame}[shrink=10]{Ablation Study: Influence of Patch Size}
+    \begin{itemize}
+        \item Patching helps sLSTM capture long-term dependencies by breaking down sequences.
+        \item \textbf{Observation:} Prediction accuracy initially increases with patch size, reaches an optimum, then decreases.
+        \begin{itemize}
+            \item Small patches destroy temporal information.
+            \item Large patches cause past information to diminish the integration of new information.
+        \end{itemize}
+        \item Optimal patch size varies across datasets, suggesting a need for tuning.
+    \end{itemize}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.7\linewidth]{img/figure6.png}
+        \caption{Exploration of the patch size on MSE results of P-sLSTM on Weather dataset.}
+    \end{figure}
+\end{frame}
+
+\begin{frame}[shrink=10]{Ablation Study: Impact of Look-back Window Sizes}
+    \begin{itemize}
+        \item The patching mechanism in P-sLSTM enables better capture of long-term dependencies.
+        \item \textbf{Observation:} Unlike traditional LSTMs, P-sLSTM's prediction accuracy generally increases as the look-back window size increases.
+        \item This highlights P-sLSTM's improved ability to leverage longer historical data for more accurate forecasts.
+    \end{itemize}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.7\linewidth]{img/figure7.png}
+        \caption{The MSE results (Y-axis) of models with different look-back window sizes (X-axis) of long-term forecasting (T=720) on Weather dataset.}
+    \end{figure}
+\end{frame}
+
+\begin{frame}[shrink=10]{Ablation Study: Memory Mixing \& Channel Independence}
+    \begin{itemize}
+        \item \textbf{Memory Mixing (M.M.):}
+        \begin{itemize}
+            \item Slightly improves prediction accuracy by helping select important temporal information.
+            \item Its overall impact on performance is limited compared to other components.
+        \end{itemize}
+        \item \textbf{Channel Independence (CI):}
+        \begin{itemize}
+            \item Significantly prevents overfitting (higher training errors, but lower validation and testing errors).
+            \item Demonstrates that CI is a valuable technique beyond Transformer/MLP models, applicable to RNNs.
+        \end{itemize}
+        \item \textbf{Time Efficiency:} P-sLSTM exhibits lower computational cost compared to iTransformer (e.g., 52.54s vs 79.12s for Weather dataset), indicating its efficiency.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}[shrink=10]{Conclusion \& Future Work}
+    \begin{itemize}
+        \item \textbf{P-sLSTM:} An LSTM-based method for long-term TSF, combining sLSTM with patching and channel independence.
+        \item \textbf{Achievements:} Addresses sLSTM's potential short memory problem and overfitting issues, achieving SOTA performance.
+        \item \textbf{Impact:} Inspires renewed exploration of RNN-based/LSTM-based models in TSF tasks.
+        \item \textbf{Future Work:}
+        \begin{itemize}
+            \item Explore more complex patching techniques to preserve time series periodicity.
+            \item Incorporate mLSTM for parallel computing capabilities to further enhance efficiency.
+        \end{itemize}
+    \end{itemize}
+\end{frame}
+
+\end{document}
+```

@@ -1,0 +1,71 @@
+\documentclass[sigconf, table,xcdraw]{acmart}
+
+\usepackage{multirow}
+\usepackage{enumitem}
+\usepackage{balance}
+
+\newcommand{\vect}[1]{\boldsymbol{#1}}
+\newcommand{\tens}[1]{\mathcal{#1}}
+\newcommand{\matr}[1]{\boldsymbol{#1}}
+
+\AtBeginDocument{%
+  \providecommand\BibTeX{{%
+    Bib\TeX}}}
+
+\input{sections/00_rights}
+\input{sections/00_abstract}
+
+\makeatletter
+% turn off *just* the “Permission to make digital or hard copies…” paragraph
+\@printpermissionfalse
+\makeatother
+
+\begin{document}
+
+\title{Recommendation Is a Dish Better Served Warm}
+
+\author{Danil Gusak}
+\orcid{0009-0008-1238-6533}
+\affiliation{%
+  \institution{AIRI, Skoltech}
+  \city{Moscow}
+  \country{Russian Federation}
+}
+\email{danil.gusak@skoltech.ru}
+\authornote{Authors contributed equally to the paper}
+
+\author{Nikita Sukhorukov}
+\orcid{0009-0005-0965-4654}
+\affiliation{%
+  \institution{AIRI, Skoltech}
+  \city{Moscow}
+  \country{Russian Federation}
+}
+\email{sukhorukov@airi.net}
+\authornotemark[1]
+
+
+\author{Evgeny Frolov}
+\orcid{0000-0003-3679-5311}
+\affiliation{%
+  \institution{AIRI, HSE University, Skoltech}
+  \city{Moscow}
+  \country{Russian Federation}
+}
+\email{frolov@airi.net}
+
+\maketitle
+
+\input{sections/01_introduction}
+\input{sections/02_related_work}
+\input{sections/03_method}
+\input{sections/04_experiment_setup}
+\input{sections/04_results}
+\input{sections/05_conclusion}
+% \input{sections/06_ethical_considerations}
+\bibliographystyle{ACM-Reference-Format}
+\balance
+\bibliography{sections/bibliography}
+
+\end{document}
+

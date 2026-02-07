@@ -1,0 +1,10 @@
+\section{Related Work}
+\label{sec:relatedwork}
+
+Most collaborative filtering studies apply thresholds to exclude cold users or items, commonly using $p$-core filtering \cite{sun2021areweevaluatingrigorouslypcore, sachdeva2020howusefularereviews, dacrema2019arewereallymakingmuchprogress}. This method iteratively removes users with fewer than $p$ interactions and items with fewer than $p$ users; some variants apply this thresholding only to users or items~\cite{hidasi2023widespread, mezentsev2024scalable}. While this reduces sparsity and enhances data density, the selection of $p$ is typically heuristic and lacks systematic justification \cite{hidasi2023widespread, sun2021areweevaluatingrigorouslypcore}.
+\citet{visnovsky2021cold} addressed the cold-start problem by estimating the minimal number of interactions required for a user to be considered non-cold. Authors clustered users into groups of approximately $k$ users using the K-means algorithm, and determined the optimal interaction threshold using the Davies-Bouldin index \cite{Davies1979ACS} as a clustering quality measure. However, the experiments were limited to two TV datasets.
+
+Overall, the topic of selecting a cold-start threshold remains almost unexplored in the literature~\cite{handbook}.
+In this work, we propose a straightforward approach for identifying the minimal thresholds for classifying instances as cold. Our method accounts for both user- and item-based settings, covering the main RS formulations. Unlike previous approaches that rely on empirical tuning or domain-specific assumptions, our technique dynamically adapts to dataset characteristics, ensuring robustness across diverse domains. By explicitly defining these thresholds, we aim to provide better insights into the cold-start problem and enable more tailored RS solutions.
+
+

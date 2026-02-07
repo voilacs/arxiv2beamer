@@ -1,0 +1,148 @@
+\begin{thebibliography}{22}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Alanis and Sanchez(2017)]{ALANIS}
+Alma~Y. Alanis and Edgar~N. Sanchez.
+\newblock Chapter 2 - mathematical preliminaries.
+\newblock In Alma~Y. Alanis and Edgar~N. Sanchez, editors, \emph{Discrete-Time
+  Neural Observers}, pages 9 -- 22. Academic Press, 2017.
+\newblock \doi{https://doi.org/10.1016/B978-0-12-810543-6.00002-2}.
+
+\bibitem[Barker(2020)]{barker_et_al}
+J.~Barker.
+\newblock {M}achine learning in {M}{4}: {W}hat makes a good unstructured model?
+\newblock \emph{International Journal of Forecasting}, 36:\penalty0 150--155,
+  2020.
+
+\bibitem[Bontempi et~al.(2013)Bontempi, Borgne, and Taieb]{bontempi_et_al}
+G.~Bontempi, Y.~L. Borgne, and S.~B. Taieb.
+\newblock {M}achine {L}earning {S}trategies for {T}ime {S}eries {F}orecasting.
+\newblock \emph{Lecture Notes in Business Information Processing}, 2013.
+
+\bibitem[Bouktif et~al.(2018)Bouktif, Fiaz, Ouni, and Serhani]{mae_etc}
+Salah Bouktif, Ali Fiaz, Ali Ouni, and Mohamed Serhani.
+\newblock Optimal deep learning lstm model for electric load forecasting using
+  feature selection and genetic algorithm: Comparison with machine learning
+  approaches †.
+\newblock \emph{Energies}, 11:\penalty0 1636, 06 2018.
+\newblock \doi{10.3390/en11071636}.
+
+\bibitem[Devlin et~al.(2019)Devlin, Chang, Lee, and Toutanova]{devlin2019bert}
+Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova.
+\newblock Bert: Pre-training of deep bidirectional transformers for language
+  understanding, 2019.
+
+\bibitem[Gensler et~al.(2016)Gensler, Henze, Sick, and Raabe]{gensler_et_al}
+A.~Gensler, J.~Henze, B.~Sick, and N.~Raabe.
+\newblock Deep {L}earning for solar power forecasting - {A}n approach using
+  {A}uto{E}ncoder and {L}{S}{T}{M} {N}eural {N}etworks.
+\newblock \emph{IEEE International Conference on Systems, Man and Cybernetics
+  (SMC)}, 2016.
+
+\bibitem[Goodfellow et~al.(2016)Goodfellow, Bengio, and
+  Courville]{Goodfellow_et_al}
+Ian Goodfellow, Yoshua Bengio, and Aaron Courville.
+\newblock \emph{Deep Learning Book}.
+\newblock 2016.
+\newblock \url{https://deeplearningbook.org}. Accessed on 12.10.2020.
+
+\bibitem[Guo(2013)]{Guo2013BackPropagationTT}
+Jiang Guo.
+\newblock Backpropagation through time.
+\newblock 2013.
+
+\bibitem[Hochreiter and Schmidhuber(1997)]{hochreiter_et_al}
+Sepp Hochreiter and Jürgen Schmidhuber.
+\newblock Long short-term memory.
+\newblock \emph{Neural computation}, 9:\penalty0 1735--80, 12 1997.
+\newblock \doi{10.1162/neco.1997.9.8.1735}.
+
+\bibitem[Hyndman and Athanasopoulos(2018)]{Hyndman}
+R.J. Hyndman and G.~Athanasopoulos.
+\newblock \emph{Forecasting: principles and practice, 2nd. edition}.
+\newblock 2018.
+\newblock \url{https://OTexts.com/fpp2}. Accessed on 09.10.2020.
+
+\bibitem[Le and Zuidema(2016)]{le2016quantifying}
+Phong Le and Willem Zuidema.
+\newblock Quantifying the vanishing gradient and long distance dependency
+  problem in recursive neural networks and recursive lstms, 2016.
+
+\bibitem[Lim and Stefan(2020)]{lim2020}
+Bryan Lim and Zohren Stefan.
+\newblock Time series forecasting with deep learning: A survey.
+\newblock 2020.
+
+\bibitem[Mikolov et~al.(2013)Mikolov, Sutskever, Chen, Corrado, and
+  Dean]{word2vec}
+Tomas Mikolov, Ilya Sutskever, Kai Chen, Greg~S Corrado, and Jeff Dean.
+\newblock Distributed representations of words and phrases and their
+  compositionality.
+\newblock In \emph{Advances in Neural Information Processing Systems 26}, pages
+  3111--3119. 2013.
+\newblock URL
+  \url{http://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf}.
+
+\bibitem[Nau(2020)]{Nau}
+Robert Nau.
+\newblock Statistical forecasting: Notes on regression and time series
+  analysis, 2020.
+
+\bibitem[Nordanger(2020)]{studass}
+Ole~P. Nordanger.
+\newblock Blackboard. discussion forum under time-series - "contextualize
+  lstm".
+\newblock 2020.
+
+\bibitem[Peters et~al.(2018)Peters, Neumann, Iyyer, Gardner, Clark, Lee, and
+  Zettlemoyer]{peters_et_al}
+M.~E. Peters, M.~Neumann, M.~Iyyer, M.~Gardner, C.~Clark, K.~Lee, and
+  L.~Zettlemoyer.
+\newblock Deep {C}ontextualized word representations.
+\newblock \emph{Allen Institute for Artificial Intelligence}, 2018.
+
+\bibitem[Rajpurkar(2020)]{squad}
+P~Rajpurkar.
+\newblock Stanford question answering dataset (squad) 2.0 - leaderboard, 2020.
+\newblock URL \url{https://rajpurkar.github.io/SQuAD-explorer/}.
+
+\bibitem[Sima Siami-Namini(2019)]{Siami-Namini_et_al}
+Akbar Siami~Namin Sima Siami-Namini, Neda~Tavakoli.
+\newblock A comparative analysis of forecasting financial time series using
+  arima, lstm, and bilstm.
+\newblock 2019.
+\newblock \url{https://arxiv.org/pdf/1911.09512.pdf}.
+
+\bibitem[Spyros~Makridakis(2018)]{Makridakis_et_al}
+Vassilios~Assimakopoulos Spyros~Makridakis, Evangelos~Spiliotis.
+\newblock Statistical and machine learning forecasting methods: Concerns and
+  ways forward.
+\newblock 2018.
+\newblock
+  \url{https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0194889}.
+
+\bibitem[Vaswani et~al.(2018)Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez,
+  Kaiser, and Polosukhin]{waswani2017}
+Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones,
+  Aidan~N. Gomez, Lukasz Kaiser, and Illia Polosukhin.
+\newblock Attention is all you need.
+\newblock 2018.
+
+\bibitem[Zhang et~al.(2020)Zhang, Lipton, Li, and Smola]{zhang2020dive}
+Aston Zhang, Zachary~C. Lipton, Mu~Li, and Alexander~J. Smola.
+\newblock \emph{Dive into Deep Learning}.
+\newblock GitHub, 2020.
+\newblock \url{https://d2l.ai}.
+
+\bibitem[Zuzuki(2015)]{zuzuki_et_al}
+A.~Zuzuki.
+\newblock {F}orecaster introduction, 2015.
+\newblock URL
+  \url{https://www.dnvgl.com/services/forecaster-introduction-3848}.
+\newblock [Online; accessed 17. september 2020].
+
+\end{thebibliography}

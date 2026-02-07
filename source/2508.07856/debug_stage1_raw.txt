@@ -1,0 +1,84 @@
+```latex
+\documentclass[aspectratio=169,14pt]{beamer}
+\input{ADDITIONAL.tex}
+\usepackage{mathtools,amssymb}
+\usepackage{amsmath}
+\usepackage{bm}
+\usetheme{Berlin}
+\usecolortheme{dolphin}
+\usefonttheme{professionalfonts}
+\setbeamertemplate{footline}{}
+\institute{\normalsize created by paper2slides}
+\setbeamersize{text margin left=0.1cm, text margin right=0.3cm}
+\setbeamertemplate{headline}{}
+\setbeamertemplate{section in head/foot}{}
+\setbeamertemplate{subsection in head/foot}{}
+\setbeamertemplate{navigation symbols}{}
+
+\title{Recommendation Is a Dish Better Served Warm}
+\author{Danil Gusak, Nikita Sukhorukov, Evgeny Frolov}
+
+\begin{document}
+
+\begin{frame}
+    \titlepage
+\end{frame}
+
+\begin{frame}{Introduction: The Cold-Start Problem}
+    \begin{itemize}
+        \item Recommender systems struggle with "long-tail" items due to sparse data.
+        \item Filtering cold users/items is standard, but thresholds are often arbitrary.
+        \item RecSys'22-24 analysis: 0\% papers justified thresholds, 9\% justified filtering.
+        \item Arbitrary filtering leads to data loss or misclassification, biasing evaluations.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Our Approach: Identifying Cold-Warm Thresholds}
+    \begin{itemize}
+        \item Goal: Systematically determine interaction thresholds for "cold" entities.
+        \item Propose model-agnostic techniques for both items and users.
+        \item Item-based: Minimum interactions for an item to be effectively recommended.
+        \item User-based: Minimum history length for accurate user recommendations.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Item-Based Threshold Method}
+    \begin{itemize}
+        \item Focus: How many training interactions an item needs to be "warm".
+        \item Method: Incrementally vary training interactions ($N$) for a target item.
+        \item Retrain model for each $N$, measure modified HR*@K and NDCG*@K.
+        \item Threshold: Identified by a "performance shift" (steepest slope) in metrics.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{User-Based Threshold Method}
+    \begin{itemize}
+        \item Focus: How many history interactions a user needs for good recommendations.
+        \item Method: Fix a trained model, vary history length ($N$) for test users.
+        \item Sample $N$ interactions (sorted for sequential models), compute standard HR@10, NDCG@10.
+        \item Threshold: Identified by "quality saturation" (plateau) in metrics.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Experimental Setup}
+    \begin{itemize}
+        \item Datasets: ML-1M, BeerAdvocate, Behance, Amazon Beauty (diverse).
+        \item Evaluation: Global Timepoint (GT) splitting, successive evaluation.
+        \item Models: EASE$^{\text{R}}$, PureSVD, ItemKNN, SASRec-CE.
+    \end{itemize}
+    \centering
+    \includegraphics[width=0.8\textwidth]{pictures/setups.pdf}
+    \captionof{figure}{Data splitting setups for Item-Based and User-Based settings.}
+\end{frame}
+
+\begin{frame}{Key Findings \& Conclusion}
+    \begin{itemize}
+        \item Item-based thresholds (6-15 interactions) show sharp metric improvements.
+        \item User-based thresholds (4-12 interactions) show performance saturation.
+        \item SASRec-CE often requires more interactions than classical models.
+        \item Data-driven thresholding is crucial for consistent evaluation and optimal performance.
+    \end{itemize}
+\end{frame}
+
+\end{document}
+```

@@ -1,0 +1,38 @@
+\section{Introduction}
+
+Recommender systems (RS) are designed to address the challenge of matching users with relevant items from a vast catalog of options. A common characteristic across various datasets is the skewed data distribution, often characterized by a ``\emph{short head}'' of highly popular items and a ``\emph{long tail}'' of niche or less frequently consumed items \cite{park2008longtail, wu2008longtail}. While the short head accounts for a significant portion of total interactions due to its popularity, the long tail forms most of the item space, offering opportunities for personalized and diverse recommendations. The primary objective of a recommender system is to discover the most relevant items from this sparse long tail, producing non-obvious suggestions beyond simple popular recommendations and enhancing user experience.
+
+
+\begin{figure}[t!]
+
+    \centering
+\setlength{\abovecaptionskip}{6pt}
+\setlength{\belowcaptionskip}{0pt} 
+\includegraphics[width=0.98\columnwidth]{pictures/paper_stats.pdf}
+    \caption{Trends in threshold and filtering justification. None of the papers that mentioned filtering provided an explanation for the chosen threshold value. Only 3--15\% of papers provided an explanation for applying filtering.}
+\label{fig:paper_stats}
+\end{figure}
+
+However, long-tail items often suffer from insufficient interaction data, introducing many challenges. Items with too few interactions can induce unnecessary noise into the collaborative filtering signal, degrading model quality \cite{xue2019deepcf, fan2023graphcollabdenoising, wang2021denoisingimplicitfeedbackforrecs}.
+Hence, determining when interaction history is ``warm'' enough, i.e., containing sufficient feedback for reliably extracting useful behavioral patterns, becomes a crucial task. Additionally, the sheer size of the long tail can overwhelm the model, heavily increasing computational complexity during both training and inference \cite{mezentsev2024scalable, gusak2024rece}. Entities (users or items) with very limited interaction histories are closely tied to the cold-start problem~\cite{coldstart, sukhorukov2025maximum}, where accurate recommendations require additional information, such as content-based features or metadata \cite{singh2024bettergeneralizationsemanticids, frolov2019hybridsvd, sukhorukov2025maximum}.
+
+Identifying users or items with insufficient interaction data is critical for addressing the cold-start problem. Entities below a certain threshold of interaction activity are generally considered ``cold'', meaning they lack sufficient historical data to generate meaningful recommendations using traditional collaborative filtering techniques. However, the range of adequate values of this threshold has not been properly investigated. The threshold is often set to some default based on anecdotal evidence or conventional heuristics, which may undermine its core purpose of ensuring input data consistency and reliability.
+
+To assess the prevalence of dataset filtering practices, we analyzed all papers from the RecSys'22--24 conference proceedings. Out of sixty-five papers that mentioned filtering, none offered an explanation for their chosen threshold, and only six works (9\%) provided justification for applying filtering, citing issues such as data sparsity and coverage. The remaining papers (91\%) did not explain the rationale behind their filtering choices, highlighting the lack of systematic reasoning in filtering decisions within the RS community (Figure~\ref{fig:paper_stats}). Therefore, establishing this threshold is essential for differentiating between cold-start and standard recommendation scenarios and generating recommendations that accurately mirror user behavior.
+
+
+
+Motivated by these challenges, we propose a model‑agnostic technique that allows us to identify two distinct ``cold-warm'' thresholds: one for items and another for users. These thresholds serve as critical indicators for determining whether an entity should be treated as cold or part of the standard scenario \cite{marlin2004standardscenario}. 
+
+For \emph{items}, our approach focuses on identifying the minimum number of interactions required to treat an item as warm. This is achieved by systematically varying the number of interactions each item has in the training set. We analyze the performance of recommendation algorithms under different interaction thresholds to evaluate the point at which an item transitions from being considered "cold" to contributing meaningful collaborative signals.
+
+Similarly, for \emph{users}, we aim to determine the minimum length of interaction history needed to produce sensible and accurate recommendations. To achieve this, we analyze how recommendation quality varies with the length of a user's interaction history. By varying this length, we assess the impact on recommendation accuracy, diversity, and relevance. The resulting threshold provides a clear guideline for distinguishing between users who require auxiliary information (e.g., content-based features) due to insufficient interaction data and those who can benefit from traditional collaborative filtering techniques.
+
+In summary, our main contributions are:
+\begin{itemize}
+[leftmargin=*,label=\textbullet,nosep]
+    \item We present a training scheme to determine the item-based interaction threshold;
+    \item We propose an inference scheme to determine the user-based interaction threshold;
+    \item We conduct systematic experiments across multiple datasets and recommender models, demonstrating that ignoring threshold variations can lead to suboptimal or inconsistent evaluation.
+
+\end{itemize}

@@ -1,0 +1,391 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{40}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Chen et~al\mbox{.}(2024)]%
+        {coldstart}
+\bibfield{author}{\bibinfo{person}{Gaode Chen}, \bibinfo{person}{Ruina Sun}, \bibinfo{person}{Yuezihan Jiang}, \bibinfo{person}{Jiangxia Cao}, \bibinfo{person}{Qi Zhang}, \bibinfo{person}{Jingjian Lin}, \bibinfo{person}{Han Li}, \bibinfo{person}{Kun Gai}, {and} \bibinfo{person}{Xinghua Zhang}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{A Multi-modal Modeling Framework for Cold-start Short-video Recommendation}. In \bibinfo{booktitle}{\emph{Proceedings of the 18th ACM Conference on Recommender Systems}} (Bari, Italy) \emph{(\bibinfo{series}{RecSys '24})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{391–400}.
+\newblock
+\showISBNx{9798400705052}
+\href{https://doi.org/10.1145/3640457.3688098}{doi:\nolinkurl{10.1145/3640457.3688098}}
+
+
+\bibitem[Chu(1995)]%
+        {sliding_window1}
+\bibfield{author}{\bibinfo{person}{Chia-Shang~James Chu}.} \bibinfo{year}{1995}\natexlab{}.
+\newblock \showarticletitle{Time series segmentation: A sliding window approach}.
+\newblock \bibinfo{journal}{\emph{Information Sciences}} \bibinfo{volume}{85}, \bibinfo{number}{1} (\bibinfo{year}{1995}), \bibinfo{pages}{147--173}.
+\newblock
+\showISSN{0020-0255}
+\href{https://doi.org/10.1016/0020-0255(95)00021-G}{doi:\nolinkurl{10.1016/0020-0255(95)00021-G}}
+
+
+\bibitem[Cou and Guennebaud(2024)]%
+        {sliding_window2}
+\bibfield{author}{\bibinfo{person}{Corentin Cou} {and} \bibinfo{person}{Ga{\"e}l Guennebaud}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Depth from Focus using Windowed Linear Least Squares Regressions}.
+\newblock \bibinfo{journal}{\emph{The Visual Computer}} \bibinfo{volume}{40}, \bibinfo{number}{2} (\bibinfo{date}{01 Feb} \bibinfo{year}{2024}), \bibinfo{pages}{1205--1214}.
+\newblock
+\showISSN{1432-2315}
+\href{https://doi.org/10.1007/s00371-023-02841-x}{doi:\nolinkurl{10.1007/s00371-023-02841-x}}
+
+
+\bibitem[Cremonesi et~al\mbox{.}(2012)]%
+        {cremonesi2012profiling}
+\bibfield{author}{\bibinfo{person}{Paolo Cremonesi}, \bibinfo{person}{Francesco Epifania}, {and} \bibinfo{person}{Franca Garzotto}.} \bibinfo{year}{2012}\natexlab{}.
+\newblock \showarticletitle{User profiling vs. accuracy in recommender system user experience}. In \bibinfo{booktitle}{\emph{Proceedings of the International Working Conference on Advanced Visual Interfaces}} (Capri Island, Italy) \emph{(\bibinfo{series}{AVI '12})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{717–720}.
+\newblock
+\showISBNx{9781450312875}
+\href{https://doi.org/10.1145/2254556.2254692}{doi:\nolinkurl{10.1145/2254556.2254692}}
+
+
+\bibitem[Cremonesi et~al\mbox{.}(2010)]%
+        {Cremonesi2010PerformanceOR}
+\bibfield{author}{\bibinfo{person}{Paolo Cremonesi}, \bibinfo{person}{Yehuda Koren}, {and} \bibinfo{person}{Roberto Turrin}.} \bibinfo{year}{2010}\natexlab{}.
+\newblock \showarticletitle{Performance of recommender algorithms on top-n recommendation tasks}. In \bibinfo{booktitle}{\emph{ACM Conference on Recommender Systems}}.
+\newblock
+\urldef\tempurl%
+\url{https://api.semanticscholar.org/CorpusID:17638609}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Dallmann et~al\mbox{.}(2021)]%
+        {Dallmann_2021}
+\bibfield{author}{\bibinfo{person}{Alexander Dallmann}, \bibinfo{person}{Daniel Zoller}, {and} \bibinfo{person}{Andreas Hotho}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{A Case Study on Sampling Strategies for Evaluating Neural Sequential Item Recommendation Models}. In \bibinfo{booktitle}{\emph{Fifteenth ACM Conference on Recommender Systems}} \emph{(\bibinfo{series}{RecSys ’21})}. \bibinfo{publisher}{ACM}.
+\newblock
+\href{https://doi.org/10.1145/3460231.3475943}{doi:\nolinkurl{10.1145/3460231.3475943}}
+
+
+\bibitem[Davies and Bouldin(1979)]%
+        {Davies1979ACS}
+\bibfield{author}{\bibinfo{person}{David~L. Davies} {and} \bibinfo{person}{Donald~W. Bouldin}.} \bibinfo{year}{1979}\natexlab{}.
+\newblock \showarticletitle{A Cluster Separation Measure}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Pattern Analysis and Machine Intelligence}}  \bibinfo{volume}{PAMI-1} (\bibinfo{year}{1979}), \bibinfo{pages}{224--227}.
+\newblock
+\urldef\tempurl%
+\url{https://api.semanticscholar.org/CorpusID:13254783}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Fan et~al\mbox{.}(2023)]%
+        {fan2023graphcollabdenoising}
+\bibfield{author}{\bibinfo{person}{Ziwei Fan}, \bibinfo{person}{Ke Xu}, \bibinfo{person}{Zhang Dong}, \bibinfo{person}{Hao Peng}, \bibinfo{person}{Jiawei Zhang}, {and} \bibinfo{person}{Philip~S. Yu}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Graph Collaborative Signals Denoising and Augmentation for Recommendation}. In \bibinfo{booktitle}{\emph{Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval}} (Taipei, Taiwan) \emph{(\bibinfo{series}{SIGIR '23})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{2037–2041}.
+\newblock
+\showISBNx{9781450394086}
+\href{https://doi.org/10.1145/3539618.3591994}{doi:\nolinkurl{10.1145/3539618.3591994}}
+
+
+\bibitem[Ferrari~Dacrema et~al\mbox{.}(2019)]%
+        {dacrema2019arewereallymakingmuchprogress}
+\bibfield{author}{\bibinfo{person}{Maurizio Ferrari~Dacrema}, \bibinfo{person}{Paolo Cremonesi}, {and} \bibinfo{person}{Dietmar Jannach}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Are we really making much progress? A worrying analysis of recent neural recommendation approaches}. In \bibinfo{booktitle}{\emph{Proceedings of the 13th ACM Conference on Recommender Systems}} (Copenhagen, Denmark) \emph{(\bibinfo{series}{RecSys '19})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{101–109}.
+\newblock
+\showISBNx{9781450362436}
+\href{https://doi.org/10.1145/3298689.3347058}{doi:\nolinkurl{10.1145/3298689.3347058}}
+
+
+\bibitem[Frolov and Oseledets(2019)]%
+        {frolov2019hybridsvd}
+\bibfield{author}{\bibinfo{person}{Evgeny Frolov} {and} \bibinfo{person}{Ivan Oseledets}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{HybridSVD: when collaborative information is not enough}. In \bibinfo{booktitle}{\emph{Proceedings of the 13th ACM Conference on Recommender Systems}} (Copenhagen, Denmark) \emph{(\bibinfo{series}{RecSys '19})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{331–339}.
+\newblock
+\showISBNx{9781450362436}
+\href{https://doi.org/10.1145/3298689.3347055}{doi:\nolinkurl{10.1145/3298689.3347055}}
+
+
+\bibitem[Gusak et~al\mbox{.}(2024)]%
+        {gusak2024rece}
+\bibfield{author}{\bibinfo{person}{Danil Gusak}, \bibinfo{person}{Gleb Mezentsev}, \bibinfo{person}{Ivan Oseledets}, {and} \bibinfo{person}{Evgeny Frolov}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{RECE: Reduced Cross-Entropy Loss for Large-Catalogue Sequential Recommenders}. In \bibinfo{booktitle}{\emph{Proceedings of the 33rd ACM International Conference on Information and Knowledge Management}}. \bibinfo{pages}{3772–3776}.
+\newblock
+
+
+\bibitem[Gusak et~al\mbox{.}(2025)]%
+        {timetosplit2025}
+\bibfield{author}{\bibinfo{person}{Danil Gusak}, \bibinfo{person}{Anna Volodkevich}, \bibinfo{person}{Anton Klenitskiy}, \bibinfo{person}{Alexey Vasilev}, {and} \bibinfo{person}{Evgeny Frolov}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{Time to Split: Exploring Data Splitting Strategies for Offline Evaluation of Sequential Recommenders}. In \bibinfo{booktitle}{\emph{Proceedings of the 19th ACM Conference on Recommender Systems}}.
+\newblock
+\href{https://doi.org/10.1145/3705328.3748164}{doi:\nolinkurl{10.1145/3705328.3748164}}
+
+
+\bibitem[Harper et~al\mbox{.}(2016)]%
+        {ml1}
+\bibfield{author}{\bibinfo{person}{F.~Maxwell Harper}, \bibinfo{person}{Joseph~A. Konstan}, {and} \bibinfo{person}{Joseph A.}} \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{The MovieLens Datasets: History and Context}.
+\newblock \bibinfo{journal}{\emph{ACM Trans. Interact. Intell. Syst.}}  \bibinfo{volume}{5} (\bibinfo{year}{2016}), \bibinfo{pages}{19:1--19:19}.
+\newblock
+\urldef\tempurl%
+\url{https://api.semanticscholar.org/CorpusID:16619709}
+\showURL{%
+\tempurl}
+
+
+\bibitem[He et~al\mbox{.}(2016)]%
+        {behance}
+\bibfield{author}{\bibinfo{person}{Ruining He}, \bibinfo{person}{Chen Fang}, \bibinfo{person}{Zhaowen Wang}, {and} \bibinfo{person}{Julian McAuley}.} \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{Vista: A Visually, Socially, and Temporally-aware Model for Artistic Recommendation}. In \bibinfo{booktitle}{\emph{Proceedings of the 10th ACM Conference on Recommender Systems}} \emph{(\bibinfo{series}{RecSys ’16})}. \bibinfo{publisher}{ACM}.
+\newblock
+\href{https://doi.org/10.1145/2959100.2959152}{doi:\nolinkurl{10.1145/2959100.2959152}}
+
+
+\bibitem[Hidasi and Czapp(2023)]%
+        {hidasi2023widespread}
+\bibfield{author}{\bibinfo{person}{Bal{\'a}zs Hidasi} {and} \bibinfo{person}{{\'A}d{\'a}m~Tibor Czapp}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Widespread Flaws in Offline Evaluation of Recommender Systems}. In \bibinfo{booktitle}{\emph{Proceedings of the 17th ACM Conference on Recommender Systems}}. \bibinfo{pages}{848--855}.
+\newblock
+
+
+\bibitem[Higley et~al\mbox{.}(2022)]%
+        {filter_seen}
+\bibfield{author}{\bibinfo{person}{Karl Higley}, \bibinfo{person}{Even Oldridge}, \bibinfo{person}{Ronay Ak}, \bibinfo{person}{Sara Rabhi}, {and} \bibinfo{person}{Gabriel de Souza Pereira~Moreira}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Building and Deploying a Multi-Stage Recommender System with Merlin}. In \bibinfo{booktitle}{\emph{Proceedings of the 16th ACM Conference on Recommender Systems}} (Seattle, WA, USA) \emph{(\bibinfo{series}{RecSys '22})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{632–635}.
+\newblock
+\showISBNx{9781450392785}
+\href{https://doi.org/10.1145/3523227.3551468}{doi:\nolinkurl{10.1145/3523227.3551468}}
+
+
+\bibitem[Ji et~al\mbox{.}(2023)]%
+        {ji2023critical}
+\bibfield{author}{\bibinfo{person}{Yitong Ji}, \bibinfo{person}{Aixin Sun}, \bibinfo{person}{Jie Zhang}, {and} \bibinfo{person}{Chenliang Li}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{A critical study on data leakage in recommender system offline evaluation}.
+\newblock \bibinfo{journal}{\emph{ACM Transactions on Information Systems}} \bibinfo{volume}{41}, \bibinfo{number}{3} (\bibinfo{year}{2023}), \bibinfo{pages}{1--27}.
+\newblock
+
+
+\bibitem[Kang and McAuley(2018)]%
+        {kang2018self}
+\bibfield{author}{\bibinfo{person}{Wang-Cheng Kang} {and} \bibinfo{person}{Julian McAuley}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Self-attentive sequential recommendation}. In \bibinfo{booktitle}{\emph{2018 IEEE international conference on data mining (ICDM)}}. IEEE, \bibinfo{pages}{197--206}.
+\newblock
+
+
+\bibitem[Klenitskiy and Vasilev(2023)]%
+        {Klenitskiy_2023}
+\bibfield{author}{\bibinfo{person}{Anton Klenitskiy} {and} \bibinfo{person}{Alexey Vasilev}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Turning Dross Into Gold Loss: is BERT4Rec really better than SASRec?}. In \bibinfo{booktitle}{\emph{Proceedings of the 17th ACM Conference on Recommender Systems}} \emph{(\bibinfo{series}{RecSys ’23})}. \bibinfo{publisher}{ACM}.
+\newblock
+\href{https://doi.org/10.1145/3604915.3610644}{doi:\nolinkurl{10.1145/3604915.3610644}}
+
+
+\bibitem[Krichene and Rendle(2020)]%
+        {50163}
+\bibfield{author}{\bibinfo{person}{Walid Krichene} {and} \bibinfo{person}{Steffen Rendle}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{On Sampled Metrics for Item Recommendation}. In \bibinfo{booktitle}{\emph{KDD 2020}}.
+\newblock
+\urldef\tempurl%
+\url{https://dl.acm.org/doi/10.1145/3394486.3403226}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Lathia et~al\mbox{.}(2010)]%
+        {lathia2010temporaldiversity}
+\bibfield{author}{\bibinfo{person}{Neal Lathia}, \bibinfo{person}{Stephen Hailes}, \bibinfo{person}{Licia Capra}, {and} \bibinfo{person}{Xavier Amatriain}.} \bibinfo{year}{2010}\natexlab{}.
+\newblock \showarticletitle{Temporal diversity in recommender systems}. In \bibinfo{booktitle}{\emph{Proceedings of the 33rd International ACM SIGIR Conference on Research and Development in Information Retrieval}} (Geneva, Switzerland) \emph{(\bibinfo{series}{SIGIR '10})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{210–217}.
+\newblock
+\showISBNx{9781450301534}
+\href{https://doi.org/10.1145/1835449.1835486}{doi:\nolinkurl{10.1145/1835449.1835486}}
+
+
+\bibitem[Marlin(2004)]%
+        {marlin2004standardscenario}
+\bibfield{author}{\bibinfo{person}{Benjamin Marlin}.} \bibinfo{year}{2004}\natexlab{}.
+\newblock \showarticletitle{Collaborative Filtering: A Machine Learning Perspective}.
+\newblock  (\bibinfo{date}{02} \bibinfo{year}{2004}).
+\newblock
+
+
+\bibitem[McAuley et~al\mbox{.}(2012)]%
+        {mcauley2012beer}
+\bibfield{author}{\bibinfo{person}{Julian McAuley}, \bibinfo{person}{Jure Leskovec}, {and} \bibinfo{person}{Dan Jurafsky}.} \bibinfo{year}{2012}\natexlab{}.
+\newblock \showarticletitle{Learning attitudes and attributes from multi-aspect reviews}. In \bibinfo{booktitle}{\emph{2012 IEEE 12th International Conference on Data Mining}}. IEEE, \bibinfo{pages}{1020--1025}.
+\newblock
+
+
+\bibitem[McAuley et~al\mbox{.}(2015)]%
+        {mcauley2015imagebased}
+\bibfield{author}{\bibinfo{person}{Julian McAuley}, \bibinfo{person}{Christopher Targett}, \bibinfo{person}{Qinfeng Shi}, {and} \bibinfo{person}{Anton van~den Hengel}.} \bibinfo{year}{2015}\natexlab{}.
+\newblock \bibinfo{title}{Image-based Recommendations on Styles and Substitutes}.
+\newblock
+\showeprint[arxiv]{1506.04757}~[cs.CV]
+
+
+\bibitem[Mezentsev et~al\mbox{.}(2024)]%
+        {mezentsev2024scalable}
+\bibfield{author}{\bibinfo{person}{Gleb Mezentsev}, \bibinfo{person}{Danil Gusak}, \bibinfo{person}{Ivan Oseledets}, {and} \bibinfo{person}{Evgeny Frolov}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Scalable Cross-Entropy Loss for Sequential Recommendations with Large Item Catalogs}. In \bibinfo{booktitle}{\emph{Proceedings of the 18th ACM Conference on Recommender Systems}}. \bibinfo{pages}{475--485}.
+\newblock
+
+
+\bibitem[Olaleke et~al\mbox{.}(2021)]%
+        {olaleke2021dynamic}
+\bibfield{author}{\bibinfo{person}{Oluwafemi Olaleke}, \bibinfo{person}{Ivan Oseledets}, {and} \bibinfo{person}{Evgeny Frolov}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Dynamic modeling of user preferences for stable recommendations}. In \bibinfo{booktitle}{\emph{Proceedings of the 29th ACM Conference on User Modeling, Adaptation and Personalization}}. \bibinfo{pages}{262--266}.
+\newblock
+
+
+\bibitem[Park and Tuzhilin(2008)]%
+        {park2008longtail}
+\bibfield{author}{\bibinfo{person}{Yoon-Joo Park} {and} \bibinfo{person}{Alexander Tuzhilin}.} \bibinfo{year}{2008}\natexlab{}.
+\newblock \showarticletitle{The long tail of recommender systems and how to leverage it}. In \bibinfo{booktitle}{\emph{Proceedings of the 2008 ACM Conference on Recommender Systems}} (Lausanne, Switzerland) \emph{(\bibinfo{series}{RecSys '08})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{11–18}.
+\newblock
+\showISBNx{9781605580937}
+\href{https://doi.org/10.1145/1454008.1454012}{doi:\nolinkurl{10.1145/1454008.1454012}}
+
+
+\bibitem[Ricci et~al\mbox{.}(2010)]%
+        {handbook}
+\bibfield{author}{\bibinfo{person}{Francesco Ricci}, \bibinfo{person}{Lior Rokach}, {and} \bibinfo{person}{Bracha Shapira}.} \bibinfo{year}{2010}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Recommender Systems Handbook}}. Vol.~\bibinfo{volume}{1-35}.
+\newblock \bibinfo{pages}{1--35}.
+\newblock
+\showISBNx{978-0-387-85819-7}
+\href{https://doi.org/10.1007/978-0-387-85820-3_1}{doi:\nolinkurl{10.1007/978-0-387-85820-3_1}}
+
+
+\bibitem[Sachdeva and McAuley(2020)]%
+        {sachdeva2020howusefularereviews}
+\bibfield{author}{\bibinfo{person}{Noveen Sachdeva} {and} \bibinfo{person}{Julian McAuley}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{How Useful are Reviews for Recommendation? A Critical Review and Potential Improvements}. In \bibinfo{booktitle}{\emph{Proceedings of the 43rd International ACM SIGIR Conference on Research and Development in Information Retrieval}} (Virtual Event, China) \emph{(\bibinfo{series}{SIGIR '20})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{1845–1848}.
+\newblock
+\showISBNx{9781450380164}
+\href{https://doi.org/10.1145/3397271.3401281}{doi:\nolinkurl{10.1145/3397271.3401281}}
+
+
+\bibitem[Sarwar et~al\mbox{.}(2001)]%
+        {itemknn}
+\bibfield{author}{\bibinfo{person}{Badrul Sarwar}, \bibinfo{person}{George Karypis}, \bibinfo{person}{Joseph Konstan}, {and} \bibinfo{person}{John Riedl}.} \bibinfo{year}{2001}\natexlab{}.
+\newblock \showarticletitle{Item-based Collaborative Filtering Recommendation Algorithms}.
+\newblock \bibinfo{journal}{\emph{Proceedings of ACM World Wide Web Conference}}  \bibinfo{volume}{1} (\bibinfo{date}{08} \bibinfo{year}{2001}).
+\newblock
+\href{https://doi.org/10.1145/371920.372071}{doi:\nolinkurl{10.1145/371920.372071}}
+
+
+\bibitem[Singh et~al\mbox{.}(2024)]%
+        {singh2024bettergeneralizationsemanticids}
+\bibfield{author}{\bibinfo{person}{Anima Singh}, \bibinfo{person}{Trung Vu}, \bibinfo{person}{Nikhil Mehta}, \bibinfo{person}{Raghunandan Keshavan}, \bibinfo{person}{Maheswaran Sathiamoorthy}, \bibinfo{person}{Yilin Zheng}, \bibinfo{person}{Lichan Hong}, \bibinfo{person}{Lukasz Heldt}, \bibinfo{person}{Li Wei}, \bibinfo{person}{Devansh Tandon}, \bibinfo{person}{Ed~H. Chi}, {and} \bibinfo{person}{Xinyang Yi}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \bibinfo{title}{Better Generalization with Semantic IDs: A Case Study in Ranking for Recommendations}.
+\newblock
+\showeprint[arxiv]{2306.08121}~[cs.IR]
+\urldef\tempurl%
+\url{https://arxiv.org/abs/2306.08121}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Steck(2019)]%
+        {steck2019embarrassingly}
+\bibfield{author}{\bibinfo{person}{Harald Steck}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Embarrassingly shallow autoencoders for sparse data}. In \bibinfo{booktitle}{\emph{The World Wide Web Conference}}. \bibinfo{pages}{3251--3257}.
+\newblock
+
+
+\bibitem[Sukhorukov et~al\mbox{.}(2025)]%
+        {sukhorukov2025maximum}
+\bibfield{author}{\bibinfo{person}{Nikita Sukhorukov}, \bibinfo{person}{Danil Gusak}, {and} \bibinfo{person}{Evgeny Frolov}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{Maximum Impact with Fewer Features: Efficient Feature Selection for Cold-Start Recommenders through Collaborative Importance Weighting}.
+\newblock
+\href{https://doi.org/10.48550/arXiv.2508.06455}{doi:\nolinkurl{10.48550/arXiv.2508.06455}}
+\showeprint[arxiv]{2508.06455}
+
+
+\bibitem[Sun(2023)]%
+        {sun2023take}
+\bibfield{author}{\bibinfo{person}{Aixin Sun}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Take a fresh look at recommender systems from an evaluation standpoint}. In \bibinfo{booktitle}{\emph{Proceedings of the 46th International ACM SIGIR Conference on Research and Development in Information Retrieval}}. \bibinfo{pages}{2629--2638}.
+\newblock
+
+
+\bibitem[Sun et~al\mbox{.}(2020)]%
+        {sun2021areweevaluatingrigorouslypcore}
+\bibfield{author}{\bibinfo{person}{Zhu Sun}, \bibinfo{person}{Di Yu}, \bibinfo{person}{Hui Fang}, \bibinfo{person}{Jie Yang}, \bibinfo{person}{Xinghua Qu}, \bibinfo{person}{Jie Zhang}, {and} \bibinfo{person}{Cong Geng}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Are We Evaluating Rigorously? Benchmarking Recommendation for Reproducible Evaluation and Fair Comparison}. In \bibinfo{booktitle}{\emph{Proceedings of the 14th ACM Conference on Recommender Systems}} (Virtual Event, Brazil) \emph{(\bibinfo{series}{RecSys '20})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{23–32}.
+\newblock
+\showISBNx{9781450375832}
+\href{https://doi.org/10.1145/3383313.3412489}{doi:\nolinkurl{10.1145/3383313.3412489}}
+
+
+\bibitem[Visnovsky et~al\mbox{.}(2021)]%
+        {visnovsky2021cold}
+\bibfield{author}{\bibinfo{person}{Juraj Visnovsky}, \bibinfo{person}{Ondrej Kassak}, \bibinfo{person}{Michal Kompan}, {and} \bibinfo{person}{Maria Bielikova}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{The Cold-start Problem: Minimal Users' Activity Estimation}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint arXiv:2106.00102}} (\bibinfo{year}{2021}).
+\newblock
+
+
+\bibitem[Volodkevich et~al\mbox{.}(2024)]%
+        {2024autoregressive}
+\bibfield{author}{\bibinfo{person}{Anna Volodkevich}, \bibinfo{person}{Danil Gusak}, \bibinfo{person}{Anton Klenitskiy}, {and} \bibinfo{person}{Alexey Vasilev}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Autoregressive Generation Strategies for Top-K Sequential Recommendations}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint arXiv:2409.17730}} (\bibinfo{year}{2024}).
+\newblock
+
+
+\bibitem[Wang et~al\mbox{.}(2021)]%
+        {wang2021denoisingimplicitfeedbackforrecs}
+\bibfield{author}{\bibinfo{person}{Wenjie Wang}, \bibinfo{person}{Fuli Feng}, \bibinfo{person}{Xiangnan He}, \bibinfo{person}{Liqiang Nie}, {and} \bibinfo{person}{Tat-Seng Chua}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Denoising Implicit Feedback for Recommendation}. In \bibinfo{booktitle}{\emph{Proceedings of the 14th ACM International Conference on Web Search and Data Mining}} (Virtual Event, Israel) \emph{(\bibinfo{series}{WSDM '21})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{373–381}.
+\newblock
+\showISBNx{9781450382977}
+\href{https://doi.org/10.1145/3437963.3441800}{doi:\nolinkurl{10.1145/3437963.3441800}}
+
+
+\bibitem[Wu et~al\mbox{.}(2008)]%
+        {wu2008longtail}
+\bibfield{author}{\bibinfo{person}{Fei Wu}, \bibinfo{person}{Raphael Hoffmann}, {and} \bibinfo{person}{Daniel~S. Weld}.} \bibinfo{year}{2008}\natexlab{}.
+\newblock \showarticletitle{Information extraction from Wikipedia: moving down the long tail}. In \bibinfo{booktitle}{\emph{Proceedings of the 14th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining}} (Las Vegas, Nevada, USA) \emph{(\bibinfo{series}{KDD '08})}. \bibinfo{publisher}{Association for Computing Machinery}, \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{731–739}.
+\newblock
+\showISBNx{9781605581934}
+\href{https://doi.org/10.1145/1401890.1401978}{doi:\nolinkurl{10.1145/1401890.1401978}}
+
+
+\bibitem[Xue et~al\mbox{.}(2019)]%
+        {xue2019deepcf}
+\bibfield{author}{\bibinfo{person}{Feng Xue}, \bibinfo{person}{Xiangnan He}, \bibinfo{person}{Xiang Wang}, \bibinfo{person}{Jiandong Xu}, \bibinfo{person}{Kai Liu}, {and} \bibinfo{person}{Richang Hong}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Deep Item-based Collaborative Filtering for Top-N Recommendation}.
+\newblock \bibinfo{journal}{\emph{ACM Trans. Inf. Syst.}} \bibinfo{volume}{37}, \bibinfo{number}{3}, Article \bibinfo{articleno}{33} (\bibinfo{date}{April} \bibinfo{year}{2019}), \bibinfo{numpages}{25}~pages.
+\newblock
+\showISSN{1046-8188}
+\href{https://doi.org/10.1145/3314578}{doi:\nolinkurl{10.1145/3314578}}
+
+
+\end{thebibliography}

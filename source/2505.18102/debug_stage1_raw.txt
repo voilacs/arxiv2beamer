@@ -1,0 +1,91 @@
+```latex
+\documentclass[aspectratio=169,14pt]{beamer}
+\input{ADDITIONAL.tex}
+\usepackage{mathtools,amssymb}
+\usepackage{amsmath}
+\usepackage{bm}
+\usetheme{Berlin}
+\usecolortheme{dolphin}
+\usefonttheme{professionalfonts}
+\setbeamertemplate{footline}{}
+\institute{\normalsize created by paper2slides}
+\setbeamersize{text margin left=0.1cm, text margin right=0.3cm}
+\setbeamertemplate{headline}{}
+\setbeamertemplate{section in head/foot}{}
+\setbeamertemplate{subsection in head/foot}{}
+\setbeamertemplate{navigation symbols}{}
+
+\usepackage{graphicx} % Required for figures
+\usepackage{subcaption} % Required for subfigures
+
+\title{How Can I Publish My LLM Benchmark \\ Without Giving the True Answers Away?}
+\author{Takashi Ishida\textsuperscript{1,2} \quad Thanawat Lodkaew\textsuperscript{2} \quad Ikko Yamane\textsuperscript{3}}
+\institute{\textsuperscript{1}RIKEN \quad \textsuperscript{2}The University of Tokyo \quad \textsuperscript{3}ENSAI/CREST}
+
+\begin{document}
+
+\begin{frame}
+    \titlepage
+\end{frame}
+
+\begin{frame}{The LLM Benchmark Dilemma}
+    \begin{itemize}
+        \item Modern LLM benchmarks are extremely expensive to create (e.g., FrontierMath, Humanity's Last Exam).
+        \item Publishing ground-truth answers risks contaminating future LLMs.
+        \item Common mitigation: private benchmarks, but this requires trust, permits test-set overfitting, and limits accessibility.
+        \item We need a way to publish benchmarks openly without disclosing true answers.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{CapBencher: A Novel Approach}
+    \begin{itemize}
+        \item \textbf{Core Idea:} Inject randomness into answers, creating several logically correct options.
+        \item Only one randomized answer is included as the solution in the benchmark.
+        \item This "caps" the best possible accuracy, i.e., Bayes accuracy (e.g., 50\%).
+        \item \textbf{Contamination Detection:} If a model surpasses this capped Bayes accuracy, it's a strong signal of data contamination.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Theoretical Foundations}
+    \begin{itemize}
+        \item \textbf{Score Relationship:} Capped score is an increasing affine transformation of the original score (for multiple-choice).
+        \item \textbf{Unbiased Estimator:} An unbiased estimator for the original accuracy can be derived from the capped score.
+        \item \textbf{Variance:} The capped estimator has a slightly higher variance, but the absolute increase is modest.
+        \item \textbf{Statistical Test:} A one-sided binomial test is proposed for principled contamination detection.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Experimental Setup}
+    \begin{itemize}
+        \item \textbf{Tasks:} Direct answer (GSM8K), Multiple-choice (ARC-Challenge, GPQA, MMLU, HLE-MC, etc.), Binary-choice (BoolQ), Open-ended (HumanEval).
+        \item \textbf{Models:} Llama family, Qwen family, DeepSeek family (base and instruct).
+        \item \textbf{Contamination:} Simulated via continuous pretraining on capped benchmark data.
+        \item \textbf{Evaluation:} Track LLM progress, detect contamination, assess robustness, compare to baselines.
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Results: Tracking Progress \& Detecting Contamination}
+    \begin{itemize}
+        \item \textbf{Tracking Progress:} Capped benchmarks effectively track LLM improvement (Kendall's $\tau = 0.96$).
+        \item \textbf{Contamination Detection:} CapBencher accurately detected contamination across all models and benchmarks.
+        \item \textbf{Model Size Impact:} Larger models require fewer epochs to detect contamination.
+    \end{itemize}
+    \begin{figure}[h!]
+        \centering
+        \includegraphics[width=0.9\linewidth]{figures/plot_all-benchmarks_llama_qwen.pdf}
+        \caption{Performance of different models across benchmarks. Red dashed line is Bayes accuracy (50\%). $\star$ marks first detected contamination.}
+        \label{fig:results-all-benchmarks_llama_qwen}
+    \end{figure}
+\end{frame}
+
+\begin{frame}{Robustness and Comparison}
+    \begin{itemize}
+        \item \textbf{Bayes Accuracy Reduction:} Lower Bayes accuracy (e.g., 10\%) allows earlier detection but reduces tracking room.
+        \item \textbf{Deep Contamination:} Detected cross-lingual contamination for MMLU-ProX, but harder for GSM8K with reasoning.
+        \item \textbf{Comparison to Baselines:} CapBencher is more stable and robust than canary strings and Min-k\% methods.
+        \item \textbf{Private Evaluation:} Detected test-set overfitting in model merging scenarios, reducing need for multiple hidden test sets.
+    \end{itemize}
+\end{frame}
+
+\end{document}
+```

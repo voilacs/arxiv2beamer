@@ -1,0 +1,460 @@
+\begin{thebibliography}{81}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Akiba et~al.(2025)Akiba, Shing, Tang, Sun, and Ha]{akiba2024evolutionary}
+Takuya Akiba, Makoto Shing, Yujin Tang, Qi~Sun, and David Ha.
+\newblock {Evolutionary Optimization of Model Merging Recipes}.
+\newblock \emph{Nature Machine Intelligence}, 7\penalty0 (2):\penalty0 195–204, 2025.
+
+\bibitem[Amini et~al.(2019)Amini, Gabriel, Lin, Koncel-Kedziorski, Choi, and Hajishirzi]{amini2019mathqa}
+Aida Amini, Saadia Gabriel, Shanchuan Lin, Rik Koncel-Kedziorski, Yejin Choi, and Hannaneh Hajishirzi.
+\newblock {{M}ath{QA}: Towards Interpretable Math Word Problem Solving with Operation-Based Formalisms}.
+\newblock In \emph{NAACL}, 2019.
+
+\bibitem[Biderman et~al.(2023)Biderman, Prashanth, Sutawika, Schoelkopf, Anthony, Purohit, and Raff]{biderman2023neurips}
+Stella Biderman, Usvsn Prashanth, Lintang Sutawika, Hailey Schoelkopf, Quentin Anthony, Shivanshu Purohit, and Edward Raff.
+\newblock {Emergent and Predictable Memorization in Large Language Models}.
+\newblock \emph{NeurIPS}, 2023.
+
+\bibitem[Brown et~al.(2020)Brown, Mann, Ryder, Subbiah, Kaplan, Dhariwal, Neelakantan, Shyam, Sastry, Askell, Agarwal, Herbert-Voss, Krueger, Henighan, Child, Ramesh, Ziegler, Wu, Winter, Hesse, Chen, Sigler, Litwin, Gray, Chess, Clark, Berner, McCandlish, Radford, Sutskever, and Amodei]{brown2020neurips}
+Tom~B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, Sandhini Agarwal, Ariel Herbert-Voss, Gretchen Krueger, Tom Henighan, Rewon Child, Aditya Ramesh, Daniel~M. Ziegler, Jeffrey Wu, Clemens Winter, Christopher Hesse, Mark Chen, Eric Sigler, Mateusz Litwin, Scott Gray, Benjamin Chess, Jack Clark, Christopher Berner, Sam McCandlish, Alec Radford, Ilya Sutskever, and Dario Amodei.
+\newblock {Language Models are Few-Shot Learners}.
+\newblock In \emph{NeurIPS}, 2020.
+
+\bibitem[Carlini et~al.(2019)Carlini, Liu, Erlingsson, Kos, and Song]{carlini2019usenix}
+Nicholas Carlini, Chang Liu, {\'U}lfar Erlingsson, Jernej Kos, and Dawn Song.
+\newblock {The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks}.
+\newblock In \emph{USENIX Security Symposium}, 2019.
+
+\bibitem[Carlini et~al.(2021)Carlini, Tramer, Wallace, Jagielski, Herbert-Voss, Lee, Roberts, Brown, Song, Erlingsson, Oprea, and Raffel]{carlini2021usenix}
+Nicholas Carlini, Florian Tramer, Eric Wallace, Matthew Jagielski, Ariel Herbert-Voss, Katherine Lee, Adam Roberts, Tom Brown, Dawn Song, Ulfar Erlingsson, Alina Oprea, and Colin Raffel.
+\newblock {Extracting Training Data From Large Language Models}.
+\newblock In \emph{USENIX security symposium}, 2021.
+
+\bibitem[Carlini et~al.(2023)Carlini, Ippolito, Jagielski, Lee, Tram{\`{e}}r, and Zhang]{carlini2023iclr}
+Nicholas Carlini, Daphne Ippolito, Matthew Jagielski, Katherine Lee, Florian Tram{\`{e}}r, and Chiyuan Zhang.
+\newblock {Quantifying Memorization Across Neural Language Models}.
+\newblock In \emph{ICLR}, 2023.
+
+\bibitem[Casella and Berger(2002)]{casella_statistical_2002}
+George Casella and Roger~L. Berger.
+\newblock \emph{{Statistical Inference}}.
+\newblock Duxbury, 2002.
+
+\bibitem[Chen et~al.(2021)Chen, Tworek, Jun, Yuan, de~Oliveira~Pinto, Kaplan, Edwards, Burda, Joseph, Brockman, Ray, Puri, Krueger, Petrov, Khlaaf, Sastry, Mishkin, Chan, Gray, Ryder, Pavlov, Power, Kaiser, Bavarian, Winter, Tillet, Such, Cummings, Plappert, Chantzis, Barnes, Herbert-Voss, Guss, Nichol, Paino, Tezak, Tang, Babuschkin, Balaji, Jain, Saunders, Hesse, Carr, Leike, Achiam, Misra, Morikawa, Radford, Knight, Brundage, Murati, Mayer, Welinder, McGrew, Amodei, McCandlish, Sutskever, and Zaremba]{chen2021humaneval}
+Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique~Ponde de~Oliveira~Pinto, Jared Kaplan, Harri Edwards, Yuri Burda, Nicholas Joseph, Greg Brockman, Alex Ray, Raul Puri, Gretchen Krueger, Michael Petrov, Heidy Khlaaf, Girish Sastry, Pamela Mishkin, Brooke Chan, Scott Gray, Nick Ryder, Mikhail Pavlov, Alethea Power, Lukasz Kaiser, Mohammad Bavarian, Clemens Winter, Philippe Tillet, Felipe~Petroski Such, Dave Cummings, Matthias Plappert, Fotios Chantzis, Elizabeth Barnes, Ariel Herbert-Voss, William~Hebgen Guss, Alex Nichol, Alex Paino, Nikolas Tezak, Jie Tang, Igor Babuschkin, Suchir Balaji, Shantanu Jain, William Saunders, Christopher Hesse, Andrew~N. Carr, Jan Leike, Josh Achiam, Vedant Misra, Evan Morikawa, Alec Radford, Matthew Knight, Miles Brundage, Mira Murati, Katie Mayer, Peter Welinder, Bob McGrew, Dario Amodei, Sam McCandlish, Ilya Sutskever, and Wojciech Zaremba.
+\newblock {Evaluating Large Language Models Trained on Code}.
+\newblock \emph{arXiv preprint arXiv:2107.03374}, 2021.
+
+\bibitem[Chen et~al.(2025)Chen, Chen, Li, Jiang, Wan, He, Ran, Gu, Li, Xie, and Ray]{chen2025arxiv}
+Simin Chen, Yiming Chen, Zexin Li, Yifan Jiang, Zhongwei Wan, Yixin He, Dezhi Ran, Tianle Gu, Haizhou Li, Tao Xie, and Baishakhi Ray.
+\newblock {Recent Advances in Large Langauge Model Benchmarks against Data Contamination: From Static to Dynamic Evaluation}.
+\newblock \emph{arXiv preprint arXiv:2502.17521}, 2025.
+
+\bibitem[Clark et~al.(2019)Clark, Lee, Chang, Kwiatkowski, Collins, and Toutanova]{clark2019boolq}
+Christopher Clark, Kenton Lee, Ming-Wei Chang, Tom Kwiatkowski, Michael Collins, and Kristina Toutanova.
+\newblock {BoolQ: Exploring the Surprising Difficulty of Natural Yes/No Questions}.
+\newblock \emph{arXiv preprint arXiv:1905.10044}, 2019.
+
+\bibitem[Clark et~al.(2018)Clark, Cowhey, Etzioni, Khot, Sabharwal, Schoenick, and Tafjord]{allenai2018arc}
+Peter Clark, Isaac Cowhey, Oren Etzioni, Tushar Khot, Ashish Sabharwal, Carissa Schoenick, and Oyvind Tafjord.
+\newblock {Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge}.
+\newblock \emph{arXiv preprint arXiv:1803.05457v1}, 2018.
+
+\bibitem[Cobbe et~al.(2021)Cobbe, Kosaraju, Bavarian, Chen, Jun, Kaiser, Plappert, Tworek, Hilton, Nakano, Hesse, and Schulman]{cobbe2021gsm8k}
+Karl Cobbe, Vineet Kosaraju, Mohammad Bavarian, Mark Chen, Heewoo Jun, Lukasz Kaiser, Matthias Plappert, Jerry Tworek, Jacob Hilton, Reiichiro Nakano, Christopher Hesse, and John Schulman.
+\newblock {Training Verifiers to Solve Math Word Problems}.
+\newblock \emph{arXiv preprint arXiv:2110.14168}, 2021.
+
+\bibitem[Cover and Hart(1967)]{cover1967nearest}
+Thomas Cover and Peter Hart.
+\newblock {Nearest Neighbor Pattern Classification}.
+\newblock \emph{IEEE Transactions on Information Theory}, 13\penalty0 (1):\penalty0 21--27, 1967.
+
+\bibitem[Deng et~al.(2024)Deng, Zhao, Tang, Gerstein, and Cohan]{deng2024naacl}
+Chunyuan Deng, Yilun Zhao, Xiangru Tang, Mark Gerstein, and Arman Cohan.
+\newblock {Investigating Data Contamination in Modern Benchmarks for Large Language Models}.
+\newblock In \emph{NAACL}, 2024.
+
+\bibitem[Deng et~al.(2009)Deng, Dong, Socher, Li, Li, and Fei-Fei]{deng2009imagenet}
+Jia Deng, Wei Dong, Richard Socher, Li-Jia Li, Kai Li, and Li~Fei-Fei.
+\newblock {ImageNet: A Large-Scale Hierarchical Image Database}.
+\newblock In \emph{CVPR}, 2009.
+
+\bibitem[Duan et~al.(2024)Duan, Suri, Mireshghallah, Min, Shi, Zettlemoyer, Tsvetkov, Choi, Evans, and Hajishirzi]{duan2024colm}
+Michael Duan, Anshuman Suri, Niloofar Mireshghallah, Sewon Min, Weijia Shi, Luke Zettlemoyer, Yulia Tsvetkov, Yejin Choi, David Evans, and Hannaneh Hajishirzi.
+\newblock {Do Membership Inference Attacks Work on Large Language Models?}
+\newblock In \emph{COLM}, 2024.
+
+\bibitem[Fukunaga and Hostetler(1975)]{fukunaga1975k}
+Keinosuke Fukunaga and L~Hostetler.
+\newblock {K-Nearest-Neighbor Bayes-Risk Estimation}.
+\newblock \emph{IEEE Transactions on Information Theory}, 21\penalty0 (3):\penalty0 285--293, 1975.
+
+\bibitem[Gema et~al.(2025)Gema, Leang, Hong, Devoto, Mancino, Saxena, He, Zhao, Du, Madani, Barale, McHardy, Harris, Kaddour, van Krieken, and Minervini]{gema2025naacl}
+Aryo~Pradipta Gema, Joshua Ong~Jun Leang, Giwon Hong, Alessio Devoto, Alberto Carlo~Maria Mancino, Rohit Saxena, Xuanli He, Yu~Zhao, Xiaotang Du, Mohammad Reza~Ghasemi Madani, Claire Barale, Robert McHardy, Joshua Harris, Jean Kaddour, Emile van Krieken, and Pasquale Minervini.
+\newblock {Are We Done with MMLU?}
+\newblock In \emph{NAACL}, 2025.
+
+\bibitem[Glazer et~al.(2024)Glazer, Erdil, Besiroglu, Chicharro, Chen, Gunning, Olsson, Denain, Ho, de~Oliveira~Santos, Järviniemi, Barnett, Sandler, Vrzala, Sevilla, Ren, Pratt, Levine, Barkley, Stewart, Grechuk, Grechuk, Enugandla, and Wildon]{glazer2024frontiermath}
+Elliot Glazer, Ege Erdil, Tamay Besiroglu, Diego Chicharro, Evan Chen, Alex Gunning, Caroline~Falkman Olsson, Jean-Stanislas Denain, Anson Ho, Emily de~Oliveira~Santos, Olli Järviniemi, Matthew Barnett, Robert Sandler, Matej Vrzala, Jaime Sevilla, Qiuyu Ren, Elizabeth Pratt, Lionel Levine, Grant Barkley, Natalie Stewart, Bogdan Grechuk, Tetiana Grechuk, Shreepranav~Varma Enugandla, and Mark Wildon.
+\newblock {FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI}.
+\newblock \emph{arXiv preprint arXiv:2411.04872}, 2024.
+
+\bibitem[Golchin and Surdeanu(2023)]{golchin2023data}
+Shahriar Golchin and Mihai Surdeanu.
+\newblock {Data Contamination Quiz: A Tool to Detect and Estimate Contamination in Large Language Models}.
+\newblock \emph{arXiv preprint arXiv:2311.06233}, 2023.
+
+\bibitem[Golchin and Surdeanu(2024)]{golchin2023time}
+Shahriar Golchin and Mihai Surdeanu.
+\newblock {Time Travel in LLMs: Tracing Data Contamination in Large Language Models}.
+\newblock In \emph{ICLR}, 2024.
+
+\bibitem[Grattafiori et~al.(2024)Grattafiori, Dubey, Jauhri, Pandey, Kadian, Al-Dahle, Letman, Mathur, Schelten, Vaughan, Yang, Fan, Goyal, Hartshorn, Yang, Mitra, Sravankumar, Korenev, Hinsvark, Rao, Zhang, Rodriguez, Gregerson, Spataru, Roziere, Biron, Tang, Chern, Caucheteux, Nayak, Bi, Marra, McConnell, Keller, Touret, Wu, Wong, Ferrer, Nikolaidis, Allonsius, Song, Pintz, Livshits, Wyatt, Esiobu, Choudhary, Mahajan, Garcia-Olano, Perino, Hupkes, Lakomkin, AlBadawy, Lobanova, Dinan, Smith, Radenovic, Guzmán, Zhang, Synnaeve, Lee, Anderson, Thattai, Nail, Mialon, Pang, Cucurell, Nguyen, Korevaar, Xu, Touvron, Zarov, Ibarra, Kloumann, Misra, Evtimov, Zhang, Copet, Lee, Geffert, Vranes, Park, Mahadeokar, Shah, van~der Linde, Billock, Hong, Lee, Fu, Chi, Huang, Liu, Wang, Yu, Bitton, Spisak, Park, Rocca, Johnstun, Saxe, Jia, Alwala, Prasad, Upasani, Plawiak, Li, Heafield, Stone, El-Arini, Iyer, Malik, Chiu, Bhalla, Lakhotia, Rantala-Yeary, van~der Maaten, Chen, Tan, Jenkins, Martin, Madaan, Malo, Blecher,
+  Landzaat, de~Oliveira, Muzzi, Pasupuleti, Singh, Paluri, Kardas, Tsimpoukelli, Oldham, Rita, Pavlova, Kambadur, Lewis, Si, Singh, Hassan, Goyal, Torabi, Bashlykov, Bogoychev, Chatterji, Zhang, Duchenne, Çelebi, Alrassy, Zhang, Li, Vasic, Weng, Bhargava, Dubal, Krishnan, Koura, Xu, He, Dong, Srinivasan, Ganapathy, Calderer, Cabral, Stojnic, Raileanu, Maheswari, Girdhar, Patel, Sauvestre, Polidoro, Sumbaly, Taylor, Silva, Hou, Wang, Hosseini, Chennabasappa, Singh, Bell, Kim, Edunov, Nie, Narang, Raparthy, Shen, Wan, Bhosale, Zhang, Vandenhende, Batra, Whitman, Sootla, Collot, Gururangan, Borodinsky, Herman, Fowler, Sheasha, Georgiou, Scialom, Speckbacher, Mihaylov, Xiao, Karn, Goswami, Gupta, Ramanathan, Kerkez, Gonguet, Do, Vogeti, Albiero, Petrovic, Chu, Xiong, Fu, Meers, Martinet, Wang, Wang, Tan, Xia, Xie, Jia, Wang, Goldschlag, Gaur, Babaei, Wen, Song, Zhang, Li, Mao, Coudert, Yan, Chen, Papakipos, Singh, Srivastava, Jain, Kelsey, Shajnfeld, Gangidi, Victoria, Goldstand, Menon, Sharma, Boesenberg,
+  Baevski, Feinstein, Kallet, Sangani, Teo, Yunus, Lupu, Alvarado, Caples, Gu, Ho, Poulton, Ryan, Ramchandani, Dong, Franco, Goyal, Saraf, Chowdhury, Gabriel, Bharambe, Eisenman, Yazdan, James, Maurer, Leonhardi, Huang, Loyd, Paola, Paranjape, Liu, Wu, Ni, Hancock, Wasti, Spence, Stojkovic, Gamido, Montalvo, Parker, Burton, Mejia, Liu, Wang, Kim, Zhou, Hu, Chu, Cai, Tindal, Feichtenhofer, Gao, Civin, Beaty, Kreymer, Li, Adkins, Xu, Testuggine, David, Parikh, Liskovich, Foss, Wang, Le, Holland, Dowling, Jamil, Montgomery, Presani, Hahn, Wood, Le, Brinkman, Arcaute, Dunbar, Smothers, Sun, Kreuk, Tian, Kokkinos, Ozgenel, Caggioni, Kanayet, Seide, Florez, Schwarz, Badeer, Swee, Halpern, Herman, Sizov, Guangyi, Zhang, Lakshminarayanan, Inan, Shojanazeri, Zou, Wang, Zha, Habeeb, Rudolph, Suk, Aspegren, Goldman, Zhan, Damlaj, Molybog, Tufanov, Leontiadis, Veliche, Gat, Weissman, Geboski, Kohli, Lam, Asher, Gaya, Marcus, Tang, Chan, Zhen, Reizenstein, Teboul, Zhong, Jin, Yang, Cummings, Carvill, Shepard, McPhie,
+  Torres, Ginsburg, Wang, Wu, U, Saxena, Khandelwal, Zand, Matosich, Veeraraghavan, Michelena, Li, Jagadeesh, Huang, Chawla, Huang, Chen, Garg, A, Silva, Bell, Zhang, Guo, Yu, Moshkovich, Wehrstedt, Khabsa, Avalani, Bhatt, Mankus, Hasson, Lennie, Reso, Groshev, Naumov, Lathi, Keneally, Liu, Seltzer, Valko, Restrepo, Patel, Vyatskov, Samvelyan, Clark, Macey, Wang, Hermoso, Metanat, Rastegari, Bansal, Santhanam, Parks, White, Bawa, Singhal, Egebo, Usunier, Mehta, Laptev, Dong, Cheng, Chernoguz, Hart, Salpekar, Kalinli, Kent, Parekh, Saab, Balaji, Rittner, Bontrager, Roux, Dollar, Zvyagina, Ratanchandani, Yuvraj, Liang, Alao, Rodriguez, Ayub, Murthy, Nayani, Mitra, Parthasarathy, Li, Hogan, Battey, Wang, Howes, Rinott, Mehta, Siby, Bondu, Datta, Chugh, Hunt, Dhillon, Sidorov, Pan, Mahajan, Verma, Yamamoto, Ramaswamy, Lindsay, Lindsay, Feng, Lin, Zha, Patil, Shankar, Zhang, Zhang, Wang, Agarwal, Sajuyigbe, Chintala, Max, Chen, Kehoe, Satterfield, Govindaprasad, Gupta, Deng, Cho, Virk, Subramanian, Choudhury,
+  Goldman, Remez, Glaser, Best, Koehler, Robinson, Li, Zhang, Matthews, Chou, Shaked, Vontimitta, Ajayi, Montanez, Mohan, Kumar, Mangla, Ionescu, Poenaru, Mihailescu, Ivanov, Li, Wang, Jiang, Bouaziz, Constable, Tang, Wu, Wang, Wu, Gao, Kleinman, Chen, Hu, Jia, Qi, Li, Zhang, Zhang, Adi, Nam, Yu, Wang, Zhao, Hao, Qian, Li, He, Rait, DeVito, Rosnbrick, Wen, Yang, Zhao, and Ma]{grattafiori2024llama3}
+Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek Kadian, Ahmad Al-Dahle, Aiesha Letman, Akhil Mathur, Alan Schelten, Alex Vaughan, Amy Yang, Angela Fan, Anirudh Goyal, Anthony Hartshorn, Aobo Yang, Archi Mitra, Archie Sravankumar, Artem Korenev, Arthur Hinsvark, Arun Rao, Aston Zhang, Aurelien Rodriguez, Austen Gregerson, Ava Spataru, Baptiste Roziere, Bethany Biron, Binh Tang, Bobbie Chern, Charlotte Caucheteux, Chaya Nayak, Chloe Bi, Chris Marra, Chris McConnell, Christian Keller, Christophe Touret, Chunyang Wu, Corinne Wong, Cristian~Canton Ferrer, Cyrus Nikolaidis, Damien Allonsius, Daniel Song, Danielle Pintz, Danny Livshits, Danny Wyatt, David Esiobu, Dhruv Choudhary, Dhruv Mahajan, Diego Garcia-Olano, Diego Perino, Dieuwke Hupkes, Egor Lakomkin, Ehab AlBadawy, Elina Lobanova, Emily Dinan, Eric~Michael Smith, Filip Radenovic, Francisco Guzmán, Frank Zhang, Gabriel Synnaeve, Gabrielle Lee, Georgia~Lewis Anderson, Govind Thattai, Graeme Nail, Gregoire Mialon, Guan Pang,
+  Guillem Cucurell, Hailey Nguyen, Hannah Korevaar, Hu~Xu, Hugo Touvron, Iliyan Zarov, Imanol~Arrieta Ibarra, Isabel Kloumann, Ishan Misra, Ivan Evtimov, Jack Zhang, Jade Copet, Jaewon Lee, Jan Geffert, Jana Vranes, Jason Park, Jay Mahadeokar, Jeet Shah, Jelmer van~der Linde, Jennifer Billock, Jenny Hong, Jenya Lee, Jeremy Fu, Jianfeng Chi, Jianyu Huang, Jiawen Liu, Jie Wang, Jiecao Yu, Joanna Bitton, Joe Spisak, Jongsoo Park, Joseph Rocca, Joshua Johnstun, Joshua Saxe, Junteng Jia, Kalyan~Vasuden Alwala, Karthik Prasad, Kartikeya Upasani, Kate Plawiak, Ke~Li, Kenneth Heafield, Kevin Stone, Khalid El-Arini, Krithika Iyer, Kshitiz Malik, Kuenley Chiu, Kunal Bhalla, Kushal Lakhotia, Lauren Rantala-Yeary, Laurens van~der Maaten, Lawrence Chen, Liang Tan, Liz Jenkins, Louis Martin, Lovish Madaan, Lubo Malo, Lukas Blecher, Lukas Landzaat, Luke de~Oliveira, Madeline Muzzi, Mahesh Pasupuleti, Mannat Singh, Manohar Paluri, Marcin Kardas, Maria Tsimpoukelli, Mathew Oldham, Mathieu Rita, Maya Pavlova, Melanie Kambadur,
+  Mike Lewis, Min Si, Mitesh~Kumar Singh, Mona Hassan, Naman Goyal, Narjes Torabi, Nikolay Bashlykov, Nikolay Bogoychev, Niladri Chatterji, Ning Zhang, Olivier Duchenne, Onur Çelebi, Patrick Alrassy, Pengchuan Zhang, Pengwei Li, Petar Vasic, Peter Weng, Prajjwal Bhargava, Pratik Dubal, Praveen Krishnan, Punit~Singh Koura, Puxin Xu, Qing He, Qingxiao Dong, Ragavan Srinivasan, Raj Ganapathy, Ramon Calderer, Ricardo~Silveira Cabral, Robert Stojnic, Roberta Raileanu, Rohan Maheswari, Rohit Girdhar, Rohit Patel, Romain Sauvestre, Ronnie Polidoro, Roshan Sumbaly, Ross Taylor, Ruan Silva, Rui Hou, Rui Wang, Saghar Hosseini, Sahana Chennabasappa, Sanjay Singh, Sean Bell, Seohyun~Sonia Kim, Sergey Edunov, Shaoliang Nie, Sharan Narang, Sharath Raparthy, Sheng Shen, Shengye Wan, Shruti Bhosale, Shun Zhang, Simon Vandenhende, Soumya Batra, Spencer Whitman, Sten Sootla, Stephane Collot, Suchin Gururangan, Sydney Borodinsky, Tamar Herman, Tara Fowler, Tarek Sheasha, Thomas Georgiou, Thomas Scialom, Tobias Speckbacher,
+  Todor Mihaylov, Tong Xiao, Ujjwal Karn, Vedanuj Goswami, Vibhor Gupta, Vignesh Ramanathan, Viktor Kerkez, Vincent Gonguet, Virginie Do, Vish Vogeti, Vítor Albiero, Vladan Petrovic, Weiwei Chu, Wenhan Xiong, Wenyin Fu, Whitney Meers, Xavier Martinet, Xiaodong Wang, Xiaofang Wang, Xiaoqing~Ellen Tan, Xide Xia, Xinfeng Xie, Xuchao Jia, Xuewei Wang, Yaelle Goldschlag, Yashesh Gaur, Yasmine Babaei, Yi~Wen, Yiwen Song, Yuchen Zhang, Yue Li, Yuning Mao, Zacharie~Delpierre Coudert, Zheng Yan, Zhengxing Chen, Zoe Papakipos, Aaditya Singh, Aayushi Srivastava, Abha Jain, Adam Kelsey, Adam Shajnfeld, Adithya Gangidi, Adolfo Victoria, Ahuva Goldstand, Ajay Menon, Ajay Sharma, Alex Boesenberg, Alexei Baevski, Allie Feinstein, Amanda Kallet, Amit Sangani, Amos Teo, Anam Yunus, Andrei Lupu, Andres Alvarado, Andrew Caples, Andrew Gu, Andrew Ho, Andrew Poulton, Andrew Ryan, Ankit Ramchandani, Annie Dong, Annie Franco, Anuj Goyal, Aparajita Saraf, Arkabandhu Chowdhury, Ashley Gabriel, Ashwin Bharambe, Assaf Eisenman, Azadeh
+  Yazdan, Beau James, Ben Maurer, Benjamin Leonhardi, Bernie Huang, Beth Loyd, Beto~De Paola, Bhargavi Paranjape, Bing Liu, Bo~Wu, Boyu Ni, Braden Hancock, Bram Wasti, Brandon Spence, Brani Stojkovic, Brian Gamido, Britt Montalvo, Carl Parker, Carly Burton, Catalina Mejia, Ce~Liu, Changhan Wang, Changkyu Kim, Chao Zhou, Chester Hu, Ching-Hsiang Chu, Chris Cai, Chris Tindal, Christoph Feichtenhofer, Cynthia Gao, Damon Civin, Dana Beaty, Daniel Kreymer, Daniel Li, David Adkins, David Xu, Davide Testuggine, Delia David, Devi Parikh, Diana Liskovich, Didem Foss, Dingkang Wang, Duc Le, Dustin Holland, Edward Dowling, Eissa Jamil, Elaine Montgomery, Eleonora Presani, Emily Hahn, Emily Wood, Eric-Tuan Le, Erik Brinkman, Esteban Arcaute, Evan Dunbar, Evan Smothers, Fei Sun, Felix Kreuk, Feng Tian, Filippos Kokkinos, Firat Ozgenel, Francesco Caggioni, Frank Kanayet, Frank Seide, Gabriela~Medina Florez, Gabriella Schwarz, Gada Badeer, Georgia Swee, Gil Halpern, Grant Herman, Grigory Sizov, Guangyi, Zhang, Guna
+  Lakshminarayanan, Hakan Inan, Hamid Shojanazeri, Han Zou, Hannah Wang, Hanwen Zha, Haroun Habeeb, Harrison Rudolph, Helen Suk, Henry Aspegren, Hunter Goldman, Hongyuan Zhan, Ibrahim Damlaj, Igor Molybog, Igor Tufanov, Ilias Leontiadis, Irina-Elena Veliche, Itai Gat, Jake Weissman, James Geboski, James Kohli, Janice Lam, Japhet Asher, Jean-Baptiste Gaya, Jeff Marcus, Jeff Tang, Jennifer Chan, Jenny Zhen, Jeremy Reizenstein, Jeremy Teboul, Jessica Zhong, Jian Jin, Jingyi Yang, Joe Cummings, Jon Carvill, Jon Shepard, Jonathan McPhie, Jonathan Torres, Josh Ginsburg, Junjie Wang, Kai Wu, Kam~Hou U, Karan Saxena, Kartikay Khandelwal, Katayoun Zand, Kathy Matosich, Kaushik Veeraraghavan, Kelly Michelena, Keqian Li, Kiran Jagadeesh, Kun Huang, Kunal Chawla, Kyle Huang, Lailin Chen, Lakshya Garg, Lavender A, Leandro Silva, Lee Bell, Lei Zhang, Liangpeng Guo, Licheng Yu, Liron Moshkovich, Luca Wehrstedt, Madian Khabsa, Manav Avalani, Manish Bhatt, Martynas Mankus, Matan Hasson, Matthew Lennie, Matthias Reso, Maxim
+  Groshev, Maxim Naumov, Maya Lathi, Meghan Keneally, Miao Liu, Michael~L. Seltzer, Michal Valko, Michelle Restrepo, Mihir Patel, Mik Vyatskov, Mikayel Samvelyan, Mike Clark, Mike Macey, Mike Wang, Miquel~Jubert Hermoso, Mo~Metanat, Mohammad Rastegari, Munish Bansal, Nandhini Santhanam, Natascha Parks, Natasha White, Navyata Bawa, Nayan Singhal, Nick Egebo, Nicolas Usunier, Nikhil Mehta, Nikolay~Pavlovich Laptev, Ning Dong, Norman Cheng, Oleg Chernoguz, Olivia Hart, Omkar Salpekar, Ozlem Kalinli, Parkin Kent, Parth Parekh, Paul Saab, Pavan Balaji, Pedro Rittner, Philip Bontrager, Pierre Roux, Piotr Dollar, Polina Zvyagina, Prashant Ratanchandani, Pritish Yuvraj, Qian Liang, Rachad Alao, Rachel Rodriguez, Rafi Ayub, Raghotham Murthy, Raghu Nayani, Rahul Mitra, Rangaprabhu Parthasarathy, Raymond Li, Rebekkah Hogan, Robin Battey, Rocky Wang, Russ Howes, Ruty Rinott, Sachin Mehta, Sachin Siby, Sai~Jayesh Bondu, Samyak Datta, Sara Chugh, Sara Hunt, Sargun Dhillon, Sasha Sidorov, Satadru Pan, Saurabh Mahajan,
+  Saurabh Verma, Seiji Yamamoto, Sharadh Ramaswamy, Shaun Lindsay, Shaun Lindsay, Sheng Feng, Shenghao Lin, Shengxin~Cindy Zha, Shishir Patil, Shiva Shankar, Shuqiang Zhang, Shuqiang Zhang, Sinong Wang, Sneha Agarwal, Soji Sajuyigbe, Soumith Chintala, Stephanie Max, Stephen Chen, Steve Kehoe, Steve Satterfield, Sudarshan Govindaprasad, Sumit Gupta, Summer Deng, Sungmin Cho, Sunny Virk, Suraj Subramanian, Sy~Choudhury, Sydney Goldman, Tal Remez, Tamar Glaser, Tamara Best, Thilo Koehler, Thomas Robinson, Tianhe Li, Tianjun Zhang, Tim Matthews, Timothy Chou, Tzook Shaked, Varun Vontimitta, Victoria Ajayi, Victoria Montanez, Vijai Mohan, Vinay~Satish Kumar, Vishal Mangla, Vlad Ionescu, Vlad Poenaru, Vlad~Tiberiu Mihailescu, Vladimir Ivanov, Wei Li, Wenchen Wang, Wenwen Jiang, Wes Bouaziz, Will Constable, Xiaocheng Tang, Xiaojian Wu, Xiaolan Wang, Xilun Wu, Xinbo Gao, Yaniv Kleinman, Yanjun Chen, Ye~Hu, Ye~Jia, Ye~Qi, Yenda Li, Yilin Zhang, Ying Zhang, Yossi Adi, Youngjin Nam, Yu, Wang, Yu~Zhao, Yuchen Hao, Yundi
+  Qian, Yunlu Li, Yuzi He, Zach Rait, Zachary DeVito, Zef Rosnbrick, Zhaoduo Wen, Zhenyu Yang, Zhiwei Zhao, and Zhiyu Ma.
+\newblock {The Llama 3 Herd of Models}.
+\newblock \emph{arXiv preprint arXiv:2407.21783}, 2024.
+
+\bibitem[Guo et~al.(2025)Guo, Yang, Zhang, Song, Zhang, Xu, Zhu, Ma, Wang, Bi, Zhang, Yu, Wu, Wu, Gou, Shao, Li, Gao, Liu, Xue, Wang, Wu, Feng, Lu, Zhao, Deng, Zhang, Ruan, Dai, Chen, Ji, Li, Lin, Dai, Luo, Hao, Chen, Li, Zhang, Bao, Xu, Wang, Ding, Xin, Gao, Qu, Li, Guo, Li, Wang, Chen, Yuan, Qiu, Li, Cai, Ni, Liang, Chen, Dong, Hu, Gao, Guan, Huang, Yu, Wang, Zhang, Zhao, Wang, Zhang, Xu, Xia, Zhang, Zhang, Tang, Li, Wang, Li, Tian, Huang, Zhang, Wang, Chen, Du, Ge, Zhang, Pan, Wang, Chen, Jin, Chen, Lu, Zhou, Chen, Ye, Wang, Yu, Zhou, Pan, Li, Zhou, Wu, Ye, Yun, Pei, Sun, Wang, Zeng, Zhao, Liu, Liang, Gao, Yu, Zhang, Xiao, An, Liu, Wang, Chen, Nie, Cheng, Liu, Xie, Liu, Yang, Li, Su, Lin, Li, Jin, Shen, Chen, Sun, Wang, Song, Zhou, Wang, Shan, Li, Wang, Wei, Zhang, Xu, Li, Zhao, Sun, Wang, Yu, Zhang, Shi, Xiong, He, Piao, Wang, Tan, Ma, Liu, Guo, Ou, Wang, Gong, Zou, He, Xiong, Luo, You, Liu, Zhou, Zhu, Xu, Huang, Li, Zheng, Zhu, Ma, Tang, Zha, Yan, Ren, Ren, Sha, Fu, Xu, Xie, Zhang, Hao, Ma, Yan, Wu, Gu,
+  Zhu, Liu, Li, Xie, Song, Pan, Huang, Xu, Zhang, and Zhang]{deepseekr1}
+Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song, Ruoyu Zhang, Runxin Xu, Qihao Zhu, Shirong Ma, Peiyi Wang, Xiao Bi, Xiaokang Zhang, Xingkai Yu, Yu~Wu, Z.~F. Wu, Zhibin Gou, Zhihong Shao, Zhuoshu Li, Ziyi Gao, Aixin Liu, Bing Xue, Bingxuan Wang, Bochao Wu, Bei Feng, Chengda Lu, Chenggang Zhao, Chengqi Deng, Chenyu Zhang, Chong Ruan, Damai Dai, Deli Chen, Dongjie Ji, Erhang Li, Fangyun Lin, Fucong Dai, Fuli Luo, Guangbo Hao, Guanting Chen, Guowei Li, H.~Zhang, Han Bao, Hanwei Xu, Haocheng Wang, Honghui Ding, Huajian Xin, Huazuo Gao, Hui Qu, Hui Li, Jianzhong Guo, Jiashi Li, Jiawei Wang, Jingchang Chen, Jingyang Yuan, Junjie Qiu, Junlong Li, J.~L. Cai, Jiaqi Ni, Jian Liang, Jin Chen, Kai Dong, Kai Hu, Kaige Gao, Kang Guan, Kexin Huang, Kuai Yu, Lean Wang, Lecong Zhang, Liang Zhao, Litong Wang, Liyue Zhang, Lei Xu, Leyi Xia, Mingchuan Zhang, Minghua Zhang, Minghui Tang, Meng Li, Miaojun Wang, Mingming Li, Ning Tian, Panpan Huang, Peng Zhang, Qiancheng Wang, Qinyu Chen, Qiushi Du, Ruiqi Ge, Ruisong Zhang,
+  Ruizhe Pan, Runji Wang, R.~J. Chen, R.~L. Jin, Ruyi Chen, Shanghao Lu, Shangyan Zhou, Shanhuang Chen, Shengfeng Ye, Shiyu Wang, Shuiping Yu, Shunfeng Zhou, Shuting Pan, S.~S. Li, Shuang Zhou, Shaoqing Wu, Shengfeng Ye, Tao Yun, Tian Pei, Tianyu Sun, T.~Wang, Wangding Zeng, Wanjia Zhao, Wen Liu, Wenfeng Liang, Wenjun Gao, Wenqin Yu, Wentao Zhang, W.~L. Xiao, Wei An, Xiaodong Liu, Xiaohan Wang, Xiaokang Chen, Xiaotao Nie, Xin Cheng, Xin Liu, Xin Xie, Xingchao Liu, Xinyu Yang, Xinyuan Li, Xuecheng Su, Xuheng Lin, X.~Q. Li, Xiangyue Jin, Xiaojin Shen, Xiaosha Chen, Xiaowen Sun, Xiaoxiang Wang, Xinnan Song, Xinyi Zhou, Xianzu Wang, Xinxia Shan, Y.~K. Li, Y.~Q. Wang, Y.~X. Wei, Yang Zhang, Yanhong Xu, Yao Li, Yao Zhao, Yaofeng Sun, Yaohui Wang, Yi~Yu, Yichao Zhang, Yifan Shi, Yiliang Xiong, Ying He, Yishi Piao, Yisong Wang, Yixuan Tan, Yiyang Ma, Yiyuan Liu, Yongqiang Guo, Yuan Ou, Yuduan Wang, Yue Gong, Yuheng Zou, Yujia He, Yunfan Xiong, Yuxiang Luo, Yuxiang You, Yuxuan Liu, Yuyang Zhou, Y.~X. Zhu, Yanhong Xu,
+  Yanping Huang, Yaohui Li, Yi~Zheng, Yuchen Zhu, Yunxian Ma, Ying Tang, Yukun Zha, Yuting Yan, Z.~Z. Ren, Zehui Ren, Zhangli Sha, Zhe Fu, Zhean Xu, Zhenda Xie, Zhengyan Zhang, Zhewen Hao, Zhicheng Ma, Zhigang Yan, Zhiyu Wu, Zihui Gu, Zijia Zhu, Zijun Liu, Zilin Li, Ziwei Xie, Ziyang Song, Zizheng Pan, Zhen Huang, Zhipeng Xu, Zhongyu Zhang, and Zhen Zhang.
+\newblock {DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning}.
+\newblock \emph{arXiv preprint arXiv:2501.12948}, 2025.
+
+\bibitem[Hansen(2006)]{hansen2006cma}
+Nikolaus Hansen.
+\newblock {The CMA Evolution Strategy: A Comparing Review}.
+\newblock \emph{Towards a New Evolutionary Computation: Advances in the Estimation of Distribution Algorithms}, pages 75--102, 2006.
+
+\bibitem[Hendrycks et~al.(2021{\natexlab{a}})Hendrycks, Burns, Basart, Zou, Mazeika, Song, and Steinhardt]{hendryckstest2021}
+Dan Hendrycks, Collin Burns, Steven Basart, Andy Zou, Mantas Mazeika, Dawn Song, and Jacob Steinhardt.
+\newblock {Measuring Massive Multitask Language Understanding}.
+\newblock \emph{ICLR}, 2021{\natexlab{a}}.
+
+\bibitem[Hendrycks et~al.(2021{\natexlab{b}})Hendrycks, Burns, Kadavath, Arora, Basart, Tang, Song, and Steinhardt]{hendrycks2021neurips-db}
+Dan Hendrycks, Collin Burns, Saurav Kadavath, Akul Arora, Steven Basart, Eric Tang, Dawn Song, and Jacob Steinhardt.
+\newblock {Measuring Mathematical Problem Solving With the MATH Dataset}.
+\newblock In \emph{NeurIPS Track on Datasets and Benchmarks}, 2021{\natexlab{b}}.
+
+\bibitem[Hu et~al.(2022)Hu, Salcic, Sun, Dobbie, Yu, and Zhang]{hu2022csur}
+Hongsheng Hu, Zoran Salcic, Lichao Sun, Gillian Dobbie, Philip~S Yu, and Xuyun Zhang.
+\newblock {Membership Inference Attacks on Machine Learning: A Survey}.
+\newblock \emph{ACM Computing Surveys (CSUR)}, 54\penalty0 (11s):\penalty0 1--37, 2022.
+
+\bibitem[Ilharco et~al.(2023)Ilharco, Ribeiro, Wortsman, Gururangan, Schmidt, Hajishirzi, and Farhadi]{ilharco2023taskarith}
+Gabriel Ilharco, Marco~Tulio Ribeiro, Mitchell Wortsman, Suchin Gururangan, Ludwig Schmidt, Hannaneh Hajishirzi, and Ali Farhadi.
+\newblock {Editing Models with Task Arithmetic}.
+\newblock In \emph{ICLR}, 2023.
+
+\bibitem[Ishida et~al.(2023)Ishida, Yamane, Charoenphakdee, Niu, and Sugiyama]{ishida2023iclr}
+Takashi Ishida, Ikko Yamane, Nontawat Charoenphakdee, Gang Niu, and Masashi Sugiyama.
+\newblock {Is the Performance of My Deep Network Too Good to Be True? {A} Direct Approach to Estimating the {B}ayes Error in Binary Classification}.
+\newblock In \emph{ICLR}, 2023.
+
+\bibitem[Jeong et~al.(2024)Jeong, Cardone, and Dytso]{jeong2024demystifying}
+Minoh Jeong, Martina Cardone, and Alex Dytso.
+\newblock {Demystifying the Optimal Performance of Multi-Class Classification}.
+\newblock \emph{NeurIPS}, 2024.
+
+\bibitem[Jiang et~al.(2024)Jiang, Liu, Zhong, Schaeffer, Ouyang, Han, and Koyejo]{jiang2024investigating}
+Minhao Jiang, Ken~Ziyu Liu, Ming Zhong, Rylan Schaeffer, Siru Ouyang, Jiawei Han, and Sanmi Koyejo.
+\newblock {Investigating Data Contamination for Pre-training Language Models}.
+\newblock \emph{arXiv preprint arXiv:2401.06059}, 2024.
+
+\bibitem[Jimenez et~al.(2024)Jimenez, Yang, Wettig, Yao, Pei, Press, and Narasimhan]{jimenez2024swe}
+Carlos~E Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, and Karthik~R Narasimhan.
+\newblock {SWE-bench: Can Language Models Resolve Real-world Github Issues?}
+\newblock In \emph{ICLR}, 2024.
+
+\bibitem[Kazemi et~al.(2025)Kazemi, Fatemi, Bansal, Palowitch, Anastasiou, Mehta, Jain, Aglietti, Jindal, Chen, Dikkala, Tyen, Liu, Shalit, Chiappa, Olszewska, Tay, Tran, Le, and Firat]{kazemi2025big}
+Mehran Kazemi, Bahare Fatemi, Hritik Bansal, John Palowitch, Chrysovalantis Anastasiou, Sanket~Vaibhav Mehta, Lalit~K. Jain, Virginia Aglietti, Disha Jindal, Peter Chen, Nishanth Dikkala, Gladys Tyen, Xin Liu, Uri Shalit, Silvia Chiappa, Kate Olszewska, Yi~Tay, Vinh~Q. Tran, Quoc~V. Le, and Orhan Firat.
+\newblock {BIG-Bench Extra Hard}.
+\newblock \emph{arXiv preprint arXiv:2502.19187}, 2025.
+
+\bibitem[Koevering and Kleinberg(2024)]{koevering2024arxiv}
+Katherine~Van Koevering and Jon Kleinberg.
+\newblock {How Random is Random? Evaluating the Randomness and Humaness of LLMs' Coin Flips}.
+\newblock \emph{arXiv preprint arXiv:2406.00092}, 2024.
+
+\bibitem[Krizhevsky(2009)]{krizhevsky2009learning}
+Alex Krizhevsky.
+\newblock {Learning Multiple Layers of Features from Tiny Images}.
+\newblock Technical report, 2009.
+
+\bibitem[LeCun et~al.(1998)LeCun, Bottou, Bengio, and Haffner]{lecun1998gradient}
+Yann LeCun, L{\'e}on Bottou, Yoshua Bengio, and Patrick Haffner.
+\newblock {Gradient-Based Learning Applied to Document Recognition}.
+\newblock \emph{Proceedings of the IEEE}, 86\penalty0 (11):\penalty0 2278--2324, 1998.
+
+\bibitem[Li et~al.(2025)Li, Liu, Liang, and Hashimoto]{li2024autobencher}
+Xiang~Lisa Li, Evan~Zheran Liu, Percy Liang, and Tatsunori Hashimoto.
+\newblock {AutoBencher: Towards Declarative Benchmark Construction}.
+\newblock In \emph{ICLR}, 2025.
+
+\bibitem[Lightman et~al.(2024)Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, and Cobbe]{lightman2023math500}
+Hunter Lightman, Vineet Kosaraju, Yura Burda, Harri Edwards, Bowen Baker, Teddy Lee, Jan Leike, John Schulman, Ilya Sutskever, and Karl Cobbe.
+\newblock {Let's Verify Step by Step}.
+\newblock In \emph{ICLR}, 2024.
+
+\bibitem[Lukas et~al.(2023)Lukas, Salem, Sim, Tople, Wutschitz, and Zanella-B{\'e}guelin]{lukas2023ieeesp}
+Nils Lukas, Ahmed Salem, Robert Sim, Shruti Tople, Lukas Wutschitz, and Santiago Zanella-B{\'e}guelin.
+\newblock {Analyzing Leakage of Personally Identifiable Information in Language Models}.
+\newblock In \emph{IEEE Symposium on Security and Privacy}, 2023.
+
+\bibitem[Magar and Schwartz(2022)]{magar2022memexpl}
+Inbal Magar and Roy Schwartz.
+\newblock {Data Contamination: From Memorization to Exploitation}.
+\newblock In \emph{ACL}, 2022.
+
+\bibitem[Mania et~al.(2019)Mania, Miller, Schmidt, Hardt, and Recht]{mania2019model}
+Horia Mania, John Miller, Ludwig Schmidt, Moritz Hardt, and Benjamin Recht.
+\newblock {Model Similarity Mitigates Test Set Overuse}.
+\newblock In \emph{NeurIPS}, 2019.
+
+\bibitem[Minut et~al.(2025)Minut, Mencattini, Santilli, Crisostomi, and Rodol{\`a}]{minut2025mergenetic}
+Adrian~Robert Minut, Tommaso Mencattini, Andrea Santilli, Donato Crisostomi, and Emanuele Rodol{\`a}.
+\newblock {Mergenetic: A Simple Evolutionary Model Merging Library}.
+\newblock In \emph{ACL}, 2025.
+
+\bibitem[Mohri et~al.(2018)Mohri, Rostamizadeh, and Talwalkar]{mohri2018foundations}
+Mehryar Mohri, Afshin Rostamizadeh, and Ameet Talwalkar.
+\newblock {Foundations of Machine Learning (Adaptive Computation and Machine Learning)}, 2018.
+
+\bibitem[Oren et~al.(2024)Oren, Meister, Chatterji, Ladhak, and Hashimoto]{oren2023iclr}
+Yonatan Oren, Nicole Meister, Niladri Chatterji, Faisal Ladhak, and Tatsunori~B Hashimoto.
+\newblock {Proving Test Set Contamination in Black-Box Language Models}.
+\newblock In \emph{ICLR}, 2024.
+
+\bibitem[Panda et~al.(2024)Panda, Choquette-Choo, Zhang, Yang, and Mittal]{panda2024iclr}
+Ashwinee Panda, Christopher~A. Choquette-Choo, Zhengming Zhang, Yaoqing Yang, and Prateek Mittal.
+\newblock {Teach LLMs to Phish: Stealing Private Information from Language Models}.
+\newblock In \emph{ICLR}, 2024.
+
+\bibitem[Panda et~al.(2025)Panda, Tang, Nasr, Choquette-Choo, and Mittal]{panda2025iclr}
+Ashwinee Panda, Xinyu Tang, Milad Nasr, Christopher~A. Choquette-Choo, and Prateek Mittal.
+\newblock {Privacy Auditing of Large Language Models}.
+\newblock In \emph{ICLR}, 2025.
+
+\bibitem[Penedo et~al.(2024)Penedo, Kydl{\'\i}{\v{c}}ek, allal, Lozhkov, Mitchell, Raffel, Werra, and Wolf]{penedo2024fineweb}
+Guilherme Penedo, Hynek Kydl{\'\i}{\v{c}}ek, Loubna~Ben allal, Anton Lozhkov, Margaret Mitchell, Colin Raffel, Leandro~Von Werra, and Thomas Wolf.
+\newblock {The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale}.
+\newblock In \emph{NeurIPS}, 2024.
+
+\bibitem[Phan et~al.(2025)Phan, Gatti, Han, Li, Hu, Zhang, Zhang, Shaaban, Ling, Shi, Choi, Agrawal, Chopra, Khoja, Kim, Ren, Hausenloy, Zhang, Mazeika, Dodonov, Nguyen, Lee, Anderson, Doroshenko, Stokes, Mahmood, Pokutnyi, Iskra, Wang, Levin, Kazakov, Feng, Feng, Zhao, Yu, Gangal, Zou, Wang, Popov, Gerbicz, Galgon, Schmitt, Yeadon, Lee, Sauers, Sanchez, Giska, Roth, Riis, Utpala, Burns, Goshu, Naiya, Agu, Giboney, Cheatom, Fournier-Facio, Crowson, Finke, Cheng, Zampese, Hoerr, Nandor, Park, Gehrunger, Cai, McCarty, Garretson, Taylor, Sileo, Ren, Qazi, Li, Nam, Wydallis, Arkhipov, Shi, Bacho, Willcocks, Cao, Motwani, de~Oliveira~Santos, Veith, Vendrow, Cojoc, Zenitani, Robinson, Tang, Li, Vendrow, Fraga, Kuchkin, Maksimov, Marion, Efremov, Lynch, Liang, Mikov, Gritsevskiy, Guillod, Demir, Martinez, Pageler, Zhou, Soori, Press, Tang, Rissone, Green, Brüssel, Twayana, Dieuleveut, Imperial, Prabhu, Yang, Crispino, Rao, Zvonkine, Loiseau, Kalinin, Lukas, Manolescu, Stambaugh, Mishra, Hogg, Bosio, Coppola,
+  Salazar, Jin, Sayous, Ivanov, Schwaller, Senthilkuma, Bran, Algaba, den Houte, Sypt, Verbeken, Noever, Kopylov, Myklebust, Li, Schut, Zheltonozhskii, Yuan, Lim, Stanley, Yang, Maar, Wykowski, Oller, Sahu, Ardito, Hu, Kamdoum, Jin, Vilchis, Zu, Lackner, Koppel, Sun, Antonenko, Chern, Zhao, Arsene, Cavanagh, Li, Shen, Crisostomi, Zhang, Dehghan, Ivanov, Perrella, Kaparov, Zang, Sucholutsky, Kharlamova, Orel, Poritski, Ben-David, Berger, Whitfill, Foster, Munro, Ho, Sivarajan, Hava, Kuchkin, Holmes, Rodriguez-Romero, Sommerhage, Zhang, Moat, Schneider, Kazibwe, Clarke, Kim, Dias, Fish, Elser, Kreiman, Vilchis, Klose, Anantheswaran, Zweiger, Rawal, Li, Nguyen, Daans, Heidinger, Radionov, Rozhoň, Ginis, Stump, Cohen, Poświata, Tkadlec, Goldfarb, Wang, Padlewski, Barzowski, Montgomery, Stendall, Tucker-Foltz, Stade, Rogers, Goertzen, Grabb, Shukla, Givré, Ambay, Sen, Aziz, Inlow, He, Zhang, Kaddar, Ängquist, Chen, Wang, Ramakrishnan, Thornley, Terpin, Schoelkopf, Zheng, Carmi, Brown, Zhu, Bartolo, Wheeler,
+  Stehberger, Bradshaw, Heimonen, Sridhar, Akov, Sandlin, Makarychev, Tam, Hoang, Cunningham, Goryachev, Patramanis, Krause, Redenti, Aldous, Lai, Coleman, Xu, Lee, Magoulas, Zhao, Tang, Cohen, Paradise, Kirchner, Ovchynnikov, Matos, Shenoy, Wang, Nie, Sztyber-Betley, Faraboschi, Riblet, Crozier, Halasyamani, Verma, Joshi, Meril, Ma, Andréoletti, Singhal, Platnick, Nevirkovets, Basler, Ivanov, Khoury, Gustafsson, Piccardo, Mostaghimi, Chen, Singh, Khánh, Rosu, Szlyk, Brown, Narayan, Menezes, Roberts, Alley, Sun, Patel, Lamparth, Reuel, Xin, Xu, Loader, Martin, Wang, Achilleos, Preu, Korbak, Bosio, Kazemi, Chen, Bálint, Lo, Wang, Nunes, Milbauer, Bari, Wang, Ansarinejad, Sun, Durand, Elgnainy, Douville, Tordera, Balabanian, Wolff, Kvistad, Milliron, Sakor, Eron, O., Shah, Zhou, Kamalov, Abdoli, Santens, Barkan, Tee, Zhang, Tomasiello, Luca, Looi, Le, Kolt, Pan, Rodman, Drori, Fossum, Muennighoff, Jagota, Pradeep, Fan, Eicher, Chen, Thaman, Merrill, Firsching, Harris, Ciobâcă, Gross, Pandey, Gusev, Jones,
+  Agnihotri, Zhelnov, Mofayezi, Piperski, Zhang, Dobarskyi, Leventov, Soroko, Duersch, Taamazyan, Ho, Ma, Held, Xian, Zebaze, Mohamed, Leser, Yuan, Yacar, Lengler, Olszewska, Fratta, Oliveira, Jackson, Zou, Chidambaram, Manik, Haffenden, Stander, Dasouqi, Shen, Golshani, Stap, Kretov, Uzhou, Zhidkovskaya, Winter, Rodriguez, Lauff, Wehr, Tang, Hossain, Phillips, Samuele, Ekström, Hammon, Patel, Farhidi, Medley, Mohammadzadeh, Peñaflor, Kassahun, Friedrich, Perez, Pyda, Sakal, Dhamane, Mirabadi, Hallman, Okutsu, Battaglia, Maghsoudimehrabani, Amit, Hulbert, Pereira, Weber, Handoko, Peristyy, Malina, Mehkary, Aly, Reidegeld, Dick, Friday, Singh, Shapourian, Kim, Costa, Gurdogan, Kumar, Ceconello, Zhuang, Park, Carroll, Tawfeek, Steinerberger, Aggarwal, Kirchhof, Dai, Kim, Ferret, Shah, Wang, Yan, Burdzy, Zhang, Franca, Pham, Loh, Robinson, Jackson, Giordano, Petersen, Cosma, Colino, White, Votava, Vinnikov, Delaney, Spelda, Stritecky, Shahid, Mourrat, Vetoshkin, Sponselee, Bacho, Yong, de~la Rosa, Cho, Li,
+  Malod, Weller, Albani, Lang, Laurendeau, Kazakov, Adesanya, Portier, Hollom, Souza, Zhou, Degorre, Yalın, Obikoya, Rai, Bigi, Boscá, Shumar, Bacho, Recchia, Popescu, Shulga, Tanwie, Lux, Rank, Ni, Brooks, Yakimchyk, Huanxu, Liu, Cavalleri, Häggström, Verkama, Newbould, Gundlach, Brito-Santana, Amaro, Vajipey, Grover, Wang, Kratish, Li, Gopi, Caciolai, de~Witt, Hernández-Cámara, Rodolà, Robins, Williamson, Cheng, Raynor, Qi, Segev, Fan, Martinson, Wang, Hausknecht, Brenner, Mao, Demian, Kassani, Zhang, Avagian, Scipio, Ragoler, Tan, Sims, Plecnik, Kirtland, Bodur, Shinde, Labrador, Adoul, Zekry, Karakoc, Santos, Shamseldeen, Karim, Liakhovitskaia, Resman, Farina, Gonzalez, Maayan, Anderson, Pena, Kelley, Mariji, Pouriamanesh, Wu, Finocchio, Alarab, Cole, Ferreira, Johnson, Safdari, Dai, Arthornthurasuk, McAlister, Moyano, Pronin, Fan, Ramirez-Trinidad, Malysheva, Pottmaier, Taheri, Stepanic, Perry, Askew, Rodríguez, Minissi, Lorena, Iyer, Fasiludeen, Clark, Ducey, Piza, Somrak, Vergo, Qin, Borbás,
+  Chu, Lindsey, Jallon, McInnis, Chen, Semler, Gloor, Shah, Carauleanu, Lauer, Đuc Huy, Shahrtash, Duc, Lewark, Brown, Albanie, Weber, Vaz, Clavier, Fan, e~Silva, Long, Lian, Abramovitch, Jiang, Mendoza, Islam, Gonzalez, Mavroudis, Xu, Kumar, Goswami, Bugas, Heydari, Jeanplong, Jansen, Pinto, Apronti, Galal, Ze-An, Singh, Jiang, of~Arc~Xavier, Agarwal, Berkani, Zhang, Du, de~Oliveira~Junior, Malishev, Remy, Hartman, Tarver, Mensah, Loume, Morak, Habibi, Hoback, Cai, Gimenez, Montecillo, Łucki, Campbell, Sharma, Meer, Gul, Gonzalez, Alapont, Hoover, Chhablani, Vargus, Agarwal, Jiang, Patil, Outevsky, Scaria, Maheshwari, Dendane, Shukla, Cartwright, Bogdanov, Mündler, Möller, Arnaboldi, Thaman, Siddiqi, Saxena, Gupta, Fruhauff, Sherman, Vincze, Usawasutsakorn, Ler, Radhakrishnan, Enyekwe, Salauddin, Muzhen, Maksapetyan, Rossbach, Harjadi, Bahaloohoreh, Sparrow, Sidhu, Ali, Bian, Lai, Singer, Uro, Bateman, Sayed, Menshawy, Duclosel, Bezzi, Jain, Aaron, Tiryakioglu, Siddh, Krenek, Shah, Jin, Creighton,
+  Peskoff, EL-Wasif, V, Richmond, McGowan, Patwardhan, Sun, Sun, Zubić, Sala, Ebert, Kaddour, Schottdorf, Wang, Petruzella, Meiburg, Medved, ElSheikh, Hebbar, Vaquero, Yang, Poulos, Zouhar, Bogdanik, Zhang, Sanz-Ros, Anugraha, Dai, Nhu, Wang, Demircali, Jia, Zhou, Wu, He, Chandok, Sinha, Luo, Le, Noyé, Pantidis, Qi, Purohit, Parcalabescu, Nguyen, Winata, Ponti, Li, Dhole, Park, Abbondanza, Wang, Nayak, Caetano, Wong, del Rio-Chanona, Kondor, Francois, Chalstrey, Zsambok, Hoyer, Reddish, Hauser, Rodrigo-Ginés, Datta, Shepherd, Kamphuis, Zhang, Kim, Sun, Yao, Dernoncourt, Krishna, Rismanchian, Pu, Pinto, Wang, Shridhar, Overholt, Briia, Nguyen, David, Bartomeu, Pang, Wecker, Xiong, Li, Huber, Jaeger, Maddalena, Lù, Zhang, Beger, Kon, Li, Sanker, Yin, Liang, Zhang, Agrawal, Yifei, Zhang, Cai, Sonmez, Cozianu, Li, Slen, Yu, Park, Sarti, Briański, Stolfo, Nguyen, Zhang, Perlitz, Hernandez-Orallo, Li, Shabani, Juefei-Xu, Dhingra, Zohar, Nguyen, Pondaven, Yilmaz, Zhao, Jin, Jiang, Todoran, Han, Kreuer, Rabern,
+  Plassart, Maggetti, Yap, Geirhos, Kean, Wang, Mollaei, Sun, Yin, Wang, Li, Chang, Wei, Bizeul, Wang, Arrais, Mukherjee, Chamorro-Padial, Liu, Qu, Guan, Bouyamourn, Wu, Plomecka, Chen, Tang, Deng, Subramanian, Xi, Chen, Zhang, Ren, Tu, Kim, Chen, Marjanović, Ha, Luczyna, Ma, Shen, Song, Zhang, Wang, Gendron, Xiao, Smucker, Weng, Lee, Ye, Ermon, Lopez-Miguel, Knights, Gitter, Park, Wei, Chen, Pai, Elkhanany, Lin, Siedler, Fang, Mishra, Zsolnai-Fehér, Jiang, Khan, Yuan, Jain, Lin, Peterson, Wang, Malusare, Tang, Gupta, Fosin, Kang, Dworakowska, Matsumoto, Zheng, Sewuster, Villanueva, Rannev, Chernyavsky, Chen, Banik, Racz, Dong, Wang, Bashmal, Gonçalves, Hu, Bar, Bohdal, Patlan, Dhuliawala, Geirhos, Wist, Kansal, Chen, Tire, Yücel, Christof, Singla, Song, Chen, Ge, Ponkshe, Park, Shi, Ma, Mak, Lai, Moulin, Cheng, Zhu, Zhang, Patil, Jha, Men, Wu, Zhang, Vieira, Aji, Chung, Mahfoud, Hoang, Sperzel, Hao, Meding, Xu, Kostakos, Manini, Liu, Toukmaji, Paek, Yu, Demircali, Sun, Dewerpe, Qin, Pflugfelder, Bailey,
+  Morris, Heilala, Rosset, Yu, Chen, Yeo, Jain, Yang, Chigurupati, Chernyavsky, Reddy, Venugopalan, Batra, Park, Tran, Maximiano, Zhang, Liang, Shiyu, Xu, Pan, Suresh, Liu, Gulati, Zhang, Turchin, Bartlett, Scotese, Cao, Nattanmai, McKellips, Cheraku, Suhail, Luo, Deng, Luo, Zhang, Jindel, Paek, Halevy, Baranov, Liu, Avadhanam, Zhang, Cheng, Ma, Fu, Do, Lass, Yang, Sunkari, Bharath, Ai, Leung, Agrawal, Zhou, Chen, Kalpathi, Xu, Wang, Xiao, Maung, Lee, Yang, Yue, Zhao, Yoon, Sun, Singh, Luo, Peng, Osbey, Wang, Echeazu, Yang, Wu, Patel, Kulkarni, Sundarapandiyan, Zhang, Le, Nasim, Yalam, Kasamsetty, Samal, Yang, Sun, Shah, Saha, Zhang, Nguyen, Nagumalli, Wang, Zhou, Wu, Luo, Telluri, Yue, Wang, and Hendrycks]{phan2025hle}
+Long Phan, Alice Gatti, Ziwen Han, Nathaniel Li, Josephina Hu, Hugh Zhang, Chen Bo~Calvin Zhang, Mohamed Shaaban, John Ling, Sean Shi, Michael Choi, Anish Agrawal, Arnav Chopra, Adam Khoja, Ryan Kim, Richard Ren, Jason Hausenloy, Oliver Zhang, Mantas Mazeika, Dmitry Dodonov, Tung Nguyen, Jaeho Lee, Daron Anderson, Mikhail Doroshenko, Alun~Cennyth Stokes, Mobeen Mahmood, Oleksandr Pokutnyi, Oleg Iskra, Jessica~P. Wang, John-Clark Levin, Mstyslav Kazakov, Fiona Feng, Steven~Y. Feng, Haoran Zhao, Michael Yu, Varun Gangal, Chelsea Zou, Zihan Wang, Serguei Popov, Robert Gerbicz, Geoff Galgon, Johannes Schmitt, Will Yeadon, Yongki Lee, Scott Sauers, Alvaro Sanchez, Fabian Giska, Marc Roth, Søren Riis, Saiteja Utpala, Noah Burns, Gashaw~M. Goshu, Mohinder~Maheshbhai Naiya, Chidozie Agu, Zachary Giboney, Antrell Cheatom, Francesco Fournier-Facio, Sarah-Jane Crowson, Lennart Finke, Zerui Cheng, Jennifer Zampese, Ryan~G. Hoerr, Mark Nandor, Hyunwoo Park, Tim Gehrunger, Jiaqi Cai, Ben McCarty, Alexis~C Garretson, Edwin
+  Taylor, Damien Sileo, Qiuyu Ren, Usman Qazi, Lianghui Li, Jungbae Nam, John~B. Wydallis, Pavel Arkhipov, Jack Wei~Lun Shi, Aras Bacho, Chris~G. Willcocks, Hangrui Cao, Sumeet Motwani, Emily de~Oliveira~Santos, Johannes Veith, Edward Vendrow, Doru Cojoc, Kengo Zenitani, Joshua Robinson, Longke Tang, Yuqi Li, Joshua Vendrow, Natanael~Wildner Fraga, Vladyslav Kuchkin, Andrey~Pupasov Maksimov, Pierre Marion, Denis Efremov, Jayson Lynch, Kaiqu Liang, Aleksandar Mikov, Andrew Gritsevskiy, Julien Guillod, Gözdenur Demir, Dakotah Martinez, Ben Pageler, Kevin Zhou, Saeed Soori, Ori Press, Henry Tang, Paolo Rissone, Sean~R. Green, Lina Brüssel, Moon Twayana, Aymeric Dieuleveut, Joseph~Marvin Imperial, Ameya Prabhu, Jinzhou Yang, Nick Crispino, Arun Rao, Dimitri Zvonkine, Gabriel Loiseau, Mikhail Kalinin, Marco Lukas, Ciprian Manolescu, Nate Stambaugh, Subrata Mishra, Tad Hogg, Carlo Bosio, Brian~P Coppola, Julian Salazar, Jaehyeok Jin, Rafael Sayous, Stefan Ivanov, Philippe Schwaller, Shaipranesh Senthilkuma,
+  Andres~M Bran, Andres Algaba, Kelsey~Van den Houte, Lynn Van~Der Sypt, Brecht Verbeken, David Noever, Alexei Kopylov, Benjamin Myklebust, Bikun Li, Lisa Schut, Evgenii Zheltonozhskii, Qiaochu Yuan, Derek Lim, Richard Stanley, Tong Yang, John Maar, Julian Wykowski, Martí Oller, Anmol Sahu, Cesare~Giulio Ardito, Yuzheng Hu, Ariel Ghislain~Kemogne Kamdoum, Alvin Jin, Tobias~Garcia Vilchis, Yuexuan Zu, Martin Lackner, James Koppel, Gongbo Sun, Daniil~S. Antonenko, Steffi Chern, Bingchen Zhao, Pierrot Arsene, Joseph~M Cavanagh, Daofeng Li, Jiawei Shen, Donato Crisostomi, Wenjin Zhang, Ali Dehghan, Sergey Ivanov, David Perrella, Nurdin Kaparov, Allen Zang, Ilia Sucholutsky, Arina Kharlamova, Daniil Orel, Vladislav Poritski, Shalev Ben-David, Zachary Berger, Parker Whitfill, Michael Foster, Daniel Munro, Linh Ho, Shankar Sivarajan, Dan~Bar Hava, Aleksey Kuchkin, David Holmes, Alexandra Rodriguez-Romero, Frank Sommerhage, Anji Zhang, Richard Moat, Keith Schneider, Zakayo Kazibwe, Don Clarke, Dae~Hyun Kim,
+  Felipe~Meneguitti Dias, Sara Fish, Veit Elser, Tobias Kreiman, Victor Efren~Guadarrama Vilchis, Immo Klose, Ujjwala Anantheswaran, Adam Zweiger, Kaivalya Rawal, Jeffery Li, Jeremy Nguyen, Nicolas Daans, Haline Heidinger, Maksim Radionov, Václav Rozhoň, Vincent Ginis, Christian Stump, Niv Cohen, Rafał Poświata, Josef Tkadlec, Alan Goldfarb, Chenguang Wang, Piotr Padlewski, Stanislaw Barzowski, Kyle Montgomery, Ryan Stendall, Jamie Tucker-Foltz, Jack Stade, T.~Ryan Rogers, Tom Goertzen, Declan Grabb, Abhishek Shukla, Alan Givré, John~Arnold Ambay, Archan Sen, Muhammad~Fayez Aziz, Mark~H Inlow, Hao He, Ling Zhang, Younesse Kaddar, Ivar Ängquist, Yanxu Chen, Harrison~K Wang, Kalyan Ramakrishnan, Elliott Thornley, Antonio Terpin, Hailey Schoelkopf, Eric Zheng, Avishy Carmi, Ethan D.~L. Brown, Kelin Zhu, Max Bartolo, Richard Wheeler, Martin Stehberger, Peter Bradshaw, JP~Heimonen, Kaustubh Sridhar, Ido Akov, Jennifer Sandlin, Yury Makarychev, Joanna Tam, Hieu Hoang, David~M. Cunningham, Vladimir Goryachev,
+  Demosthenes Patramanis, Michael Krause, Andrew Redenti, David Aldous, Jesyin Lai, Shannon Coleman, Jiangnan Xu, Sangwon Lee, Ilias Magoulas, Sandy Zhao, Ning Tang, Michael~K. Cohen, Orr Paradise, Jan~Hendrik Kirchner, Maksym Ovchynnikov, Jason~O. Matos, Adithya Shenoy, Michael Wang, Yuzhou Nie, Anna Sztyber-Betley, Paolo Faraboschi, Robin Riblet, Jonathan Crozier, Shiv Halasyamani, Shreyas Verma, Prashant Joshi, Eli Meril, Ziqiao Ma, Jérémy Andréoletti, Raghav Singhal, Jacob Platnick, Volodymyr Nevirkovets, Luke Basler, Alexander Ivanov, Seri Khoury, Nils Gustafsson, Marco Piccardo, Hamid Mostaghimi, Qijia Chen, Virendra Singh, Tran~Quoc Khánh, Paul Rosu, Hannah Szlyk, Zachary Brown, Himanshu Narayan, Aline Menezes, Jonathan Roberts, William Alley, Kunyang Sun, Arkil Patel, Max Lamparth, Anka Reuel, Linwei Xin, Hanmeng Xu, Jacob Loader, Freddie Martin, Zixuan Wang, Andrea Achilleos, Thomas Preu, Tomek Korbak, Ida Bosio, Fereshteh Kazemi, Ziye Chen, Biró Bálint, Eve J.~Y. Lo, Jiaqi Wang, Maria Inês~S.
+  Nunes, Jeremiah Milbauer, M~Saiful Bari, Zihao Wang, Behzad Ansarinejad, Yewen Sun, Stephane Durand, Hossam Elgnainy, Guillaume Douville, Daniel Tordera, George Balabanian, Hew Wolff, Lynna Kvistad, Hsiaoyun Milliron, Ahmad Sakor, Murat Eron, Andrew Favre~D. O., Shailesh Shah, Xiaoxiang Zhou, Firuz Kamalov, Sherwin Abdoli, Tim Santens, Shaul Barkan, Allison Tee, Robin Zhang, Alessandro Tomasiello, G.~Bruno~De Luca, Shi-Zhuo Looi, Vinh-Kha Le, Noam Kolt, Jiayi Pan, Emma Rodman, Jacob Drori, Carl~J Fossum, Niklas Muennighoff, Milind Jagota, Ronak Pradeep, Honglu Fan, Jonathan Eicher, Michael Chen, Kushal Thaman, William Merrill, Moritz Firsching, Carter Harris, Stefan Ciobâcă, Jason Gross, Rohan Pandey, Ilya Gusev, Adam Jones, Shashank Agnihotri, Pavel Zhelnov, Mohammadreza Mofayezi, Alexander Piperski, David~K. Zhang, Kostiantyn Dobarskyi, Roman Leventov, Ignat Soroko, Joshua Duersch, Vage Taamazyan, Andrew Ho, Wenjie Ma, William Held, Ruicheng Xian, Armel~Randy Zebaze, Mohanad Mohamed, Julian~Noah Leser,
+  Michelle~X Yuan, Laila Yacar, Johannes Lengler, Katarzyna Olszewska, Claudio~Di Fratta, Edson Oliveira, Joseph~W. Jackson, Andy Zou, Muthu Chidambaram, Timothy Manik, Hector Haffenden, Dashiell Stander, Ali Dasouqi, Alexander Shen, Bita Golshani, David Stap, Egor Kretov, Mikalai Uzhou, Alina~Borisovna Zhidkovskaya, Nick Winter, Miguel~Orbegozo Rodriguez, Robert Lauff, Dustin Wehr, Colin Tang, Zaki Hossain, Shaun Phillips, Fortuna Samuele, Fredrik Ekström, Angela Hammon, Oam Patel, Faraz Farhidi, George Medley, Forough Mohammadzadeh, Madellene Peñaflor, Haile Kassahun, Alena Friedrich, Rayner~Hernandez Perez, Daniel Pyda, Taom Sakal, Omkar Dhamane, Ali~Khajegili Mirabadi, Eric Hallman, Kenchi Okutsu, Mike Battaglia, Mohammad Maghsoudimehrabani, Alon Amit, Dave Hulbert, Roberto Pereira, Simon Weber, Handoko, Anton Peristyy, Stephen Malina, Mustafa Mehkary, Rami Aly, Frank Reidegeld, Anna-Katharina Dick, Cary Friday, Mukhwinder Singh, Hassan Shapourian, Wanyoung Kim, Mariana Costa, Hubeyb Gurdogan, Harsh
+  Kumar, Chiara Ceconello, Chao Zhuang, Haon Park, Micah Carroll, Andrew~R. Tawfeek, Stefan Steinerberger, Daattavya Aggarwal, Michael Kirchhof, Linjie Dai, Evan Kim, Johan Ferret, Jainam Shah, Yuzhou Wang, Minghao Yan, Krzysztof Burdzy, Lixin Zhang, Antonio Franca, Diana~T. Pham, Kang~Yong Loh, Joshua Robinson, Abram Jackson, Paolo Giordano, Philipp Petersen, Adrian Cosma, Jesus Colino, Colin White, Jacob Votava, Vladimir Vinnikov, Ethan Delaney, Petr Spelda, Vit Stritecky, Syed~M. Shahid, Jean-Christophe Mourrat, Lavr Vetoshkin, Koen Sponselee, Renas Bacho, Zheng-Xin Yong, Florencia de~la Rosa, Nathan Cho, Xiuyu Li, Guillaume Malod, Orion Weller, Guglielmo Albani, Leon Lang, Julien Laurendeau, Dmitry Kazakov, Fatimah Adesanya, Julien Portier, Lawrence Hollom, Victor Souza, Yuchen~Anna Zhou, Julien Degorre, Yiğit Yalın, Gbenga~Daniel Obikoya, Rai, Filippo Bigi, M.~C. Boscá, Oleg Shumar, Kaniuar Bacho, Gabriel Recchia, Mara Popescu, Nikita Shulga, Ngefor~Mildred Tanwie, Thomas C.~H. Lux, Ben Rank, Colin
+  Ni, Matthew Brooks, Alesia Yakimchyk, Huanxu, Liu, Stefano Cavalleri, Olle Häggström, Emil Verkama, Joshua Newbould, Hans Gundlach, Leonor Brito-Santana, Brian Amaro, Vivek Vajipey, Rynaa Grover, Ting Wang, Yosi Kratish, Wen-Ding Li, Sivakanth Gopi, Andrea Caciolai, Christian~Schroeder de~Witt, Pablo Hernández-Cámara, Emanuele Rodolà, Jules Robins, Dominic Williamson, Vincent Cheng, Brad Raynor, Hao Qi, Ben Segev, Jingxuan Fan, Sarah Martinson, Erik~Y. Wang, Kaylie Hausknecht, Michael~P. Brenner, Mao Mao, Christoph Demian, Peyman Kassani, Xinyu Zhang, David Avagian, Eshawn~Jessica Scipio, Alon Ragoler, Justin Tan, Blake Sims, Rebeka Plecnik, Aaron Kirtland, Omer~Faruk Bodur, D.~P. Shinde, Yan Carlos~Leyva Labrador, Zahra Adoul, Mohamed Zekry, Ali Karakoc, Tania C.~B. Santos, Samir Shamseldeen, Loukmane Karim, Anna Liakhovitskaia, Nate Resman, Nicholas Farina, Juan~Carlos Gonzalez, Gabe Maayan, Earth Anderson, Rodrigo De~Oliveira Pena, Elizabeth Kelley, Hodjat Mariji, Rasoul Pouriamanesh, Wentao Wu,
+  Ross Finocchio, Ismail Alarab, Joshua Cole, Danyelle Ferreira, Bryan Johnson, Mohammad Safdari, Liangti Dai, Siriphan Arthornthurasuk, Isaac~C. McAlister, Alejandro~José Moyano, Alexey Pronin, Jing Fan, Angel Ramirez-Trinidad, Yana Malysheva, Daphiny Pottmaier, Omid Taheri, Stanley Stepanic, Samuel Perry, Luke Askew, Raúl Adrián~Huerta Rodríguez, Ali M.~R. Minissi, Ricardo Lorena, Krishnamurthy Iyer, Arshad~Anil Fasiludeen, Ronald Clark, Josh Ducey, Matheus Piza, Maja Somrak, Eric Vergo, Juehang Qin, Benjámin Borbás, Eric Chu, Jack Lindsey, Antoine Jallon, I.~M.~J. McInnis, Evan Chen, Avi Semler, Luk Gloor, Tej Shah, Marc Carauleanu, Pascal Lauer, Tran Đuc Huy, Hossein Shahrtash, Emilien Duc, Lukas Lewark, Assaf Brown, Samuel Albanie, Brian Weber, Warren~S. Vaz, Pierre Clavier, Yiyang Fan, Gabriel Poesia~Reis e~Silva, Long, Lian, Marcus Abramovitch, Xi~Jiang, Sandra Mendoza, Murat Islam, Juan Gonzalez, Vasilios Mavroudis, Justin Xu, Pawan Kumar, Laxman~Prasad Goswami, Daniel Bugas, Nasser Heydari,
+  Ferenc Jeanplong, Thorben Jansen, Antonella Pinto, Archimedes Apronti, Abdallah Galal, Ng~Ze-An, Ankit Singh, Tong Jiang, Joan of~Arc~Xavier, Kanu~Priya Agarwal, Mohammed Berkani, Gang Zhang, Zhehang Du, Benedito~Alves de~Oliveira~Junior, Dmitry Malishev, Nicolas Remy, Taylor~D. Hartman, Tim Tarver, Stephen Mensah, Gautier~Abou Loume, Wiktor Morak, Farzad Habibi, Sarah Hoback, Will Cai, Javier Gimenez, Roselynn~Grace Montecillo, Jakub Łucki, Russell Campbell, Asankhaya Sharma, Khalida Meer, Shreen Gul, Daniel~Espinosa Gonzalez, Xavier Alapont, Alex Hoover, Gunjan Chhablani, Freddie Vargus, Arunim Agarwal, Yibo Jiang, Deepakkumar Patil, David Outevsky, Kevin~Joseph Scaria, Rajat Maheshwari, Abdelkader Dendane, Priti Shukla, Ashley Cartwright, Sergei Bogdanov, Niels Mündler, Sören Möller, Luca Arnaboldi, Kunvar Thaman, Muhammad~Rehan Siddiqi, Prajvi Saxena, Himanshu Gupta, Tony Fruhauff, Glen Sherman, Mátyás Vincze, Siranut Usawasutsakorn, Dylan Ler, Anil Radhakrishnan, Innocent Enyekwe, Sk~Md
+  Salauddin, Jiang Muzhen, Aleksandr Maksapetyan, Vivien Rossbach, Chris Harjadi, Mohsen Bahaloohoreh, Claire Sparrow, Jasdeep Sidhu, Sam Ali, Song Bian, John Lai, Eric Singer, Justine~Leon Uro, Greg Bateman, Mohamed Sayed, Ahmed Menshawy, Darling Duclosel, Dario Bezzi, Yashaswini Jain, Ashley Aaron, Murat Tiryakioglu, Sheeshram Siddh, Keith Krenek, Imad~Ali Shah, Jun Jin, Scott Creighton, Denis Peskoff, Zienab EL-Wasif, Ragavendran~P V, Michael Richmond, Joseph McGowan, Tejal Patwardhan, Hao-Yu Sun, Ting Sun, Nikola Zubić, Samuele Sala, Stephen Ebert, Jean Kaddour, Manuel Schottdorf, Dianzhuo Wang, Gerol Petruzella, Alex Meiburg, Tilen Medved, Ali ElSheikh, S~Ashwin Hebbar, Lorenzo Vaquero, Xianjun Yang, Jason Poulos, Vilém Zouhar, Sergey Bogdanik, Mingfang Zhang, Jorge Sanz-Ros, David Anugraha, Yinwei Dai, Anh~N. Nhu, Xue Wang, Ali~Anil Demircali, Zhibai Jia, Yuyin Zhou, Juncheng Wu, Mike He, Nitin Chandok, Aarush Sinha, Gaoxiang Luo, Long Le, Mickaël Noyé, Ioannis Pantidis, Tianbo Qi, Soham~Sachin
+  Purohit, Letitia Parcalabescu, Thai-Hoa Nguyen, Genta~Indra Winata, Edoardo~M. Ponti, Hanchen Li, Kaustubh Dhole, Jongee Park, Dario Abbondanza, Yuanli Wang, Anupam Nayak, Diogo~M. Caetano, Antonio A. W.~L. Wong, Maria del Rio-Chanona, Dániel Kondor, Pieter Francois, Ed~Chalstrey, Jakob Zsambok, Dan Hoyer, Jenny Reddish, Jakob Hauser, Francisco-Javier Rodrigo-Ginés, Suchandra Datta, Maxwell Shepherd, Thom Kamphuis, Qizheng Zhang, Hyunjun Kim, Ruiji Sun, Jianzhu Yao, Franck Dernoncourt, Satyapriya Krishna, Sina Rismanchian, Bonan Pu, Francesco Pinto, Yingheng Wang, Kumar Shridhar, Kalon~J. Overholt, Glib Briia, Hieu Nguyen, David, Soler Bartomeu, Tony~CY Pang, Adam Wecker, Yifan Xiong, Fanfei Li, Lukas~S. Huber, Joshua Jaeger, Romano~De Maddalena, Xing~Han Lù, Yuhui Zhang, Claas Beger, Patrick Tser~Jern Kon, Sean Li, Vivek Sanker, Ming Yin, Yihao Liang, Xinlu Zhang, Ankit Agrawal, Li~S. Yifei, Zechen Zhang, Mu~Cai, Yasin Sonmez, Costin Cozianu, Changhao Li, Alex Slen, Shoubin Yu, Hyun~Kyu Park, Gabriele
+  Sarti, Marcin Briański, Alessandro Stolfo, Truong~An Nguyen, Mike Zhang, Yotam Perlitz, Jose Hernandez-Orallo, Runjia Li, Amin Shabani, Felix Juefei-Xu, Shikhar Dhingra, Orr Zohar, My~Chiffon Nguyen, Alexander Pondaven, Abdurrahim Yilmaz, Xuandong Zhao, Chuanyang Jin, Muyan Jiang, Stefan Todoran, Xinyao Han, Jules Kreuer, Brian Rabern, Anna Plassart, Martino Maggetti, Luther Yap, Robert Geirhos, Jonathon Kean, Dingsu Wang, Sina Mollaei, Chenkai Sun, Yifan Yin, Shiqi Wang, Rui Li, Yaowen Chang, Anjiang Wei, Alice Bizeul, Xiaohan Wang, Alexandre~Oliveira Arrais, Kushin Mukherjee, Jorge Chamorro-Padial, Jiachen Liu, Xingyu Qu, Junyi Guan, Adam Bouyamourn, Shuyu Wu, Martyna Plomecka, Junda Chen, Mengze Tang, Jiaqi Deng, Shreyas Subramanian, Haocheng Xi, Haoxuan Chen, Weizhi Zhang, Yinuo Ren, Haoqin Tu, Sejong Kim, Yushun Chen, Sara~Vera Marjanović, Junwoo Ha, Grzegorz Luczyna, Jeff~J. Ma, Zewen Shen, Dawn Song, Cedegao~E. Zhang, Zhun Wang, Gaël Gendron, Yunze Xiao, Leo Smucker, Erica Weng, Kwok~Hao Lee, Zhe
+  Ye, Stefano Ermon, Ignacio~D. Lopez-Miguel, Theo Knights, Anthony Gitter, Namkyu Park, Boyi Wei, Hongzheng Chen, Kunal Pai, Ahmed Elkhanany, Han Lin, Philipp~D. Siedler, Jichao Fang, Ritwik Mishra, Károly Zsolnai-Fehér, Xilin Jiang, Shadab Khan, Jun Yuan, Rishab~Kumar Jain, Xi~Lin, Mike Peterson, Zhe Wang, Aditya Malusare, Maosen Tang, Isha Gupta, Ivan Fosin, Timothy Kang, Barbara Dworakowska, Kazuki Matsumoto, Guangyao Zheng, Gerben Sewuster, Jorge~Pretel Villanueva, Ivan Rannev, Igor Chernyavsky, Jiale Chen, Deepayan Banik, Ben Racz, Wenchao Dong, Jianxin Wang, Laila Bashmal, Duarte~V. Gonçalves, Wei Hu, Kaushik Bar, Ondrej Bohdal, Atharv~Singh Patlan, Shehzaad Dhuliawala, Caroline Geirhos, Julien Wist, Yuval Kansal, Bingsen Chen, Kutay Tire, Atak~Talay Yücel, Brandon Christof, Veerupaksh Singla, Zijian Song, Sanxing Chen, Jiaxin Ge, Kaustubh Ponkshe, Isaac Park, Tianneng Shi, Martin~Q. Ma, Joshua Mak, Sherwin Lai, Antoine Moulin, Zhuo Cheng, Zhanda Zhu, Ziyi Zhang, Vaidehi Patil, Ketan Jha, Qiutong
+  Men, Jiaxuan Wu, Tianchi Zhang, Bruno~Hebling Vieira, Alham~Fikri Aji, Jae-Won Chung, Mohammed Mahfoud, Ha~Thi Hoang, Marc Sperzel, Wei Hao, Kristof Meding, Sihan Xu, Vassilis Kostakos, Davide Manini, Yueying Liu, Christopher Toukmaji, Jay Paek, Eunmi Yu, Arif~Engin Demircali, Zhiyi Sun, Ivan Dewerpe, Hongsen Qin, Roman Pflugfelder, James Bailey, Johnathan Morris, Ville Heilala, Sybille Rosset, Zishun Yu, Peter~E. Chen, Woongyeong Yeo, Eeshaan Jain, Ryan Yang, Sreekar Chigurupati, Julia Chernyavsky, Sai~Prajwal Reddy, Subhashini Venugopalan, Hunar Batra, Core~Francisco Park, Hieu Tran, Guilherme Maximiano, Genghan Zhang, Yizhuo Liang, Hu~Shiyu, Rongwu Xu, Rui Pan, Siddharth Suresh, Ziqi Liu, Samaksh Gulati, Songyang Zhang, Peter Turchin, Christopher~W. Bartlett, Christopher~R. Scotese, Phuong~M. Cao, Aakaash Nattanmai, Gordon McKellips, Anish Cheraku, Asim Suhail, Ethan Luo, Marvin Deng, Jason Luo, Ashley Zhang, Kavin Jindel, Jay Paek, Kasper Halevy, Allen Baranov, Michael Liu, Advaith Avadhanam, David
+  Zhang, Vincent Cheng, Brad Ma, Evan Fu, Liam Do, Joshua Lass, Hubert Yang, Surya Sunkari, Vishruth Bharath, Violet Ai, James Leung, Rishit Agrawal, Alan Zhou, Kevin Chen, Tejas Kalpathi, Ziqi Xu, Gavin Wang, Tyler Xiao, Erik Maung, Sam Lee, Ryan Yang, Roy Yue, Ben Zhao, Julia Yoon, Sunny Sun, Aryan Singh, Ethan Luo, Clark Peng, Tyler Osbey, Taozhi Wang, Daryl Echeazu, Hubert Yang, Timothy Wu, Spandan Patel, Vidhi Kulkarni, Vijaykaarti Sundarapandiyan, Ashley Zhang, Andrew Le, Zafir Nasim, Srikar Yalam, Ritesh Kasamsetty, Soham Samal, Hubert Yang, David Sun, Nihar Shah, Abhijeet Saha, Alex Zhang, Leon Nguyen, Laasya Nagumalli, Kaixin Wang, Alan Zhou, Aidan Wu, Jason Luo, Anwith Telluri, Summer Yue, Alexandr Wang, and Dan Hendrycks.
+\newblock {Humanity's Last Exam}.
+\newblock \emph{arXiv preprint arXiv:2501.14249}, 2025.
+
+\bibitem[Qian et~al.(2024)Qian, Wan, Tang, Wang, Zhang, Chen, and Yu]{qian2024varbench}
+Kun Qian, Shunji Wan, Claudia Tang, Youzhi Wang, Xuanming Zhang, Maximillian Chen, and Zhou Yu.
+\newblock {VarBench: Robust Language Model Benchmarking Through Dynamic Variable Perturbation}.
+\newblock \emph{arXiv preprint arXiv:2406.17681}, 2024.
+
+\bibitem[Radford et~al.(2019)Radford, Wu, Child, Luan, Amodei, and Sutskever]{radford2019gpt2}
+Alec Radford, Jeffrey Wu, Rewon Child, David Luan, Dario Amodei, and Ilya Sutskever.
+\newblock {Language Models Are Unsupervised Multitask Learners}.
+\newblock \emph{OpenAI Blog}, 1\penalty0 (8):\penalty0 9, 2019.
+
+\bibitem[Recht et~al.(2018)Recht, Roelofs, Schmidt, and Shankar]{recht2018cifar}
+Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt, and Vaishaal Shankar.
+\newblock {Do CIFAR-10 Classifiers Generalize to CIFAR-10?}
+\newblock \emph{arXiv preprint arXiv:1806.00451}, 2018.
+
+\bibitem[Recht et~al.(2019)Recht, Roelofs, Schmidt, and Shankar]{recht2019imagenet}
+Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt, and Vaishaal Shankar.
+\newblock {Do ImageNet Classifiers Generalize to ImageNet?}
+\newblock In \emph{ICML}, 2019.
+
+\bibitem[Rein et~al.(2024)Rein, Hou, Stickland, Petty, Pang, Dirani, Michael, and Bowman]{rein2024gpqa}
+David Rein, Betty~Li Hou, Asa~Cooper Stickland, Jackson Petty, Richard~Yuanzhe Pang, Julien Dirani, Julian Michael, and Samuel~R. Bowman.
+\newblock {{GPQA}: A Graduate-Level Google-Proof Q\&A Benchmark}.
+\newblock In \emph{COLM}, 2024.
+
+\bibitem[Roelofs et~al.(2019)Roelofs, Shankar, Recht, Fridovich-Keil, Hardt, Miller, and Schmidt]{NEURIPS2019_ee39e503}
+Rebecca Roelofs, Vaishaal Shankar, Benjamin Recht, Sara Fridovich-Keil, Moritz Hardt, John Miller, and Ludwig Schmidt.
+\newblock {A Meta-Analysis of Overfitting in Machine Learning}.
+\newblock In \emph{NeurIPS}, 2019.
+
+\bibitem[Sainz et~al.(2023)Sainz, Campos, Garc{\'i}a-Ferrero, Etxaniz, de~Lacalle, and Agirre]{sainz2023emnlp}
+Oscar Sainz, Jon Campos, Iker Garc{\'i}a-Ferrero, Julen Etxaniz, Oier~Lopez de~Lacalle, and Eneko Agirre.
+\newblock {NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for Each Benchmark}.
+\newblock In \emph{EMNLP}, 2023.
+
+\bibitem[Sculley et~al.(2025)Sculley, Cukierski, Culliton, Dane, Demkin, Holbrook, Howard, Mooney, Reade, Risdal, and Keating]{sculley2025position}
+D.~Sculley, Will Cukierski, Phil Culliton, Sohier Dane, Maggie Demkin, Ryan Holbrook, Addison Howard, Paul Mooney, Walter Reade, Megan Risdal, and Nate Keating.
+\newblock {Position: AI Competitions Provide the Gold Standard for Empirical Rigor in GenAI Evaluation}.
+\newblock \emph{arXiv preprint arXiv:2505.00612}, 2025.
+
+\bibitem[Shi et~al.(2024)Shi, Ajith, Xia, Huang, Liu, Blevins, Chen, and Zettlemoyer]{shi2023detecting}
+Weijia Shi, Anirudh Ajith, Mengzhou Xia, Yangsibo Huang, Daogao Liu, Terra Blevins, Danqi Chen, and Luke Zettlemoyer.
+\newblock {Detecting Pretraining Data From Large Language Models}.
+\newblock In \emph{ICLR}, 2024.
+
+\bibitem[Shokri et~al.(2017)Shokri, Stronati, Song, and Shmatikov]{shokri2017ieeesp}
+Reza Shokri, Marco Stronati, Congzheng Song, and Vitaly Shmatikov.
+\newblock {Membership Inference Attacks Against Machine Learning Models}.
+\newblock In \emph{IEEE Symposium on Security and Privacy}, pages 3--18, 2017.
+
+\bibitem[Singh et~al.(2025)Singh, Nan, Wang, D'Souza, Kapoor, Üstün, Koyejo, Deng, Longpre, Smith, Ermis, Fadaee, and Hooker]{singh2025leaderboard}
+Shivalika Singh, Yiyang Nan, Alex Wang, Daniel D'Souza, Sayash Kapoor, Ahmet Üstün, Sanmi Koyejo, Yuntian Deng, Shayne Longpre, Noah~A. Smith, Beyza Ermis, Marzieh Fadaee, and Sara Hooker.
+\newblock {The Leaderboard Illusion}.
+\newblock \emph{arXiv preprint arXiv:2504.20879}, 2025.
+
+\bibitem[Srivastava et~al.(2023)Srivastava, Rastogi, Rao, Shoeb, Abid, Fisch, Brown, Santoro, Gupta, Garriga-Alonso, Kluska, Lewkowycz, Agarwal, Power, Ray, Warstadt, Kocurek, Safaya, Tazarv, Xiang, Parrish, Nie, Hussain, Askell, Dsouza, Slone, Rahane, Iyer, Andreassen, Madotto, Santilli, Stuhlmüller, Dai, La, Lampinen, Zou, Jiang, Chen, Vuong, Gupta, Gottardi, Norelli, Venkatesh, Gholamidavoodi, Tabassum, Menezes, Kirubarajan, Mullokandov, Sabharwal, Herrick, Efrat, Erdem, Karakaş, Roberts, Loe, Zoph, Bojanowski, Özyurt, Hedayatnia, Neyshabur, Inden, Stein, Ekmekci, Lin, Howald, Orinion, Diao, Dour, Stinson, Argueta, Ramírez, Singh, Rathkopf, Meng, Baral, Wu, Callison-Burch, Waites, Voigt, Manning, Potts, Ramirez, Rivera, Siro, Raffel, Ashcraft, Garbacea, Sileo, Garrette, Hendrycks, Kilman, Roth, Freeman, Khashabi, Levy, González, Perszyk, Hernandez, Chen, Ippolito, Gilboa, Dohan, Drakard, Jurgens, Datta, Ganguli, Emelin, Kleyko, Yuret, Chen, Tam, Hupkes, Misra, Buzan, Mollo, Yang, Lee, Schrader,
+  Shutova, Cubuk, Segal, Hagerman, Barnes, Donoway, Pavlick, Rodola, Lam, Chu, Tang, Erdem, Chang, Chi, Dyer, Jerzak, Kim, Manyasi, Zheltonozhskii, Xia, Siar, Martínez-Plumed, Happé, Chollet, Rong, Mishra, Winata, de~Melo, Kruszewski, Parascandolo, Mariani, Wang, Jaimovitch-López, Betz, Gur-Ari, Galijasevic, Kim, Rashkin, Hajishirzi, Mehta, Bogar, Shevlin, Schütze, Yakura, Zhang, Wong, Ng, Noble, Jumelet, Geissinger, Kernion, Hilton, Lee, Fisac, Simon, Koppel, Zheng, Zou, Kocoń, Thompson, Wingfield, Kaplan, Radom, Sohl-Dickstein, Phang, Wei, Yosinski, Novikova, Bosscher, Marsh, Kim, Taal, Engel, Alabi, Xu, Song, Tang, Waweru, Burden, Miller, Balis, Batchelder, Berant, Frohberg, Rozen, Hernandez-Orallo, Boudeman, Guerr, Jones, Tenenbaum, Rule, Chua, Kanclerz, Livescu, Krauth, Gopalakrishnan, Ignatyeva, Markert, Dhole, Gimpel, Omondi, Mathewson, Chiafullo, Shkaruta, Shridhar, McDonell, Richardson, Reynolds, Gao, Zhang, Dugan, Qin, Contreras-Ochando, Morency, Moschella, Lam, Noble, Schmidt, He, Colón,
+  Metz, Şenel, Bosma, Sap, ter Hoeve, Farooqi, Faruqui, Mazeika, Baturan, Marelli, Maru, Quintana, Tolkiehn, Giulianelli, Lewis, Potthast, Leavitt, Hagen, Schubert, Baitemirova, Arnaud, McElrath, Yee, Cohen, Gu, Ivanitskiy, Starritt, Strube, Swędrowski, Bevilacqua, Yasunaga, Kale, Cain, Xu, Suzgun, Walker, Tiwari, Bansal, Aminnaseri, Geva, Gheini, T, Peng, Chi, Lee, Krakover, Cameron, Roberts, Doiron, Martinez, Nangia, Deckers, Muennighoff, Keskar, Iyer, Constant, Fiedel, Wen, Zhang, Agha, Elbaghdadi, Levy, Evans, Casares, Doshi, Fung, Liang, Vicol, Alipoormolabashi, Liao, Liang, Chang, Eckersley, Htut, Hwang, Miłkowski, Patil, Pezeshkpour, Oli, Mei, Lyu, Chen, Banjade, Rudolph, Gabriel, Habacker, Risco, Millière, Garg, Barnes, Saurous, Arakawa, Raymaekers, Frank, Sikand, Novak, Sitelew, LeBras, Liu, Jacobs, Zhang, Salakhutdinov, Chi, Lee, Stovall, Teehan, Yang, Singh, Mohammad, Anand, Dillavou, Shleifer, Wiseman, Gruetter, Bowman, Schoenholz, Han, Kwatra, Rous, Ghazarian, Ghosh, Casey, Bischoff,
+  Gehrmann, Schuster, Sadeghi, Hamdan, Zhou, Srivastava, Shi, Singh, Asaadi, Gu, Pachchigar, Toshniwal, Upadhyay, Shyamolima, Debnath, Shakeri, Thormeyer, Melzi, Reddy, Makini, Lee, Torene, Hatwar, Dehaene, Divic, Ermon, Biderman, Lin, Prasad, Piantadosi, Shieber, Misherghi, Kiritchenko, Mishra, Linzen, Schuster, Li, Yu, Ali, Hashimoto, Wu, Desbordes, Rothschild, Phan, Wang, Nkinyili, Schick, Kornev, Tunduny, Gerstenberg, Chang, Neeraj, Khot, Shultz, Shaham, Misra, Demberg, Nyamai, Raunak, Ramasesh, Prabhu, Padmakumar, Srikumar, Fedus, Saunders, Zhang, Vossen, Ren, Tong, Zhao, Wu, Shen, Yaghoobzadeh, Lakretz, Song, Bahri, Choi, Yang, Hao, Chen, Belinkov, Hou, Hou, Bai, Seid, Zhao, Wang, Wang, Wang, and Wu]{srivastava2022beyond}
+Aarohi Srivastava, Abhinav Rastogi, Abhishek Rao, Abu Awal~Md Shoeb, Abubakar Abid, Adam Fisch, Adam~R. Brown, Adam Santoro, Aditya Gupta, Adrià Garriga-Alonso, Agnieszka Kluska, Aitor Lewkowycz, Akshat Agarwal, Alethea Power, Alex Ray, Alex Warstadt, Alexander~W. Kocurek, Ali Safaya, Ali Tazarv, Alice Xiang, Alicia Parrish, Allen Nie, Aman Hussain, Amanda Askell, Amanda Dsouza, Ambrose Slone, Ameet Rahane, Anantharaman~S. Iyer, Anders Andreassen, Andrea Madotto, Andrea Santilli, Andreas Stuhlmüller, Andrew Dai, Andrew La, Andrew Lampinen, Andy Zou, Angela Jiang, Angelica Chen, Anh Vuong, Animesh Gupta, Anna Gottardi, Antonio Norelli, Anu Venkatesh, Arash Gholamidavoodi, Arfa Tabassum, Arul Menezes, Arun Kirubarajan, Asher Mullokandov, Ashish Sabharwal, Austin Herrick, Avia Efrat, Aykut Erdem, Ayla Karakaş, B.~Ryan Roberts, Bao~Sheng Loe, Barret Zoph, Bartłomiej Bojanowski, Batuhan Özyurt, Behnam Hedayatnia, Behnam Neyshabur, Benjamin Inden, Benno Stein, Berk Ekmekci, Bill~Yuchen Lin, Blake Howald, Bryan
+  Orinion, Cameron Diao, Cameron Dour, Catherine Stinson, Cedrick Argueta, César~Ferri Ramírez, Chandan Singh, Charles Rathkopf, Chenlin Meng, Chitta Baral, Chiyu Wu, Chris Callison-Burch, Chris Waites, Christian Voigt, Christopher~D. Manning, Christopher Potts, Cindy Ramirez, Clara~E. Rivera, Clemencia Siro, Colin Raffel, Courtney Ashcraft, Cristina Garbacea, Damien Sileo, Dan Garrette, Dan Hendrycks, Dan Kilman, Dan Roth, Daniel Freeman, Daniel Khashabi, Daniel Levy, Daniel~Moseguí González, Danielle Perszyk, Danny Hernandez, Danqi Chen, Daphne Ippolito, Dar Gilboa, David Dohan, David Drakard, David Jurgens, Debajyoti Datta, Deep Ganguli, Denis Emelin, Denis Kleyko, Deniz Yuret, Derek Chen, Derek Tam, Dieuwke Hupkes, Diganta Misra, Dilyar Buzan, Dimitri~Coelho Mollo, Diyi Yang, Dong-Ho Lee, Dylan Schrader, Ekaterina Shutova, Ekin~Dogus Cubuk, Elad Segal, Eleanor Hagerman, Elizabeth Barnes, Elizabeth Donoway, Ellie Pavlick, Emanuele Rodola, Emma Lam, Eric Chu, Eric Tang, Erkut Erdem, Ernie Chang,
+  Ethan~A. Chi, Ethan Dyer, Ethan Jerzak, Ethan Kim, Eunice~Engefu Manyasi, Evgenii Zheltonozhskii, Fanyue Xia, Fatemeh Siar, Fernando Martínez-Plumed, Francesca Happé, Francois Chollet, Frieda Rong, Gaurav Mishra, Genta~Indra Winata, Gerard de~Melo, Germán Kruszewski, Giambattista Parascandolo, Giorgio Mariani, Gloria Wang, Gonzalo Jaimovitch-López, Gregor Betz, Guy Gur-Ari, Hana Galijasevic, Hannah Kim, Hannah Rashkin, Hannaneh Hajishirzi, Harsh Mehta, Hayden Bogar, Henry Shevlin, Hinrich Schütze, Hiromu Yakura, Hongming Zhang, Hugh~Mee Wong, Ian Ng, Isaac Noble, Jaap Jumelet, Jack Geissinger, Jackson Kernion, Jacob Hilton, Jaehoon Lee, Jaime~Fernández Fisac, James~B. Simon, James Koppel, James Zheng, James Zou, Jan Kocoń, Jana Thompson, Janelle Wingfield, Jared Kaplan, Jarema Radom, Jascha Sohl-Dickstein, Jason Phang, Jason Wei, Jason Yosinski, Jekaterina Novikova, Jelle Bosscher, Jennifer Marsh, Jeremy Kim, Jeroen Taal, Jesse Engel, Jesujoba Alabi, Jiacheng Xu, Jiaming Song, Jillian Tang, Joan
+  Waweru, John Burden, John Miller, John~U. Balis, Jonathan Batchelder, Jonathan Berant, Jörg Frohberg, Jos Rozen, Jose Hernandez-Orallo, Joseph Boudeman, Joseph Guerr, Joseph Jones, Joshua~B. Tenenbaum, Joshua~S. Rule, Joyce Chua, Kamil Kanclerz, Karen Livescu, Karl Krauth, Karthik Gopalakrishnan, Katerina Ignatyeva, Katja Markert, Kaustubh~D. Dhole, Kevin Gimpel, Kevin Omondi, Kory Mathewson, Kristen Chiafullo, Ksenia Shkaruta, Kumar Shridhar, Kyle McDonell, Kyle Richardson, Laria Reynolds, Leo Gao, Li~Zhang, Liam Dugan, Lianhui Qin, Lidia Contreras-Ochando, Louis-Philippe Morency, Luca Moschella, Lucas Lam, Lucy Noble, Ludwig Schmidt, Luheng He, Luis~Oliveros Colón, Luke Metz, Lütfi~Kerem Şenel, Maarten Bosma, Maarten Sap, Maartje ter Hoeve, Maheen Farooqi, Manaal Faruqui, Mantas Mazeika, Marco Baturan, Marco Marelli, Marco Maru, Maria Jose~Ramírez Quintana, Marie Tolkiehn, Mario Giulianelli, Martha Lewis, Martin Potthast, Matthew~L. Leavitt, Matthias Hagen, Mátyás Schubert, Medina~Orduna
+  Baitemirova, Melody Arnaud, Melvin McElrath, Michael~A. Yee, Michael Cohen, Michael Gu, Michael Ivanitskiy, Michael Starritt, Michael Strube, Michał Swędrowski, Michele Bevilacqua, Michihiro Yasunaga, Mihir Kale, Mike Cain, Mimee Xu, Mirac Suzgun, Mitch Walker, Mo~Tiwari, Mohit Bansal, Moin Aminnaseri, Mor Geva, Mozhdeh Gheini, Mukund~Varma T, Nanyun Peng, Nathan~A. Chi, Nayeon Lee, Neta Gur-Ari Krakover, Nicholas Cameron, Nicholas Roberts, Nick Doiron, Nicole Martinez, Nikita Nangia, Niklas Deckers, Niklas Muennighoff, Nitish~Shirish Keskar, Niveditha~S. Iyer, Noah Constant, Noah Fiedel, Nuan Wen, Oliver Zhang, Omar Agha, Omar Elbaghdadi, Omer Levy, Owain Evans, Pablo Antonio~Moreno Casares, Parth Doshi, Pascale Fung, Paul~Pu Liang, Paul Vicol, Pegah Alipoormolabashi, Peiyuan Liao, Percy Liang, Peter Chang, Peter Eckersley, Phu~Mon Htut, Pinyu Hwang, Piotr Miłkowski, Piyush Patil, Pouya Pezeshkpour, Priti Oli, Qiaozhu Mei, Qing Lyu, Qinlang Chen, Rabin Banjade, Rachel~Etta Rudolph, Raefer Gabriel, Rahel
+  Habacker, Ramon Risco, Raphaël Millière, Rhythm Garg, Richard Barnes, Rif~A. Saurous, Riku Arakawa, Robbe Raymaekers, Robert Frank, Rohan Sikand, Roman Novak, Roman Sitelew, Ronan LeBras, Rosanne Liu, Rowan Jacobs, Rui Zhang, Ruslan Salakhutdinov, Ryan Chi, Ryan Lee, Ryan Stovall, Ryan Teehan, Rylan Yang, Sahib Singh, Saif~M. Mohammad, Sajant Anand, Sam Dillavou, Sam Shleifer, Sam Wiseman, Samuel Gruetter, Samuel~R. Bowman, Samuel~S. Schoenholz, Sanghyun Han, Sanjeev Kwatra, Sarah~A. Rous, Sarik Ghazarian, Sayan Ghosh, Sean Casey, Sebastian Bischoff, Sebastian Gehrmann, Sebastian Schuster, Sepideh Sadeghi, Shadi Hamdan, Sharon Zhou, Shashank Srivastava, Sherry Shi, Shikhar Singh, Shima Asaadi, Shixiang~Shane Gu, Shubh Pachchigar, Shubham Toshniwal, Shyam Upadhyay, Shyamolima, Debnath, Siamak Shakeri, Simon Thormeyer, Simone Melzi, Siva Reddy, Sneha~Priscilla Makini, Soo-Hwan Lee, Spencer Torene, Sriharsha Hatwar, Stanislas Dehaene, Stefan Divic, Stefano Ermon, Stella Biderman, Stephanie Lin, Stephen
+  Prasad, Steven~T. Piantadosi, Stuart~M. Shieber, Summer Misherghi, Svetlana Kiritchenko, Swaroop Mishra, Tal Linzen, Tal Schuster, Tao Li, Tao Yu, Tariq Ali, Tatsu Hashimoto, Te-Lin Wu, Théo Desbordes, Theodore Rothschild, Thomas Phan, Tianle Wang, Tiberius Nkinyili, Timo Schick, Timofei Kornev, Titus Tunduny, Tobias Gerstenberg, Trenton Chang, Trishala Neeraj, Tushar Khot, Tyler Shultz, Uri Shaham, Vedant Misra, Vera Demberg, Victoria Nyamai, Vikas Raunak, Vinay Ramasesh, Vinay~Uday Prabhu, Vishakh Padmakumar, Vivek Srikumar, William Fedus, William Saunders, William Zhang, Wout Vossen, Xiang Ren, Xiaoyu Tong, Xinran Zhao, Xinyi Wu, Xudong Shen, Yadollah Yaghoobzadeh, Yair Lakretz, Yangqiu Song, Yasaman Bahri, Yejin Choi, Yichi Yang, Yiding Hao, Yifu Chen, Yonatan Belinkov, Yu~Hou, Yufang Hou, Yuntao Bai, Zachary Seid, Zhuoye Zhao, Zijian Wang, Zijie~J. Wang, Zirui Wang, and Ziyi Wu.
+\newblock {Beyond the Imitation Game: Quantifying and Extrapolating the Capabilities of Language Models}.
+\newblock \emph{Transactions on Machine Learning Research}, 2023.
+
+\bibitem[Sugiura et~al.(2025)Sugiura, Ishida, Makino, Tazuke, Nakagawa, Nakago, and Ha]{sugiura2025arxiv}
+Issa Sugiura, Takashi Ishida, Taro Makino, Chieko Tazuke, Takanori Nakagawa, Kosuke Nakago, and David Ha.
+\newblock {EDINET-Bench: Evaluating LLMs on Complex Financial Tasks using Japanese Financial Statements}.
+\newblock \emph{arXiv preprint arXiv:2506.08762}, 2025.
+
+\bibitem[Sun et~al.(2025)Sun, Wang, Li, Wang, and Zhang]{sun2025icml}
+Yifan Sun, Han Wang, Dongbai Li, Gang Wang, and Huan Zhang.
+\newblock {The Emperor’s New Clothes in Benchmarking? A Rigorous Examination of Mitigation Strategies for LLM Benchmark Data Contamination}.
+\newblock In \emph{ICML}, 2025.
+
+\bibitem[Theisen et~al.(2021)Theisen, Wang, Varshney, Xiong, and Socher]{theisen2021evaluating}
+Ryan Theisen, Huan Wang, Lav~R Varshney, Caiming Xiong, and Richard Socher.
+\newblock {Evaluating State-Of-The-Art Classification Models Against Bayes Optimality}.
+\newblock In \emph{NeurIPS}, 2021.
+
+\bibitem[Ushio et~al.(2025)Ushio, Ishida, and Sugiyama]{ushio2025arxiv}
+Ryota Ushio, Takashi Ishida, and Masashi Sugiyama.
+\newblock {Practical Estimation of the Optimal Classification Error With Soft Labels and Calibration}.
+\newblock \emph{arXiv preprint arXiv:2505.20761}, 2025.
+
+\bibitem[Vendrow et~al.(2025)Vendrow, Vendrow, Beery, and Madry]{vendrow2025large}
+Joshua Vendrow, Edward Vendrow, Sara Beery, and Aleksander Madry.
+\newblock {Do Large Language Model Benchmarks Test Reliability?}
+\newblock \emph{arXiv preprint arXiv:2502.03461}, 2025.
+
+\bibitem[Wang et~al.(2019)Wang, Singh, Michael, Hill, Levy, and Bowman]{wang2018glue}
+Alex Wang, Amanpreet Singh, Julian Michael, Felix Hill, Omer Levy, and Samuel~R Bowman.
+\newblock {GLUE: A Multi-Task Benchmark and Analysis Platform for Natural Language Understanding}.
+\newblock In \emph{ICLR}, 2019.
+
+\bibitem[Wang et~al.(2024)Wang, Ma, Zhang, Ni, Chandra, Guo, Ren, Arulraj, He, Jiang, Li, Ku, Wang, Zhuang, Fan, Yue, and Chen]{wang2024mmlupro}
+Yubo Wang, Xueguang Ma, Ge~Zhang, Yuansheng Ni, Abhranil Chandra, Shiguang Guo, Weiming Ren, Aaran Arulraj, Xuan He, Ziyan Jiang, Tianle Li, Max Ku, Kai Wang, Alex Zhuang, Rongqi Fan, Xiang Yue, and Wenhu Chen.
+\newblock {MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark}.
+\newblock \emph{arXiv preprint arXiv:2406.01574}, 2024.
+
+\bibitem[White et~al.(2025)White, Dooley, Roberts, Pal, Feuer, Jain, Shwartz-Ziv, Jain, Saifullah, Dey, Shubh-Agrawal, Sandha, Naidu, Hegde, LeCun, Goldstein, Neiswanger, and Goldblum]{white2024livebench}
+Colin White, Samuel Dooley, Manley Roberts, Arka Pal, Benjamin Feuer, Siddhartha Jain, Ravid Shwartz-Ziv, Neel Jain, Khalid Saifullah, Sreemanti Dey, Shubh-Agrawal, Sandeep~Singh Sandha, Siddartha~Venkat Naidu, Chinmay Hegde, Yann LeCun, Tom Goldstein, Willie Neiswanger, and Micah Goldblum.
+\newblock {LiveBench: A Challenging, Contamination-Limited LLM Benchmark}.
+\newblock In \emph{ICLR}, 2025.
+
+\bibitem[Xuan et~al.(2025)Xuan, Yang, Qi, Zeng, Xiao, Xing, Wang, Li, Li, Yu, Liu, Chen, Teodoro, Marrese-Taylor, Lu, Iwasawa, Matsuo, and Li]{xuan2025mmlu}
+Weihao Xuan, Rui Yang, Heli Qi, Qingcheng Zeng, Yunze Xiao, Yun Xing, Junjue Wang, Huitao Li, Xin Li, Kunyu Yu, Nan Liu, Qingyu Chen, Douglas Teodoro, Edison Marrese-Taylor, Shijian Lu, Yusuke Iwasawa, Yutaka Matsuo, and Irene Li.
+\newblock {MMLU-ProX: A Multilingual Benchmark for Advanced Large Language Model Evaluation}.
+\newblock \emph{arXiv preprint arXiv:2503.10497}, 2025.
+
+\bibitem[Yadav and Bottou(2019)]{yadav2019cold}
+Chhavi Yadav and L{\'e}on Bottou.
+\newblock {Cold Case: The Lost MNIST Digits}.
+\newblock In \emph{NeurIPS}, 2019.
+
+\bibitem[Yang et~al.(2025)Yang, Yang, Zhang, Hui, Zheng, Yu, Li, Liu, Huang, Wei, Lin, Yang, Tu, Zhang, Yang, Yang, Zhou, Lin, Dang, Lu, Bao, Yang, Yu, Li, Xue, Zhang, Zhu, Men, Lin, Li, Tang, Xia, Ren, Ren, Fan, Su, Zhang, Wan, Liu, Cui, Zhang, and Qiu]{qwen25}
+An~Yang, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo~Zheng, Bowen Yu, Chengyuan Li, Dayiheng Liu, Fei Huang, Haoran Wei, Huan Lin, Jian Yang, Jianhong Tu, Jianwei Zhang, Jianxin Yang, Jiaxi Yang, Jingren Zhou, Junyang Lin, Kai Dang, Keming Lu, Keqin Bao, Kexin Yang, Le~Yu, Mei Li, Mingfeng Xue, Pei Zhang, Qin Zhu, Rui Men, Runji Lin, Tianhao Li, Tianyi Tang, Tingyu Xia, Xingzhang Ren, Xuancheng Ren, Yang Fan, Yang Su, Yichang Zhang, Yu~Wan, Yuqiong Liu, Zeyu Cui, Zhenru Zhang, and Zihan Qiu.
+\newblock {Qwen2.5 Technical Report}.
+\newblock \emph{arXiv preprint arXiv:2412.15115}, 2025.
+
+\bibitem[Yang et~al.(2023)Yang, Chiang, Zheng, Gonzalez, and Stoica]{yang2023rephrase}
+Shuo Yang, Wei-Lin Chiang, Lianmin Zheng, Joseph~E. Gonzalez, and Ion Stoica.
+\newblock {Rethinking Benchmark and Contamination for Language Models with Rephrased Samples}.
+\newblock \emph{arXiv preprint arXiv:2311.04850}, 2023.
+
+\bibitem[Yao et~al.(2024)Yao, Zhuang, Sun, Xu, Kumar, and Shang]{yao2024data}
+Feng Yao, Yufan Zhuang, Zihao Sun, Sunan Xu, Animesh Kumar, and Jingbo Shang.
+\newblock {Data Contamination Can Cross Language Barriers}.
+\newblock In \emph{EMNLP}, 2024.
+
+\bibitem[Yax et~al.(2024)Yax, Oudeyer, and Palminteri]{yax2024logprober}
+Nicolas Yax, Pierre-Yves Oudeyer, and Stefano Palminteri.
+\newblock {Assessing Contamination in Large Language Models: Introducing the LogProber method}.
+\newblock \emph{arXiv preprint arXiv:2408.14352}, 2024.
+
+\bibitem[Yu et~al.(2024)Yu, Gao, Yao, Wang, Ye, Wang, Xie, Zhang, and Zhang]{yu2024acl}
+Zhuohao Yu, Chang Gao, Wenjin Yao, Yidong Wang, Wei Ye, Jindong Wang, Xing Xie, Yue Zhang, and Shikun Zhang.
+\newblock {KIEval: A Knowledge-Grounded Interactive Evaluation Framework for Large Language Models}.
+\newblock In \emph{ACL}, 2024.
+
+\bibitem[Zhang et~al.(2024{\natexlab{a}})Zhang, Da, Lee, Robinson, Wu, Song, Zhao, Raja, Zhuang, Slack, Lyu, Hendryx, Kaplan, Lunati, and Yue]{zhang2024careful}
+Hugh Zhang, Jeff Da, Dean Lee, Vaughn Robinson, Catherine Wu, Will Song, Tiffany Zhao, Pranav Raja, Charlotte Zhuang, Dylan Slack, Qin Lyu, Sean Hendryx, Russell Kaplan, Michele Lunati, and Summer Yue.
+\newblock {A Careful Examination of Large Language Model Performance on Grade School Arithmetic}.
+\newblock In \emph{NeurIPS}, 2024{\natexlab{a}}.
+
+\bibitem[Zhang et~al.(2025)Zhang, Sun, Yeats, Ouyang, Kuo, Zhang, Yang, and Li]{zhang2025minkpp}
+Jingyang Zhang, Jingwei Sun, Eric Yeats, Yang Ouyang, Martin Kuo, Jianyi Zhang, Hao~Frank Yang, and Hai Li.
+\newblock {Min-K\%++: Improved Baseline for Pre-Training Data Detection from Large Language Models}.
+\newblock In \emph{ICLR}, 2025.
+
+\bibitem[Zhang et~al.(2024{\natexlab{b}})Zhang, Chen, and Yang]{zhang2024neurips}
+Zhehao Zhang, Jiaao Chen, and Diyi Yang.
+\newblock {DARG: Dynamic Evaluation of Large Language Models via Adaptive Reasoning Graph}.
+\newblock In \emph{NeurIPS}, 2024{\natexlab{b}}.
+
+\bibitem[Zhu et~al.(2024{\natexlab{a}})Zhu, Chen, Wang, Gong, Yang, and Xie]{zhu2024iclr}
+Kaijie Zhu, Jiaao Chen, Jindong Wang, Neil Gong, Diyi Yang, and Xing Xie.
+\newblock {DyVal: Dynamic Evaluation of Large Language Models for Reasoning Tasks}.
+\newblock In \emph{ICLR}, 2024{\natexlab{a}}.
+
+\bibitem[Zhu et~al.(2024{\natexlab{b}})Zhu, Wang, Zhao, Xu, and Xie]{zhu2024icml}
+Kaijie Zhu, Jindong Wang, Qinlin Zhao, Ruochen Xu, and Xing Xie.
+\newblock {Dynamic Evaluation of Large Language Models by Meta Probing Agents}.
+\newblock In \emph{ICML}, 2024{\natexlab{b}}.
+
+\end{thebibliography}
