@@ -22,7 +22,7 @@ load_dotenv(override=True)
 
 # -------------------- GEMINI SETUP --------------------
 
-GEMINI_API_KEY = "AIzaSyBK0XE4sjLEygFngsgOejI2_iji7FcEyDA"
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 if not GEMINI_API_KEY:
     raise RuntimeError("GEMINI_API_KEY not set")
 
